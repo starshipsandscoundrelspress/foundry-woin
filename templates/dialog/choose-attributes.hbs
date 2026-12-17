@@ -1,0 +1,9 @@
+<p>{{localize "WOIN.Grants.ChooseAttributes" count=count amount=amount}}</p>
+<div class="woin-choice-list attributes">
+  {{#each attributes as |a|}}
+  <label class="checkbox">
+    <input type="checkbox" name="choice" value="{{a.key}}">
+    {{a.label}} {{#if a.fixed}}<span class="hint">({{localize "WOIN.Grants.AlreadyFixed" value=a.fixed}})</span>{{/if}}
+  </label>
+  {{/each}}
+</div>

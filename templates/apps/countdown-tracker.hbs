@@ -1,0 +1,21 @@
+<section class="countdown-tracker">
+  <h3>
+    {{localize "WOIN.Countdown.World"}}
+    {{#if isGM}}<a class="item-control" data-action="create" data-owner="world" data-tooltip="WOIN.Countdown.Create"><i class="fa-solid fa-plus"></i></a>{{/if}}
+  </h3>
+  <ol class="countdown-list">
+    {{#each world as |c|}}
+    {{> "systems/woin/templates/apps/countdown-row.hbs" c=c}}
+    {{else}}
+    <li class="empty">{{localize "WOIN.Countdown.None"}}</li>
+    {{/each}}
+  </ol>
+  {{#each actors as |a|}}
+  <h3><img src="{{a.img}}" alt=""> {{a.name}}</h3>
+  <ol class="countdown-list">
+    {{#each a.countdowns as |c|}}
+    {{> "systems/woin/templates/apps/countdown-row.hbs" c=c}}
+    {{/each}}
+  </ol>
+  {{/each}}
+</section>

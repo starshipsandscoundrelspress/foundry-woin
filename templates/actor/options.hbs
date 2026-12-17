@@ -1,0 +1,24 @@
+<section class="tab {{tab.cssClass}}" data-group="primary" data-tab="options">
+  <h3>{{localize "WOIN.Options.Display"}}</h3>
+  <p class="hint">{{localize "WOIN.Options.DisplayHint"}}</p>
+  <div class="form-group">
+    <label>{{localize "WOIN.Power.mp"}}</label>
+    <input type="checkbox" name="system.display.mp" {{checked source.display.mp}}>
+    <p class="hint">{{localize "WOIN.Options.mpHint"}}</p>
+  </div>
+  <div class="form-group">
+    <label>{{localize "WOIN.Power.cp"}}</label>
+    <input type="checkbox" name="system.display.cp" {{checked source.display.cp}}>
+    <p class="hint">{{localize "WOIN.Options.cpHint"}}</p>
+  </div>
+  <div class="form-group">
+    <label>{{localize "WOIN.Power.pp"}}</label>
+    <input type="checkbox" name="system.display.pp" {{checked source.display.pp}}>
+    <p class="hint">{{localize "WOIN.Options.ppHint"}}</p>
+  </div>
+  <div class="form-group">
+    <label>{{localize "WOIN.Secret.Title"}}</label>
+    <input type="checkbox" name="system.display.secrets" {{checked source.display.secrets}}>
+    <p class="hint">{{localize "WOIN.Options.secretsHint"}}</p>
+  </div>
+</section>

@@ -1,0 +1,9 @@
+<div class="woin chat-card countdown-card {{#if expired}}expired{{/if}}">
+  <header><h4 class="card-title"><i class="fa-solid fa-hourglass-half"></i> {{label}}</h4><span class="tag">{{localize speed}}</span></header>
+  <ol class="dice">{{#each dice}}<li class="die d6 {{#if this.removed}}removed{{/if}}">{{this.value}}</li>{{/each}}</ol>
+  <p>{{localize "WOIN.Countdown.Result" removed=removed remaining=remaining}}</p>
+  {{#each stages as |s|}}<p class="stage"><strong>{{localize "WOIN.Countdown.StageReached" at=s.at}}</strong> {{s.label}}</p>{{/each}}
+  {{#if expired}}
+  <p class="expired-text"><strong>{{#if dying}}{{localize "WOIN.Countdown.Died"}}{{else}}{{localize "WOIN.Countdown.ExpiredText"}}{{/if}}</strong></p>
+  {{/if}}
+</div>

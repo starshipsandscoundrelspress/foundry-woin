@@ -1,0 +1,1698 @@
+[
+ {
+  "id": "xvK6Da9i0xVMknZe",
+  "skill": "general",
+  "group": "",
+  "name": "Additional Skills or Secrets",
+  "costText": "",
+  "cost": {
+   "type": "free"
+  },
+  "description": "<p>You can use more than one skill or secret in a spell beyond the two in a basic cantrip. This does not cost anything extra.</p>"
+ },
+ {
+  "id": "XCKH4uvYBQLD6eEv",
+  "skill": "general",
+  "group": "",
+  "name": "Contingency",
+  "costText": "Cost varies",
+  "cost": {
+   "type": "varies"
+  },
+  "description": "<p>A contingency is a trigger for the spell. Contingencies cost half the usual cost for the spell’s duration. For example, casting a spell on yourself which lasts 1 day would normally attract a duration cost of 6 MP. If it held a contingency trigger (e.g. a teleport which whisks you to safety if you fall below half Health), that duration would cost 3 MP instead. Contingencies are often used for alarms and similar spells. The contingency must be precisely specified and cannot require knowledge that would not be available.</p>"
+ },
+ {
+  "id": "JgDY5DMHsX4Nea7P",
+  "skill": "general",
+  "group": "",
+  "name": "Conditions",
+  "costText": "Cost 2–4 MP",
+  "cost": {
+   "type": "choice",
+   "options": [
+    2,
+    4
+   ]
+  },
+  "description": "<p>You can inflict a condition with your spell. For example, you might summon plant tendrils to inflict the Restrained condition. A standard condition costs 2 MP; a severe condition costs 4 MP. These conditions can be shaken off as normal, and they automatically end when the spell ends. The following enhancements can inflict conditions, although the GM is free to allow other combinations that make sense:</p><p><em>Compel:</em> Charmed</p><p><em>Create: </em>Restrained</p><p><em>Displace: </em>Slowed</p><p><em>Enchant: </em>Afraid, Angry, Charmed, Confused, Manic, or Sleeping</p><p><em>Hex:</em> Cursed</p><p><em>Inflict: </em>Blind, Deaf, Fatigued, Pained, Poisoned, or Sick</p><p>You can make the condition persistent (can’t be shaken off) by doubling the condition’s cost. This doesn’t preclude other methods of escape or block exploits that can be used to remove conditions.</p>"
+ },
+ {
+  "id": "wESUrTZiSdm7c4I3",
+  "skill": "general",
+  "group": "",
+  "name": "Discerning",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>The spell only affects creatures of your choice within the target area. You may apply your own criteria—all enemies, all goblins, etc. If your spell has more than one effect and you wish to apply different effects to different groups, you need to include discerning for each effect.</p>"
+ },
+ {
+  "id": "tXgzEF5bMeLIF3F2",
+  "skill": "abjuration",
+  "group": "Antimagic",
+  "name": "Breaching",
+  "costText": "Cost 2 MP per 1d6",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 2,
+   "unit": "1d6"
+  },
+  "description": "<p>This gives the target a +1d6 die bonus per 2 MP to attribute checks made to resist or breach a spell effect of the specified type.</p>"
+ },
+ {
+  "id": "0Dfi0KLlHOBE3Seg",
+  "skill": "abjuration",
+  "group": "Antimagic",
+  "name": "Dispel Magic",
+  "costText": "Cost varies",
+  "cost": {
+   "type": "varies"
+  },
+  "description": "<p>You can only dispel an effect if its area of effect is within range. You must devote the same amount of MP to the Dispel Magic effect, in addition to MP paid for range, area of effect, duration, etc, as the caster of the spell you are trying to dispel. The more MP you spend, the more powerful effects you can dispel. The check is a MAGIC check directly opposed by the caster’s MAGIC check. In many cases, the caster’s MAGIC check may have been made previously, and should be recorded as the difficulty of the effect.</p>"
+ },
+ {
+  "id": "52AFf4KYIOe0FBkC",
+  "skill": "abjuration",
+  "group": "Antimagic",
+  "name": "Antimagic",
+  "costText": "Cost 5 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 5
+  },
+  "description": "<p>You can create an antimagic area, making it difficult or impossible for all magic to work within. You must spend a minimum of 5 MP to create antimagic, in addition to area of effect, range, and duration. You make a MAGIC check as normal, and any spells or effects cast within that area must exceed that check as a difficulty value or have that magic countered. Whenever any spell or effect enters the area, or its area of effect intersects the antimagic area, its controller makes the check against this effective difficulty benchmark. Obviously, an antimagic area will not suppress itself.</p>"
+ },
+ {
+  "id": "cGPRBsaB196elB5v",
+  "skill": "abjuration",
+  "group": "Antimagic",
+  "name": "Targeted Antimagic",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>As Antimagic, except that you choose a single magical skill and the antimagic effect only applies to spells which use that skill. You can therefore create a cheaper anti-scrying area or other specific defense.</p>"
+ },
+ {
+  "id": "kNMqnssih4VzrFlC",
+  "skill": "abjuration",
+  "group": "Hedging",
+  "name": "Hedging",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>You must declare a creature type (fey, goblinoid, beast, etc.) or virtue (such as Good or Evil). Creatures with the declared type or virtue who try to enter the area of effect or try to target MENTAL DEFENSE of creatures within the area are subject to a MAG vs. MENTAL DEFENSE attack; if it succeeds, the hedged creature cannot enter the protected area for one minute. Every minute it can make one attempt; if the creature fails, it is stuck outside for at least the next minute. This effect prevents the creature from making melee attacks into the area, but it can still use ranged attacks and spells which don’t target MENTAL DEFENSE.</p>"
+ },
+ {
+  "id": "RM6vZQjCEgRavQr4",
+  "skill": "abjuration",
+  "group": "Hedging",
+  "name": "Hedging, All",
+  "costText": "Cost 2 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 2
+  },
+  "description": "<p>As Hedging, but it applies to all creatures. This uses abjure self.</p>"
+ },
+ {
+  "id": "l8RqMpk8EHSoib7h",
+  "skill": "abjuration",
+  "group": "Hedging",
+  "name": "Hedging, Enduring",
+  "costText": "Cost 3 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 3
+  },
+  "description": "<p>You can only use this option in combination with Hedging or Hedging, All. Affected creatures only get one chance every day to enter the area, rather than once per minute. Of course, if the duration is less than a day, this benefit is slightly reduced.</p>"
+ },
+ {
+  "id": "13NQOc8ZQY2m2OAz",
+  "skill": "abjuration",
+  "group": "Hedging",
+  "name": "Hedging, Greater",
+  "costText": "Cost 2 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 2
+  },
+  "description": "<p>You can only use this option in combination with Hedging or Hedging, All. None of the hedged creature’s attacks, spells, or abilities can cross into the area of effect.</p>"
+ },
+ {
+  "id": "P1OyZlgRaowuBUou",
+  "skill": "abjuration",
+  "group": "Shielding",
+  "name": "Shielding",
+  "costText": "Cost 1 MP per +2 DEFENSE",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 1,
+   "unit": "+2 DEFENSE"
+  },
+  "description": "<p>This a deflection ability; attacks of the secret’s type are diverted away from the target. Affected creatures gain a bonus to their DEFENSE against any selected creature type equal to the MP spent. To gain DEFENSE against all creature types, the cost is 1 MP/+1 DEFENSE and uses <em>abjure self.</em></p>"
+ },
+ {
+  "id": "tT623MVeZyGIrPYc",
+  "skill": "abjuration",
+  "group": "Shielding",
+  "name": "Withstanding",
+  "costText": "Cost 1 MP per +2 SOAK",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 1,
+   "unit": "+2 SOAK"
+  },
+  "description": "<p>. This enables the target to withstand the damage type of the secret; it does not deflect it away. Affected creatures gain a bonus to their SOAK score vs. any selected damage type equal to the MP spent. To gainSOAK against all damage types, the cost is 1 MP per +1 SOAK instead, and the spell uses<em> abjure self.</em></p>"
+ },
+ {
+  "id": "jvEOLvGCyGiHzJYd",
+  "skill": "compulsion",
+  "group": "Charm",
+  "name": "Compulsion",
+  "costText": "Cost varies",
+  "cost": {
+   "type": "varies"
+  },
+  "description": "<p>You inflict the Charmed condition. The standard condition costs 2 MP, while the extreme condition costs 4 MP. The condition is a temporary one which can be shaken off normally; however, you can make it persistent by doubling this enhancement’s MP cost.</p>"
+ },
+ {
+  "id": "6fWVzg0zbE2G68gG",
+  "skill": "compulsion",
+  "group": "Charm",
+  "name": "Subtle Compulsion",
+  "costText": "Cost 3 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 3
+  },
+  "description": "<p>The creature is unaware that it has been controlled, and cannot shake off the effect, which lasts for a set duration (which must be purchased). If the spell also contains charm enhancements, this enhancement also functions as the Subtle Charm enhancement. You only need to buy one. Without this enhancement, creatures will be aware that they are being affected.</p>"
+ },
+ {
+  "id": "Czd3YRlzIVUhgINX",
+  "skill": "compulsion",
+  "group": "Communication",
+  "name": "Message",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>As Send Emotion, but with speech; however, this does not allow you or the target creature to understand additional languages.</p>"
+ },
+ {
+  "id": "EeyTljsLK74tU6aE",
+  "skill": "compulsion",
+  "group": "Communication",
+  "name": "Communicate",
+  "costText": "Cost 4 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 4
+  },
+  "description": "<p>As Message, but you can communicate clearly regardless of language.</p>"
+ },
+ {
+  "id": "B5KXash0eDwS5Omm",
+  "skill": "compulsion",
+  "group": "Communication",
+  "name": "Send Emotion",
+  "costText": "Cost 0 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 0
+  },
+  "description": "<p>You can communicate simple concepts to creatures in the area of effect, like friendship or emotion, but you cannot communicate actual language. You can only communicate as long as the creature is within range. The creature can choose to reply in kind, but this gives you no power to know what it doesn’t want to tell you. You can use this on willing targets to allow easy communication, but unwilling creatures require an attack roll as normal.</p>"
+ },
+ {
+  "id": "pTt7ixhALRqYBBEU",
+  "skill": "compulsion",
+  "group": "Communication",
+  "name": "Senselink",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>As Send Emotion, but you can sense whatever the creature is sensing, and you can impart your senses to it. Pain can be understood, but damage does not cross over this link.</p>"
+ },
+ {
+  "id": "edzikMRPU5qIvsj9",
+  "skill": "compulsion",
+  "group": "Telepathy",
+  "name": "Erase",
+  "costText": "Cost varies",
+  "cost": {
+   "type": "varies"
+  },
+  "description": "<p>You inflict the Forgetful condition. The standard condition costs 2 MP, while the extreme condition costs 4 MP.</p>"
+ },
+ {
+  "id": "cWnBGOA9RRqZZIDA",
+  "skill": "compulsion",
+  "group": "Telepathy",
+  "name": "Mind Modify",
+  "costText": "Cost 4 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 4
+  },
+  "description": "<p>By concentrating, you can rewrite the creature’s memory or knowledge. The knowledge or modification only lasts as long as the spell’s duration, and you must about one round concentrating to change the creature’s memory. You can choose to rewrite several pieces of simple information (password, the location he’s currently at, which way the prisoners went), or rewrite a complex piece of information (making a guard think he’s an escapee, imparting knowledge equal to a skill rank or one spell, or changing his memory of the lyrics of a song), or modify the memory of a single event. What constitutes an event varies, but can include several related small events covering no more than a month.</p>"
+ },
+ {
+  "id": "Uu4tTthrpIP6EVee",
+  "skill": "compulsion",
+  "group": "Telepathy",
+  "name": "Mind Read",
+  "costText": "Cost 4 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 4
+  },
+  "description": "<p>By concentrating, you can deeply read the mind of the creature. Each round, you can either search for specific information (e.g., the name of a spy, the location of hidden treasure, the gate password) or simply browsing for interesting information. Browsing for general information normally garners nothing very urgent or secretive unless the creature was recently thinking about it, but gives you a broader sense of the creature’s mind. You can only browse one creature at a time, but if there are multiple creatures in the area, you can look for specific information in all of them at once.</p>"
+ },
+ {
+  "id": "G1Dkgm2KU3rsy7K4",
+  "skill": "compulsion",
+  "group": "Telepathy",
+  "name": "Mind Scan",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>By concentrating, you can “overhear” the thoughts of the creature. If there are multiple creatures in the area, you can focus on one at a time, or try to decipher out their thoughts all at once, like hearing one person in a crowded room. This does not give you the ability to understand the creature’s language, but you can comprehend emotions and simple desires like fear or hunger regardless of language. The affected creature can attempt to shake this off each round.</p>"
+ },
+ {
+  "id": "5m28mMZXdF59szuC",
+  "skill": "compulsion",
+  "group": "Telepathy",
+  "name": "Mindwipe",
+  "costText": "Cost 6 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 6
+  },
+  "description": "<p>You completely erase all the creature’s memories and knowledge. You must concentrate for a full minute to accomplish this. The target must be within range for the entire modification. This only lasts for the duration of the spell.</p>"
+ },
+ {
+  "id": "1vaBOnwn2SZ1pmiR",
+  "skill": "compulsion",
+  "group": "Telepathy",
+  "name": "Shared Perception",
+  "costText": "Cost 3 MP + 1 MP per additional sense",
+  "cost": {
+   "type": "basePlus",
+   "base": 3,
+   "per": 1,
+   "unit": "additional sense"
+  },
+  "description": "<p>You can use the senses of a creature within the area of effect. The duration of the spell must be concentration, and you gain access to one of the creature’s senses: sight, hearing, smell, taste, and/or touch. For each additional MP you spend, you gain access to one more sense, for a maximum of 7 MP for all five senses. However, any such sense you access replaces your own equivalent sense for the duration; this can render you effectively blind or deaf (as per the conditions). You also gain access to the creature’s Perception score (and, if you have the appropriate sense linked, any additional specific Perception scores such as scent or hearing).</p>"
+ },
+ {
+  "id": "nbNDKMYJRB7cKzA8",
+  "skill": "compulsion",
+  "group": "Commands",
+  "name": "Telepathic Command",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>. More powerful than a verbal command, you can instruct another creature using only your mind. You must use this exploit to modify a verbal command exploit.</p>"
+ },
+ {
+  "id": "97DAQAxYN78BtAj1",
+  "skill": "compulsion",
+  "group": "Commands",
+  "name": "Verbal Command",
+  "costText": "Cost varies",
+  "cost": {
+   "type": "varies"
+  },
+  "description": "<p>The target must be able to hear and understand you. For 0 MP you can give the target a one or two word command, which it obeys, though it may distort your intent. For 2 MP your command can be one or two sentences long, detailing a single slightly complex task. Once you finish casting the spell, the command doesn’t take effect until you finish telling the target, so you might need to rush if the target is threatening you. For 5 MP the command can be as long or complex as you want. The more complex the command, often the more easily the target can distort its intention, but the main limiting factor is how much time the spell lasts. Commands can only be instantaneous spells. For longer periods of control, use the Compulsion enhancement.</p>"
+ },
+ {
+  "id": "cPifHmIworoeffZu",
+  "skill": "creation",
+  "group": "Creation",
+  "name": "Create Object",
+  "costText": "Cost varies",
+  "cost": {
+   "type": "varies"
+  },
+  "description": "<p>You can create almost any object. The basic cost of a creation depends on its size, determined by the area of effect of the spell, and the value (in other words, you just pay for the area; you don’t need to pay for the object itself). If you don’t buy any area of effect, you can create objects no larger than a human-sized longsword or a set of clothes. While the majority of the object much match the secret (create stone, create wood, etc.), minor elements (about 10%) can be of materials to which you do not possess the secret. Thus a set of clothing can have metal buttons, or a stone building can have wooden doors.</p>"
+ },
+ {
+  "id": "RBRydlIPZAc7Md0u",
+  "skill": "creation",
+  "group": "Elements",
+  "name": "Elemental Object",
+  "costText": "Cost varies",
+  "cost": {
+   "type": "varies"
+  },
+  "description": "<p>You can create an object out of elemental force rather than actual matter. This enhancement simply doubles the basic cost of the creation’s area. The object is solid, but can take any form you want. If used to create a weapon, the weapon does elemental damage of the appropriate type (fire, cold, etc.) If used to create some other type of object, there may be other effects, detailed in the entry for each element. You can always safely handle objects you create yourself, but others can be harmed if they try to walk on a bridge made of fire. Elemental objects are considered to be steel for the purposes of determining their statistics, but they weigh onehundredth of the weight an equivalent steel object would weigh.</p>"
+ },
+ {
+  "id": "EmXXOcsIYyfr3jFe",
+  "skill": "creation",
+  "group": "Elements",
+  "name": "Elemental Damage",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>For elements which cause damage (acid, fire, ice, lava, lightning) you can increase the normal 1 damage to 1d6 for 1 MP. For more damage, you need to use evocation enhancements. Choose an element for which you know the secret.</p><p><strong>Acid.</strong> Elemental objects created of acid are mild, and deal 1 point of acid damage per round to anyone who touches them. Stronger acid is not available as a creation. If you want to hurt things with acid, see the section on evocations.</p><p><strong>Air. </strong>When you create air, you can choose its temperature, between extremes of –40 and 150 degrees Fahrenheit (–40 and 65 degrees Celsius). Severe heat and cold cannot be used offensively unless you have a way to keep someone from moving out of the area of effect, since it takes a while to die of exposure. The air in the area can be breathed for the duration; if a creature is the target, the spell enables them to breathe fresh air for the duration. For an additional 1 MP, a moderate wind of up to 20 mph can be created. For 2 MP, the wind is strong (up to 50 mph), and for 5 MP it is a hurricane of over 100 mph. For 8 MP a tornado with winds of up to 300 mph can be created.</p><p>This exploit can also be used to create a type of weather within the area of effect natural to the local climate and season which takes 10 minutes to develop, and fades when the spell’s duration ends. The duration must be at least 10 minutes to use it in this manner, but the area cost is one-quarter normal (round down).</p><p><strong>Fire.</strong> Elemental objects created of fire deal 1 point of damage per round to anyone who touches them (normal fire deals 1d6 damage per round).</p><p><strong>Force (6 MP). </strong>Force objects exist both materially and ethereally, affecting incorporeal creatures. They count as forcefields for determining stats.</p><p><strong>Ice.</strong> Elemental objects created of ice deal 1 point of damage per round to anyone who touches them (normal ice deals 1d6 damage per round).</p><p><strong>Lava. </strong>Elemental objects created of lava deal 1 point of damage per round to anyone who touches them (normal lava deals a base of 1d6 damage per round of exposure). You can’t create lava that surrounds and engulfs a creature, but it’s certainly possible to create enough lava to push creatures into.</p><p><strong>Life.</strong> You can create any sort of object of once living matter, such as clothes, wooden desks, food, or boats. You could even create a corpse. (The market price of a corpse varies wildly depending on its nature.) Life is not actually created; “life” in this context means “organic matter.” Food created in this way lasts 15 minutes (this duration does not need to be purchased with additional MP), and if it is consumed by a creature, it sustains the creature as though it were real in every respect.</p><p><strong>Light.</strong> Light creates bright illumination in the spell’s area of effect, and dim light for a further distance equal to half the spell’s radius. For an additional 3 MP, the light can be made so bright that no shadows are cast, and any who see this bright light are subject to a MAG vital attack that inflicts the Blind condition.</p><p><strong>Lightning.</strong> Elemental objects created of lightning deal 1 point of damage per round to anyone who touches them (normal lightning deals 1d6 damage per round).</p><p><strong>Mist</strong>. A fog cloud obscures vision beyond 5'. A creature within 5' has concealment (–2d6 die penalty to hit it). Fog and mist can be dispersed by a moderate wind (11+ mph) in 4 rounds, or by a strong wind (21+ mph) in 1 round.</p><p><strong>Ooze (3 MP).</strong> Ooze objects are semi-solid, and can only be moved through at a rate of 5' per round. Melee attacks made in the area suffer a –1d6 die penalty to attack and damage rolls. Ranged attacks are impossible. The created object looks normal.</p><p><strong>Shadow. </strong>Shadow creates darkness in the spell’s area of effect, and dim light for a further distance equal to half the spell’s radius. Creatures with darksight can see through this area normally. For an additional 1 MP, the darkness becomes impenetrable even to those with darksight, but does not have an additional dim light perimeter.</p><p><strong>Sound. </strong>The spell creates actual, not illusory, sound somewhere within the spell’s range that dissipates normally with distance. The sound is simple and repetitive, and is roughly as loud as four men talking. For an additional 1 MP, the sound can be as complex as a conversation, or simple musical quartet, and as loud as a crowd of shouting men. For 5 MP, the sound can be literally deafening, attacking all who hear it with a MAG vs. Defense check or becoming inflicted with the severe Deaf condition.</p><p><strong>Void.</strong> The spell creates a vacuum, emptying the area of effect of liquids and gases. You can use this to snuff flames or suffocate creatures.</p><p><strong>Water. </strong>The spell creates pure water. Water created in this way to fill one or more drinking vessels lasts 15 minutes (this duration does not need to be purchased by additional MP), and if it is drunk by a creature, it sustains the creature as though it were real in every respect.</p>"
+ },
+ {
+  "id": "EC4zN7pDMODl0Tai",
+  "skill": "creation",
+  "group": "Other",
+  "name": "Pocket Dimension",
+  "costText": "Cost varies",
+  "cost": {
+   "type": "varies"
+  },
+  "description": "<p>You can use create space to create a pocket dimension, with an entrance big enough for you to walk through (though you may choose to make it smaller). You create the entrance anywhere within range. If you are inside, you can close or reopen the entrance with two actions. The area of effect you choose is the size of the pocket dimension, and also defines the cost in MP of the dimension—the MP cost of the pocket dimension is equal to twice the normal area of effect cost. Anything in the area of effect is effectively removed from the rest of the world. The interior of the pocket dimension is bare, and it ends without any apparent solid walls. Temperature and air within are the same as those without when the dimension is created. If the spell’s duration ends, anything in the area of effect is expelled. The pocket dimension expires when the duration of the spell expires. You can include for free items using creation spells up to half the MP cost of the dimension itself (so if you created an 18 MP pocket dimension, it can include up to 9 MP worth of free creations).</p>"
+ },
+ {
+  "id": "ZgEJsVIdKaZRdbHe",
+  "skill": "creation",
+  "group": "Other",
+  "name": "Restrain",
+  "costText": "Cost varies",
+  "cost": {
+   "type": "varies"
+  },
+  "description": "<p>You inflict the Restrained condition. The standard condition costs 2 MP, while the severe condition costs 4 MP. The condition is a temporary one which can be shaken off normally; however, you can make it persistent by doubling this enhancement’s MP cost.</p>"
+ },
+ {
+  "id": "IGt5F5lwOpqvH2I8",
+  "skill": "displacement",
+  "group": "Speed",
+  "name": "Accelerate",
+  "costText": "Cost 5 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 5
+  },
+  "description": "<p>Time for a specific creature is altered to accelerate its thoughts and actions. Each turn, affected creatures can take an extra action.</p>"
+ },
+ {
+  "id": "c2jmoXMDVxdfFFKV",
+  "skill": "displacement",
+  "group": "Speed",
+  "name": "Preternatural Celerity",
+  "costText": "Cost 10 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 10
+  },
+  "description": "<p>Each round for the duration, affected creatures can take two full rounds worth of actions.</p>"
+ },
+ {
+  "id": "tfPl8oIhLRj1Dua0",
+  "skill": "displacement",
+  "group": "Speed",
+  "name": "Speed Flurry",
+  "costText": "Cost 4 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 4
+  },
+  "description": "<p>Once per turn, affected creatures can attack twice as a single action.</p>"
+ },
+ {
+  "id": "iNsjt5GBddWPSi4C",
+  "skill": "displacement",
+  "group": "Chronomancy",
+  "name": "Burst of Time",
+  "costText": "Cost 15 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 15
+  },
+  "description": "<p>At any time during the spell’s duration, an affected creature may gain one free bonus round to act outside the normal flow of time. Only affected creatures can take actions in this free round. You cannot harm creatures, and spells you cast simply tick down their duration with no effect. You can move unattended objects, run away, or cast spells to affect yourself which will function normally. For each additional 2 MP you spend, affected creatures each gain another one round, which can be used at any time.</p>"
+ },
+ {
+  "id": "F6sGDhCiab4GouRZ",
+  "skill": "displacement",
+  "group": "Chronomancy",
+  "name": "Dilated Time",
+  "costText": "Cost 3 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 3
+  },
+  "description": "<p>All creatures, objects, and spell effects in the area age one round. Their effects still occur, so an ongoing spell deals damage for the round, a fire burns one round worth of fuel, and poison runs its course one round faster. Likewise, a spell will end one round sooner. For spells that grant an attribute check to resist on a round by round basis, use the result of the lastmade check to determine effects. Things within the area of effect cannot influence those outside, so if a dilated fuse sets off a bomb in the area, the explosion will be limited to the area of effect. Unwilling creatures in the area of effect must be subject to an attack vs. Mental Defense or they are unaffected. For 6 MP, things age 5 rounds; for 10 MP they age 5 minutes; and for 15 MP they age half a day.</p>"
+ },
+ {
+  "id": "J7RuLKHUx1fVVINp",
+  "skill": "displacement",
+  "group": "Chronomancy",
+  "name": "Grow Plant",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>Non-sentient plants in the area of effect age one day. You can purchase this enhancement multiple times. This effect is natural growth, and is not undone when the spell’s duration ends. Indeed, the spell’s duration doesn’t matter for this effect.</p>"
+ },
+ {
+  "id": "wjz8kkv2h8K8lfYc",
+  "skill": "displacement",
+  "group": "Chronomancy",
+  "name": "Pocket of Time",
+  "costText": "Cost 15 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 15
+  },
+  "description": "<p>The area of effect and everything inside it gain extra time, equal to the spell’s duration. The outside world stands still while the area of effect speeds along. Anything leaving the area of effect loses the effect of this extra time, and returns to the normal flow of time just slightly outside the area. Spell effects created during this time pocket do not continue after this spell ends, so it is useful for resting and healing, but not for actual offense or defense. Unwilling creatures in the area of effect must be subject to an attack vs. Mental Defense. If unsuccessful, they are shunted to outside the area of effect.</p>"
+ },
+ {
+  "id": "acfR2Ru9NkHTl6rr",
+  "skill": "displacement",
+  "group": "Chronomancy",
+  "name": "Slow Time",
+  "costText": "Cost varies",
+  "cost": {
+   "type": "varies"
+  },
+  "description": "<p>You inflict the Slowed condition. The standard condition costs 2 MP, while the extreme condition costs 4 MP. The condition is a temporary one which can be shaken off normally; however, you can make it persistent by doubling this enhancement’s MP cost.</p>"
+ },
+ {
+  "id": "3snRgNRpyVloYoet",
+  "skill": "displacement",
+  "group": "Chronomancy",
+  "name": "Time Hop",
+  "costText": "Cost 4 MP per round",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 4,
+   "unit": "round"
+  },
+  "description": "<p>The Time Hop enhancement lets you skip forward in time 1 round per 4 MP spent. Traveling backward in time is impossible by default; meddling with history is only available in campaigns where the GM wants to introduce the possibility. One time during the spell’s duration, affected creatures can time hop once, using two actions to do so. When a creature time hops, it vanishes, then reappears in the same place after the allotted time passes. For the creature, the transition is instantaneous. If the creature would reappear in a solid object, it instead is shunted to the nearest suitably large open space and takes 2d6 blunt damage.</p>"
+ },
+ {
+  "id": "xphpSNi33Ptv2k7u",
+  "skill": "displacement",
+  "group": "Chronomancy",
+  "name": "Timeless",
+  "costText": "Cost 15 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 15
+  },
+  "description": "<p>The area of effect is removed from time for the spell’s duration. Nothing inside the area of effect changes or can be affected.</p>"
+ },
+ {
+  "id": "KegN0UROQQefzaIZ",
+  "skill": "displacement",
+  "group": "Phasing",
+  "name": "Ghost Touch",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>The attack can harm incorporeal creatures as easily as corporeal ones. If used on a creature, the creature gains the benefits to natural attacks and attacks made without weapons, including spell attacks. If used on an object or weapon, the object grants the benefit to all attacks made with it.</p>"
+ },
+ {
+  "id": "rTxZRlsXzuvuSLZs",
+  "skill": "displacement",
+  "group": "Phasing",
+  "name": "Phasing Attack",
+  "costText": "Cost 3 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 3
+  },
+  "description": "<p>The attack selectively passes through certain types of matter harmlessly, and it only hurts those you want to strike. It ignores armor and shield Soak values, and deals damage normally. If used on a creature, the creature gains the benefits to natural attacks and attacks made without weapons, including spell attacks. If used on an object or weapon, the object grants the benefit to all attacks made with it.</p>"
+ },
+ {
+  "id": "XcSOYeDca6FwdR4v",
+  "skill": "displacement",
+  "group": "Phasing",
+  "name": "Phasing Movement",
+  "costText": "Cost 9 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 9
+  },
+  "description": "<p>This allows you to move through any sort of solid objects as easily as through air, but you are not ethereal and can still be harmed by attacks normally. While traveling through these materials, you can choose to move across any part of the material as if it were solid, allowing you to walk across mud, or climb upward or downward through stone at up to 45 degree angles. You can move at up to half your base speed through solid objects. You still cannot breathe while inside a solid object.</p>"
+ },
+ {
+  "id": "y8jtxW5funWsKKF1",
+  "skill": "displacement",
+  "group": "Projection",
+  "name": "Spirit Wander",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>Spirit Wander simply lets the creature release its spirit from its body. The spirit can travel at the creature’s base speed, vaguely observing the world around it as if through a thin curtain. It can sense the presence, number, and general size of all creatures present, but it can only see clearly or communicate with other spirit wanderers and can in no way influence the real world. The distance the spirit can travel from its body is the same as the normal range of the spell. The creature is aware vaguely of the state of its real body, and can return at any time by using two actions.</p>"
+ },
+ {
+  "id": "UsMzco1MfhMqDnjs",
+  "skill": "displacement",
+  "group": "Projection",
+  "name": "Possession",
+  "costText": "Cost 5 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 5
+  },
+  "description": "<p>The Possession enhancement allows you (or the affected creature) to move its soul into the body of another. First, your (or the creature’s) spirit must leave its own body. You may then choose to enter some sort of receptacle, generally called a “magic jar.” With two actions you can try to possess any living creature your spirit touches, or that is within range of the magic jar. You make a MAG vs. Mental Defense attack, and if you fail, your spirit stays out of its body, and each successive attempt to enter that creature takes a –1d6 die penalty. If the attack succeeds, your spirit enters its body. If you used a magic jar, the creature’s soul is trapped in the jar, but otherwise, its spirit automatically enters your own body. A magic jar costs at least 100 gc to purchase or make. Alternatively, your own body can be the magic jar, in which case your spirits switch places.</p><p>While in the body of another, you can freely move beyond the normal range of the spell. When the spell ends, your spirit leaves the host and tries to return to its own body, and the host’s soul returns to its body. However, you cannot leave the host if neither your original body nor the magic jar is within range. If the spell ends and you cannot reach your original body, you die. This likewise happens to the soul of the host if its body is out of range when the spell ends.</p><p>If either body dies during the spell, both souls must make a Difficult [16] WIL check or die. If both succeed, whoever rolled highest gains permanent possession of the remaining body. If one fails, the other gains possession. If both fail, the remaining body simply dies.</p><p>If the spell is made permanent before its duration ends, however, the souls become comfortable residents of their current locations.</p>"
+ },
+ {
+  "id": "zjjaD2zt9Bh4MRIM",
+  "skill": "displacement",
+  "group": "Projection",
+  "name": "Projection",
+  "costText": "Cost 3 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 3
+  },
+  "description": "<p>The Projection enhancement allows you to send your soul out of your body yet still influence the real world. Your spirit is visible and has all the same qualities as your real body, except that by spending two actions you can return to simply a spirit state, unseen and intangible. Also with two actions you can return to your body. You still cannot move beyond the spell’s normal range. If your spirit body is slain, your spirit returns to your body and are reduced to 0 Health. If this spell is combined with a teleport spell, the range you can roam is determined from the point you teleport to.</p>"
+ },
+ {
+  "id": "pIJ46itP1Lg37aHn",
+  "skill": "displacement",
+  "group": "Teleportation",
+  "name": "Teleport",
+  "costText": "Cost 5 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 5
+  },
+  "description": "<p>One time in the spell’s duration, the affected creature can teleport up to anywhere within spell’s area. This requires two actions. A creature that teleports can bring along any objects it carries.</p><p>If you teleport to somewhere out of your line of sight, you must make a LOG check (see the table below). If you fail, you end up off course by d66% of the distance traveled.</p>"
+ },
+ {
+  "id": "nF2OQjNSpbLc1XDw",
+  "skill": "displacement",
+  "group": "Teleportation",
+  "name": "At-Will Teleport",
+  "costText": "Cost 9 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 9
+  },
+  "description": "<p>For an extra 9 MP on top of your Teleport effect, you can get the At Will enhancement. This gives you the ability to activate the teleport as many times as you want during the spell’s duration. If you individually target this spell, the affected creature or creatures can teleport independently. Each teleportation takes just a single action.</p><p><strong>Familiarity with Destination Difficulty</strong></p><p>Familiar Routine [10]</p><p>Seen Difficult [16]</p><p>Description only Strenuous [21]</p>"
+ },
+ {
+  "id": "kXhrNXGuJcmBl0Xx",
+  "skill": "divination",
+  "group": "Clairvoyance",
+  "name": "Clairvoyance",
+  "costText": "Cost 5 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 5
+  },
+  "description": "<p>The most common use of a divination is to spy on a distant creature, object, or location. To spy on a creature, you make a Magic check, opposed by the target’s Mental Defense. You must have seen the target before. If your MAG check is successful, you can see the immediate surroundings of your target, about a 20' radius (so gigantic creatures may take up all of your view). Your target gets an INT check (opposed by your casting check) to notice that he is being scried upon.</p><p>To be able to hear or use other senses through the divination, or to expand the field of view, requires extra enhancements. To spy on an area or object, make a Challenging [13] MAG check. If you have special vision (darksight, truesight, omnisight), these work normally. This can be combined with Clairaudience. You can also move your viewpoint with telekinesis; the “sensor” counts as a tiny object (1 MP, Speed 5) and requires the movement skill.</p>"
+ },
+ {
+  "id": "C0xdXpGNBUcu3X2E",
+  "skill": "divination",
+  "group": "Clairvoyance",
+  "name": "Clairaudience",
+  "costText": "Cost 2 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 2
+  },
+  "description": "<p>As Clairvoyance, but you hear sounds instead of seeing the target. Sounds from beyond the 20' radius are muffled and unclear. This can be combined with Clairvoyance.</p>"
+ },
+ {
+  "id": "OoZwXTSjtVUw1GoC",
+  "skill": "divination",
+  "group": "Clairvoyance",
+  "name": "Discreet View",
+  "costText": "Cost 2 MP per die",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 2,
+   "unit": "die"
+  },
+  "description": "<p>You can make your scrying harder to notice. You gain +1d6 per 2 MP to the second roll when remote viewing.</p>"
+ },
+ {
+  "id": "TSpwxz1bWUo9JJ0r",
+  "skill": "divination",
+  "group": "Clairvoyance",
+  "name": "Expanded View",
+  "costText": "Cost 1 MP per 10' radius",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 1,
+   "unit": "10' radius"
+  },
+  "description": "<p>Increase the radius of a Clairvoyance field of view by 10'. You can choose this enhancement multiple times.</p>"
+ },
+ {
+  "id": "0AKILMbcemTVTEWM",
+  "skill": "divination",
+  "group": "Comprehenion",
+  "name": "Comprehension",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>Choose one language. Affected creatures understand and can read that language. This can also enable semi-sentient creatures to understand a language in order to convey simple commands. For an additional 1 MP, affected creatures can write in the chosen languages.</p>"
+ },
+ {
+  "id": "mbY93ywWFecss737",
+  "skill": "divination",
+  "group": "Comprehenion",
+  "name": "Comprehension, Full",
+  "costText": "Cost 3 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 3
+  },
+  "description": "<p>Affected creatures understand and can read any language. For an additional 1 MP, affected creatures can write in any language.</p>"
+ },
+ {
+  "id": "sa28KKvRyVMhT92l",
+  "skill": "divination",
+  "group": "Comprehenion",
+  "name": "Decode",
+  "costText": "Cost 5 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 5
+  },
+  "description": "<p>Affected creatures can decipher encrypted text or speech in code.</p>"
+ },
+ {
+  "id": "8BdsH0Jk88Pd6bAY",
+  "skill": "divination",
+  "group": "Vision",
+  "name": "Darksight",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>You or the target gains darksight to the spell’s range for the duration of the spell.</p>"
+ },
+ {
+  "id": "hLZvUS0REX0RDOJa",
+  "skill": "divination",
+  "group": "Vision",
+  "name": "Truesight",
+  "costText": "Cost 2 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 2
+  },
+  "description": "<p>You or the target gains truesight to the spell’s range for the duration of the spell, enabling the creature to see invisible creatures, through illusions, and through disguises.</p>"
+ },
+ {
+  "id": "Tdfu3zsfTTgE2WEu",
+  "skill": "divination",
+  "group": "Vision",
+  "name": "X-ray Sight",
+  "costText": "Cost 5 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 5
+  },
+  "description": "<p>Affected creatures can see through solid objects within the selected range. Darkness still provides concealment, but objects, fog, etc. do not. The creature can choose which objects it wants to see through, such as if it wants to be able to shield itself from a medusa hiding behind a rock.</p>"
+ },
+ {
+  "id": "J9pK0AdX51l8oPOX",
+  "skill": "divination",
+  "group": "Detection",
+  "name": "Dowsing",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>Dowsing is basic detection and location: you determine the direction to the nearest significant quantity of the selected secret. If there are several different things of the chosen type within the area of effect, you are aware of roughly how many there are, and can concentrate on each one by one to determine its location.</p>"
+ },
+ {
+  "id": "TiwjhUwbRv4qVMRv",
+  "skill": "divination",
+  "group": "Detection",
+  "name": "Dowsing, Specific",
+  "costText": "Cost 3 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 3
+  },
+  "description": "<p>As Dowsing, except you choose a specific object or creature you would be able to identify if you saw it, and you sense the direction to it.</p>"
+ },
+ {
+  "id": "ZQxYdQytilzQJvIy",
+  "skill": "divination",
+  "group": "Information",
+  "name": "History Reading",
+  "costText": "Cost 5 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 5
+  },
+  "description": "<p>If you have a creature or object available, you can use this ability to see an overview of the history of the subject. When you make this divination, choose a span of time in history you want to read through. The shorter the span of time, the more specific the details are, and the longer the span, the more general. If you do a reading for a sword’s history in the past week, you will see what battles it has been used in, and who it has killed, but if you try to read the past hundred years on it, you will likely just learn the vague identities of its owners. Using the secret of magic, this enhancement can be used to identify a magical item: name, effects, and methods of activation.</p>"
+ },
+ {
+  "id": "zMmHdEH4ywg7s4gK",
+  "skill": "divination",
+  "group": "Information",
+  "name": "Oracle",
+  "costText": "Cost 2 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 2
+  },
+  "description": "<p>Questions are asked of an entity, whether local or extraplanar. You can ask a nearby tree or a bird, or you can try to contact distant planar entities. You cannot ask the same question through a divination in the same 24 hour period. You receive a short answer to your question. If the question is direct, you will likely receive a simple “yes,” “no,” or “neither” answer. If the question is complex, the answer will be cryptic. The question must relate to the present (within a minute); to ask questions about the past or the future, an additional 2 MP must be spent, and to ask questions about the distant past or future, an additional 5 MP must be spent.</p>"
+ },
+ {
+  "id": "6SqU61RMZO0e115k",
+  "skill": "enchantment",
+  "group": "Charm",
+  "name": "Charm",
+  "costText": "Cost varies",
+  "cost": {
+   "type": "varies"
+  },
+  "description": "<p>You inflict the Afraid, Angry, Charmed, Confused, Manic, or Sleeping condition. The standard condition costs 2 MP, while the extreme condition costs 4 MP. The condition is a temporary one which can be shaken off normally; however, you can make it persistent by doubling this enhancement’s MP cost.</p>"
+ },
+ {
+  "id": "gnMGbso9oWp9H7Sx",
+  "skill": "enchantment",
+  "group": "Charm",
+  "name": "Subtle Enchantment",
+  "costText": "Cost 3 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 3
+  },
+  "description": "<p>The creature is unaware it has been enchanted, and cannot shake off the charm, which lasts for a set duration (which must be purchased). The target’s allies may still attempt to remove the condition. If the spell also contains compulsion enhancements, this enhancement also functions as the Subtle Compulsion enhancement. You do not need to buy both enhancements. Without this enhancement, charmed creatures will be aware that they are being affected.</p>"
+ },
+ {
+  "id": "XE6GXiSnq14wIT5r",
+  "skill": "enchantment",
+  "group": "Charm",
+  "name": "Targeted Enchantment",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>You may designate the focus of an enchanted creature’s emotions as another creature within range. For example, a love spell would normally make the target love the caster; instead you can make the target love a third party. This also goes for anger, fear, and so on.</p>"
+ },
+ {
+  "id": "A2BM7AvN9IlBAPMj",
+  "skill": "evocation",
+  "group": "Damage",
+  "name": "Elemental Damage",
+  "costText": "Cost 1 MP; 2 MP per +1d6 damage",
+  "cost": {
+   "type": "dice",
+   "base": 1,
+   "per": 2,
+   "unit": "d6 damage"
+  },
+  "description": "<p>All Evoke spells deal a base 1d6 points of damage of the secret’s type to all in the spell’s area if you spend 1 MP. You can increase this damage to 2d6 by spending 2 MP instead, and thereafter by an additional 1d6 for each further 2 MP you spend. Note some elements have a bonus effect when you spend 2 or more MP:</p><p><strong>Acid.</strong> Acid coats affected creatures and objects, continuing to deal 1 point of acid damage per round. The acid eventually becomes inert after a number of rounds equal to the MP spent, but it can also be washed off with about one gallon of water for every 5' square of area. A creature can scrape or wipe acid off itself or a comparably-sized object with two actions, though this usually ruins the scraping implement.</p><p><strong>Air.</strong> Intense winds can knock affected creatures across the battlefield. All creatures affected by a single spell are knocked in the same direction, though if the spell has an area of effect you may knock creatures away from a chosen central point. Creatures in the area of effect successfully hit by the spell are blown back 5'. Swarms of tiny flying creatures are dispersed. Clouds of non-magical mist and smoke are dispersed automatically. Larger creatures are unaffected.</p><p><strong>Fire. </strong>The spell’s flames ignite flammable material. The area is illuminated with firelight each round. Only highly flammable materials, such as exposed oil or sheets of paper, catch fire, but for an additional +3 MP materials that can burn but need to be coaxed, such as logs, catch fire, and the flames to 1d6 damage to those who enter or start their turn in the area. Note that to make a living creature catch fire, a critical hit is needed as normal.</p><p><strong>Force.</strong> Force damage cannot affect inanimate objects. However, it harms incorporeal or intangible creatures normally. Force damage has no other side effects.</p><p><strong>Ice.</strong> The spell can freeze affected creatures and objects. Frozen objects become brittle, becoming vulnerable (1d6) to blunt damage. The freezing effect ends at the end of the spell’s duration. Normally only tiny creatures and objects are affected in this manner, but for 2 extra MP it affects small objects and creatures, for 4 extra MP it affects medium objects and creatures, for 6 MP it affects large objects and creatures, and so on (2 MP per size category). The area within an area affected by an ice evocation becomes slippery.</p><p><strong>Lava.</strong> Affected objects become dangerously hot (baking) for the spell’s duration. Creatures are not burned in this way, but if they bear metal armor or weapons, they suffer 1d6 fire damage per round until the spell ends or they drop the metallic objects. This applies both to lava effects, and to general heating which does not involve actual fire or flames.</p><p><strong>Light.</strong> For an extra 3 MP, you can create bright light that will blind those within the area on a successful attack roll. For 5 MP, the bright light will stun them. For 7 MP it will do both.</p><p><strong>Lightning.</strong> Electrical shocks pass through water, attacking anybody in contact with the water but outside the spell’s area of effect, although this damage dissipates by 1d6 damage for every 10' from the point of origin.</p><p><strong>Mist. </strong>Fog flows around barriers and through narrow cracks. Creatures behind cover do not gain cover bonuses against mist spells, and the spell’s area of effect will even bypass barriers if there is a path for the fog to flow.</p><p><strong>Ooze.</strong> Affected areas are coated in slime, which makes it difficult terrain.</p><p><strong>Sound</strong>. The sound can shatter glass and similar materials.</p><p><strong>Water.</strong> Affected creatures and objects in the area are drenched with liquid water. This water can do such things as put out exposed flames in the area, wash away acid and ooze, and cool objects baking because of exposure to lava.</p>"
+ },
+ {
+  "id": "S7UU4GqnMh40tze9",
+  "skill": "healing",
+  "group": "Healing",
+  "name": "Cure Wounds",
+  "costText": "Cost 1 MP; 2 MP per +1d6 Health",
+  "cost": {
+   "type": "dice",
+   "base": 1,
+   "per": 2,
+   "unit": "d6 Health"
+  },
+  "description": "<p>All Heal spells restore a base 1d6 points of Health to all in the spell’s area if you spend 1 MP. You can increase this healing to 2d6 by spending 2 MP instead, and thereafter by an additional 1d6 for each further 2 MP you spend. Remember that a given creature can only benefit from the same source of healing once per day; this enhancement counts as a single source of healing.</p>"
+ },
+ {
+  "id": "uPdiEcWDG1vyEFYJ",
+  "skill": "healing",
+  "group": "Healing",
+  "name": "Regenerate",
+  "costText": "Cost 12 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 12
+  },
+  "description": "<p>The spell regenerates lost body parts no larger than a limb. This is proportional to the creature being healed, and can heal a giant as easily as a pixie.</p>"
+ },
+ {
+  "id": "YNxQqEtgCBRhlHe6",
+  "skill": "healing",
+  "group": "Healing",
+  "name": "Resurrection",
+  "costText": "Cost 18 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 18
+  },
+  "description": "<p>The spell restores to life a creature that has died in the past day. The creature returns with 0 Health, but stabilized. For 25 MP, there is no time limit on how long ago the creature died, as long as it did not die of old age.</p>"
+ },
+ {
+  "id": "77oY2ThsnTmFHIML",
+  "skill": "healing",
+  "group": "Mending",
+  "name": "Mend Objects",
+  "costText": "Cost 1 MP per 2 Health",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 1,
+   "unit": "2 Health"
+  },
+  "description": "<p>The spell mends Health damage in objects at a rate of 2 Health for each MP spent.</p>"
+ },
+ {
+  "id": "NxHCiiLyKK49Z4dU",
+  "skill": "healing",
+  "group": "Mending",
+  "name": "Purify Food",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>You can make up to four pounds of food and drink safe to ingest. This does not neutralize poison already in creatures or on weapons.</p>"
+ },
+ {
+  "id": "hO5tdD2y03OddrGJ",
+  "skill": "healing",
+  "group": "Conditions & Diseases",
+  "name": "Remove Condition",
+  "costText": "Cost 1 or 2 MP",
+  "cost": {
+   "type": "choice",
+   "options": [
+    1,
+    2
+   ]
+  },
+  "description": "<p>You remove one condition from the target. For 1 MP you remove a standard condition; for 2 MP you remove a severe condition.</p>"
+ },
+ {
+  "id": "WbiC1v06aawlJA2J",
+  "skill": "healing",
+  "group": "Conditions & Diseases",
+  "name": "Slow Disease",
+  "costText": "Cost 5 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 5
+  },
+  "description": "<p>. You add one countdown dice to the target’s disease countdown pool. A patient can only benefit from this once per day.</p>"
+ },
+ {
+  "id": "3vfJyaEvYcCoWJ06",
+  "skill": "healing",
+  "group": "Conditions & Diseases",
+  "name": "Cure Disease",
+  "costText": "Cost 9 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 9
+  },
+  "description": "<p>You completely cure one disease, removing it entirely from your target.</p>"
+ },
+ {
+  "id": "mhvSTvyEVGkvOhXv",
+  "skill": "healing",
+  "group": "Conditions & Diseases",
+  "name": "Slow Poison",
+  "costText": "Cost 2 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 2
+  },
+  "description": "<p>For the spell’s duration, poison in the area of effect has no effect. Once the spell elapses, poison takes its usual course.</p>"
+ },
+ {
+  "id": "yFHzUJOLvyUXbx2u",
+  "skill": "healing",
+  "group": "Conditions & Diseases",
+  "name": "Negate Poison",
+  "costText": "Cost 5 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 5
+  },
+  "description": "<p>The spell neutralizes poison in the area. Any poison that enters the area during the spell’s duration is permanently neutralized. Creatures with natural poison abilities are subject to an attack which neutralizes their venom for the duration if successful.</p>"
+ },
+ {
+  "id": "Nd7yjwzYGdKP35oM",
+  "skill": "hex",
+  "group": "",
+  "name": "Attracting",
+  "costText": "Cost 2 MP per 1 Defense",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 2,
+   "unit": "1 Defense"
+  },
+  "description": "<p>The target attracts attacks, which are diverted towards the target. Affected creatures take a penalty to their Defense equal to half the MP spent.</p>"
+ },
+ {
+  "id": "ohsMmPl94LbefQ97",
+  "skill": "hex",
+  "group": "",
+  "name": "Binding",
+  "costText": "Cost 3 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 3
+  },
+  "description": "<p>The opposite of Hedging is called Binding. It traps creatures within a given area, following the same rules as hedging. The binding also includes dimensional movement, so the creature cannot teleport out. If the creature is not entirely inside the area of effect when the spell takes effect, it is not bound. If a creature attacks or otherwise deals damage to the bound creature, it is free to retaliate, but is still bound spatially. If the caster attacks the bound creature, it is freed entirely from the binding.</p>"
+ },
+ {
+  "id": "9QSvlSzVAu3POOjO",
+  "skill": "hex",
+  "group": "",
+  "name": "Binding, Enduring",
+  "costText": "Cost 6 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 6
+  },
+  "description": "<p>As Binding, but affected creatures get only one chance per day to bypass the barrier. Of course, if the duration is less than a day, this benefit is slightly reduced.</p>"
+ },
+ {
+  "id": "IaxZp356Afw3hvaU",
+  "skill": "hex",
+  "group": "",
+  "name": "Binding, Greater",
+  "costText": "Cost 5 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 5
+  },
+  "description": "<p>As Binding, but none of the bound creature’s attacks, spells, or abilities can cross the area of effect.</p>"
+ },
+ {
+  "id": "wrp8DP8eGokPjCCn",
+  "skill": "hex",
+  "group": "",
+  "name": "Curse",
+  "costText": "Cost varies",
+  "cost": {
+   "type": "varies"
+  },
+  "description": "<p>You inflict the Cursed condition. The standard condition costs 2 MP, while the extreme condition costs 4 MP. The condition is a temporary one which can be shaken off normally; however, you can make it persistent by doubling this enhancement’s MP cost.</p>"
+ },
+ {
+  "id": "4tnBxVffhmQR3Ing",
+  "skill": "hex",
+  "group": "",
+  "name": "Vulnerability",
+  "costText": "Cost 4 MP per 1d6 vulnerability",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 4,
+   "unit": "1d6 vulnerability"
+  },
+  "description": "<p>The target becomes vulnerable to one damage type. For every 4 MP spent, the target’s vulnerability increases by 1d6. The caster may choose any single damage type.</p>"
+ },
+ {
+  "id": "gyJ3JwdbSajQ4A9z",
+  "skill": "illusion",
+  "group": "Sound",
+  "name": "Audio Illusion, Average",
+  "costText": "Cost 3 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 3
+  },
+  "description": "<p>Creating an average sound can make noise as loud as a small crowd of shouting men, with one or two articulate sounds. Thus, you could have a simple song with a few instruments, or a conversation. Hiding an average sound can make a roar sound like a soft quack, make one conversation sound like a different one, or reduce the volume by a substantial amount (granting +1d6 to stealth attempts).</p>"
+ },
+ {
+  "id": "rAohKyAhw0G6KEME",
+  "skill": "illusion",
+  "group": "Sound",
+  "name": "Audio Illusion, Complex",
+  "costText": "Cost 5 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 5
+  },
+  "description": "<p>A complex sound can be as loud as a dragon’s roar or an entire parade cheering, and all of it can be as articulate as you want, complete with subtle sounds like kids in the crowd whining to their moms, and the dragon’s roar echoing properly in an opera house. Hiding a complex sound lets you turn any noise into practically anything else of the same volume or quieter. Complete silence is a complex audio illusion which grants +2d6 to stealth attempts.</p>"
+ },
+ {
+  "id": "ydzptkQ8Rg01zoDX",
+  "skill": "illusion",
+  "group": "Sound",
+  "name": "Audio Illusion, Simple",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>Creating a simple sound could create any simple repeating sound, like a growl, laughter, or moan of wind, but nothing articulate. The volume can be no louder than four men talking. Hiding a simple sound could make speech sound like an indistinct murmur, or reduce the volume of a sound slightly.</p>"
+ },
+ {
+  "id": "To8wZUFugu6EdTlx",
+  "skill": "illusion",
+  "group": "Smell",
+  "name": "Olfactory Illusion, Average",
+  "costText": "Cost 3 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 3
+  },
+  "description": "<p>An average olfactory illusion could make the air smell like warm root beer, or make an illusory steak taste real. Hiding an average olfactory sensation would let you fool the scent and taste buds of any human except the finest connoisseurs, and could throw animals off your trail.</p>"
+ },
+ {
+  "id": "hDMfM4cO2k9zVbj3",
+  "skill": "illusion",
+  "group": "Smell",
+  "name": "Olfactory Illusion, Complex",
+  "costText": "Cost 6 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 6
+  },
+  "description": "<p>A complex olfactory illusion can be whatever you want, as complicated and subtle as you like. Similarly, hiding a complex olfactory sensation would let you turn any taste or smell into anything else that isn’t very much more or less strong.</p>"
+ },
+ {
+  "id": "HBdMygAeo7NVhquV",
+  "skill": "illusion",
+  "group": "Smell",
+  "name": "Olfactory Illusion, Simple",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>Creating a simple olfactory sensation can fake intense smells, like blood, sour milk, or ammonia. Hiding a simple olfactory sensation lets you conceal the distinct stench of rotting zombies, or hide your own body odor, but the new smell would be bland.</p>"
+ },
+ {
+  "id": "J2ECgWyOD38s9kGI",
+  "skill": "illusion",
+  "group": "Touch",
+  "name": "Tactile Illusion, Average",
+  "costText": "Cost 4 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 4
+  },
+  "description": "<p>An average tactile sensation could make someone feel they’re being jostled by invisible people, or give a visual illusion of a cat a real texture. Hiding an average tactile sensation would let you make blood gushing from a wound feel like worms crawling across you, and could make a suit of armor feel like a fine royal robe.</p>"
+ },
+ {
+  "id": "qkC2wsYk6tPzGLQM",
+  "skill": "illusion",
+  "group": "Touch",
+  "name": "Tactile Illusion, Complex",
+  "costText": "Cost 8 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 8
+  },
+  "description": "<p>Creating a complex tactile sensation would let you make a person feel like he’s on fire, and would put the finishing touches on an illusion of a beautiful nymph: warm, wet, and covered in fine sand particles from the bank of a stream. Hiding a complex tactile sensation would let you make a real object feel like it is intangible, and could turn a lover’s embrace into the segmented coils of a demon leech.</p>"
+ },
+ {
+  "id": "AAenBuOMrpmMZML0",
+  "skill": "illusion",
+  "group": "Touch",
+  "name": "Tactile Illusion, Simple",
+  "costText": "Cost 2 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 2
+  },
+  "description": "<p>Creating a simple tactile sensation could make the air feel moist and heavy, or make you feel wet. Hiding a simple tactile sensation could make glass feel like sandpaper, give metal a wood grain, or make a fire feel cold. Hiding a tactile sensation won’t stop a person from feeling pain, but it might confuse him as to how to avoid the injury.</p>"
+ },
+ {
+  "id": "t0kAzugWxKBCjIT8",
+  "skill": "illusion",
+  "group": "Sight",
+  "name": "Visual Illusion, Average",
+  "costText": "Cost 3 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 3
+  },
+  "description": "<p>Creating an average visual would let you create a bookshelf with a lot of books that look generally the same, make a ghostly glowing word appear in the air, or create a convincing orc warrior (though if you made several orc warriors, they’d all look alike). Hiding an average visual would allow you to blur your own image as you move, change the appearance of one person to resemble another person, or make an immobile object invisible.</p>"
+ },
+ {
+  "id": "XxuvDlWrwUbnXCiw",
+  "skill": "illusion",
+  "group": "Sight",
+  "name": "Visual Illusion, Complex",
+  "costText": "Cost 5 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 5
+  },
+  "description": "<p>Creating a complex visual would let you make any sort of visual image, no matter how fine the details are.</p><p>You could make the illusion of a full person, complete with distinctive markings, unique pieces of clothing, and an expressive demeanor. Hiding a complex visual can make things invisible even while moving, make a group of sneaking goblins look like harmless ducks, or make a worthless rock look like an ornate bejeweled porcelain egg. Attacks against a blurred creature have a –1d6 die penalty. Attacks against an invisible creature have a –2d6 die penalty.</p>"
+ },
+ {
+  "id": "GFi4Fl8N71MFMrki",
+  "skill": "illusion",
+  "group": "Sight",
+  "name": "Visual Illusion, Simple",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>Creating a simple visual would let you make a fairly drab set of clothes, a wall with a repeating pattern of tiles, or a very rough approximation of a living creature. Hiding a simple visual would let you replace a complicated image with a simple one, like hiding a scar with smooth skin, hiding a secret door with flat stone, or turning an elaborate tapestry into a mono-color rug.</p>"
+ },
+ {
+  "id": "S1w6J4anBvHMKdf7",
+  "skill": "illusion",
+  "group": "Other",
+  "name": "Aura Illusion",
+  "costText": "Cost 3 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 3
+  },
+  "description": "<p>An aura illusion enables you to create a fake magical aura, or to mask an existing aura.</p>"
+ },
+ {
+  "id": "gAwWN4ih3aFljzHV",
+  "skill": "illusion",
+  "group": "Other",
+  "name": "Reactive Illusion",
+  "costText": "Cost 4 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 4
+  },
+  "description": "<p>You can make your illusion react on its own. For example, normally, you could have an illusion of a guard standing watch, shifting occasionally in his stance and appearing to breathe, but not reacting to anyone else. With a simple reactive illusion, the guard would look at and glower slightly at anyone who came by. A standard reactive illusion would let the guard respond to questions with disinterest. A complex reactive illusion would let the guard act exactly as you would want it to if you were there to direct it consciously.</p>"
+ },
+ {
+  "id": "qwjXvFKAyP9fJtvd",
+  "skill": "infliction",
+  "group": "",
+  "name": "Affliction",
+  "costText": "Cost varies",
+  "cost": {
+   "type": "varies"
+  },
+  "description": "<p>You inflict one of the allowed conditions (listed above). A standard condition costs 2 MP, while a severe condition costs 4 MP. The secret needed for the spell depends on the associated element (see the Elements by Attribute table, above). The condition is a temporary one which can be shaken off normally; however, you can make it persistent by doubling this enhancement’s MP cost.</p>"
+ },
+ {
+  "id": "JS6b27L0A2lTvx7l",
+  "skill": "infliction",
+  "group": "",
+  "name": "Age",
+  "costText": "Cost 1 MP per 5 years",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 1,
+   "unit": "5 years"
+  },
+  "description": "<p>You must use the secret of death to age a victim. You increase the recipient creature’s age. The effect lasts for the duration of the spell, but should it cause death, the death is permanent. This enhancement does not affect creatures that don’t age, like undead or constructs. This cannot affect objects.</p>"
+ },
+ {
+  "id": "6fPCB8OrO5iGS5PR",
+  "skill": "infliction",
+  "group": "",
+  "name": "Cause Disease",
+  "costText": "Cost varies",
+  "cost": {
+   "type": "varies"
+  },
+  "description": "<p>You must use the secret of death to inflict disease upon a target. Diseases can be inflicted upon victims. Select one disease. The MP cost of the spell is equal to half the difficulty value of the disease itself. Recovering from a disease requires use of the countdown rules. Diseases do not need a duration component; the disease is inflicted, and is removed using the normal rules for diseases.</p>"
+ },
+ {
+  "id": "hsHSo5g5Rz0UEMuz",
+  "skill": "infliction",
+  "group": "",
+  "name": "Drain Attribute",
+  "costText": "Cost 4 MP per die",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 4,
+   "unit": "die"
+  },
+  "description": "<p>For every 4 MP spent, the recipient suffers –1d6 penalty to attribute checks of the specified type for the duration of the spell. The attribute affected depends on the element used (see the Elements by Attribute table, below).</p><p><strong>Attribute  Element</strong></p><p>Strength Metal</p><p>Agility Fire</p><p>Endurance Earth</p><p>Intuition Air</p><p>Logic Ice</p><p>Willpower Water</p><p>Charisma Lightning</p>"
+ },
+ {
+  "id": "uxqUQrnd9jHHQY2A",
+  "skill": "infusion",
+  "group": "",
+  "name": "Enhance Attribute",
+  "costText": "Cost 4 MP per 1d6",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 4,
+   "unit": "1d6"
+  },
+  "description": "<p>For every 4 MP spent, the recipient gains +1d6 bonus to attribute checks of the specified type for the duration of the spell. The attribute affected depends on the element used.</p><p><strong>Attribute  Element</strong></p><p>Strength Metal</p><p>Agility Fire</p><p>Endurance Earth</p><p>Intuition Air</p><p>Logic Ice</p><p>Willpower Water</p><p>Charisma Lightning</p>"
+ },
+ {
+  "id": "RGTeRoOAEl0NV0CF",
+  "skill": "infusion",
+  "group": "",
+  "name": "Elemental Touch",
+  "costText": "Cost 2 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 2
+  },
+  "description": "<p>the recipient’s natural attacks, or a weapon’s attacks, do damage of the selected element or virtue type. Their very touch gives this nature away—a creature infused with cold will feel icy to the touch.</p>"
+ },
+ {
+  "id": "Hj8ArP1OL03g1Xpu",
+  "skill": "infusion",
+  "group": "",
+  "name": "Youth",
+  "costText": "Cost 1 MP per 5 years",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 1,
+   "unit": "5 years"
+  },
+  "description": "<p>You must use the secret of life to de-age a target. You decrease the recipient creature’s age. The effect lasts for the duration of the spell. This enhancement does not affect objects or creatures that don’t age, like undead or constructs. This cannot be used to kill a target.</p>"
+ },
+ {
+  "id": "UjoPWPDmzt8ZVXgx",
+  "skill": "movement",
+  "group": "Flight",
+  "name": "Fly",
+  "costText": "Cost 8 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 8
+  },
+  "description": "<p>Fly gives the creature a Fly speed equal to its base Speed for the duration of the spell.</p>"
+ },
+ {
+  "id": "4jgLD85lprSIojGq",
+  "skill": "movement",
+  "group": "Flight",
+  "name": "Airwalk",
+  "costText": "Cost 5 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 5
+  },
+  "description": "<p>The creature can walk or stand on clouds as though they were solid ground.</p>"
+ },
+ {
+  "id": "CZc2VH09RU0Z21y5",
+  "skill": "movement",
+  "group": "Flight",
+  "name": "Featherfall",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>Featherfall makes the target fall at a maximum of 60'/round, which is slow enough that it will not take impact damage. Note that this does not reduce the creature’s weight; it simply falls slower.</p>"
+ },
+ {
+  "id": "mkzXKNJrJIm056oR",
+  "skill": "movement",
+  "group": "Flight",
+  "name": "Hover",
+  "costText": "Cost 2 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 2
+  },
+  "description": "<p>Hover allows the creature to travel in a straight horizontal line in mid-air, and downward at any angle, but not upward.</p>"
+ },
+ {
+  "id": "DvQpjZo0AyuPEiAr",
+  "skill": "movement",
+  "group": "Flight",
+  "name": "Levitate",
+  "costText": "Cost 4 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 4
+  },
+  "description": "<p>Levitate allows a creature to move up or down 20' as a single action; only one action per round can be used for this movement.</p>"
+ },
+ {
+  "id": "tkKmnDIuDt3PINPg",
+  "skill": "movement",
+  "group": "Flight",
+  "name": "Jump",
+  "costText": "Cost 1 MP per +5'",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 1,
+   "unit": "+5'"
+  },
+  "description": "<p>Increase your jump distance by 5' horizontally or vertically for each 1 MP spent.</p>"
+ },
+ {
+  "id": "XghlwrpWMtAun12h",
+  "skill": "movement",
+  "group": "Movement Modes",
+  "name": "Burrow",
+  "costText": "Cost varies",
+  "cost": {
+   "type": "varies"
+  },
+  "description": "<p>You can burrow through any material at half your Speed, as long as you pay the MP cost. The MP cost is equal to the Soak score of the material being burrowed through.</p>"
+ },
+ {
+  "id": "ZKQTEpQNV2U7tJHT",
+  "skill": "movement",
+  "group": "Movement Modes",
+  "name": "Snowstep",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>The creature can walk across snow or ice as though they were solid ground, suffering no movement or balance penalties.</p>"
+ },
+ {
+  "id": "r89sNsTUi8Ydwonx",
+  "skill": "movement",
+  "group": "Movement Modes",
+  "name": "Swim",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>The Swim effect gives the creature a Swim speed equal to its base Speed.</p>"
+ },
+ {
+  "id": "zvL5WZcvWdekH7px",
+  "skill": "movement",
+  "group": "Movement Modes",
+  "name": "Waterwalk",
+  "costText": "Cost 2 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 2
+  },
+  "description": "<p>The creature can walk across liquids as though they were solid ground.</p>"
+ },
+ {
+  "id": "utvDaBODbhFeZoGm",
+  "skill": "movement",
+  "group": "Movement Modes",
+  "name": "Free Movement",
+  "costText": "Cost 6 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 6
+  },
+  "description": "<p>Free movement allows creatures to move and attack normally, even under the effect of magical and mundane factors that usually impede movement. This includes paralysis poison, or paralytic compulsion effects. The subject cannot be grappled, held, restrained, grabbed, or pinned. The spell also allows the subject to move and attack normally underwater, but not to breathe water.</p>"
+ },
+ {
+  "id": "KqBLSr6Dgq2zhova",
+  "skill": "movement",
+  "group": "Movement Modes",
+  "name": "Speed",
+  "costText": "Cost 1 MP per +1 Speed",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 1,
+   "unit": "+1 Speed"
+  },
+  "description": "<p>Speed spells increases the speed at which a creature can move for the duration of the spell.</p>"
+ },
+ {
+  "id": "JRQHffICDB24KO1G",
+  "skill": "movement",
+  "group": "Anchoring",
+  "name": "Slow",
+  "costText": "Cost 1 MP per –1 Speed",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 1,
+   "unit": "-1 Speed"
+  },
+  "description": "<p>Slowing spells actually slow creatures, reducing their base movement speeds for all forms of movement. Except when using the Immobilize or Anchor option, a creature’s base movement cannot be reduced below 1.</p>"
+ },
+ {
+  "id": "Xijzt1o2ZV8iPrrM",
+  "skill": "movement",
+  "group": "Anchoring",
+  "name": "Anchor",
+  "costText": "Cost 8 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 8
+  },
+  "description": "<p>If a creature or object is anchored, it cannot move, or be moved from its position at all, even by external forces. This does not paralyze the creature, however, so it can still take actions and defend itself normally. Anchor can be cast on the caster himself to make himself immovable.</p>"
+ },
+ {
+  "id": "dZcOyKzEJZd5tRuE",
+  "skill": "movement",
+  "group": "Anchoring",
+  "name": "Immobilize",
+  "costText": "Cost 5 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 5
+  },
+  "description": "<p>The target gains the Restrained condition and is thus unable to move from its current spot. Additionally, the target cannot move from its spot using magical means of transport, like teleportation.. This does not paralyze the creature, however, so it can still take actions and defend itself normally.</p>"
+ },
+ {
+  "id": "eDDvanXfyS8AVvaZ",
+  "skill": "movement",
+  "group": "Moving Objects",
+  "name": "Telekinesis",
+  "costText": "Cost varies",
+  "cost": {
+   "type": "varies"
+  },
+  "description": "<p>. Telekinesis can be used to move objects or creatures at a Speed of 5. You could cause a wagon to roll forward on its wheels, make a taxidermied bird fly around, or make a chair skitter across the floor. You can also use it for simple manual tasks, such as untying knots or opening doors. You can only control the creature or object while it’s within range. If the creature or object moves beyond the spell’s range, the spell does not end, but you cannot control it until it enters range again. The size of the object you can move is given in the Common Enhancements table. Telekinesis requires concentration, and must have a duration of “concentration” selected.</p>"
+ },
+ {
+  "id": "u5dzfztKSwhyrTi0",
+  "skill": "movement",
+  "group": "Moving Objects",
+  "name": "Telekinetic Thrust",
+  "costText": "Cost 2 MP per 5'",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 2,
+   "unit": "5'"
+  },
+  "description": "<p>This is a focused application of telekinesis. You make a ranged attack using your MAG attribute against a target creature as normal, and shove it 5' for each 2 MP you spend. It is an instantaneous effect, and cannot have a duration attached. If you want to do damage, you need to add the appropriate evoke effect. This applies to creatures of size Large or smaller; the cost doubles for size Enormous (4 MP for 5'), double again for Gigantic (8 MP for 5'), and so on.</p>"
+ },
+ {
+  "id": "64UmioZT3xoLVJQB",
+  "skill": "movement",
+  "group": "Quakes",
+  "name": "Tremor",
+  "costText": "Cost 5 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 5
+  },
+  "description": "<p>The area shakes, and small objects fall off shelves. The entire area is considered difficult terrain for the duration of the spell.</p>"
+ },
+ {
+  "id": "nu3u90iLXXkKDCOi",
+  "skill": "movement",
+  "group": "Quakes",
+  "name": "Earthquake",
+  "costText": "Cost 10 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 10
+  },
+  "description": "<p>The area shakes violently. Cracks appear, and some weak structures tumble. Creatures in the area are subject to an attack vs. Defense or they fall prone. The entire area is considered difficult terrain.</p>"
+ },
+ {
+  "id": "FDF33xE3qoNjn7VN",
+  "skill": "summoning",
+  "group": "",
+  "name": "Summoning",
+  "costText": "Cost 1 MP per die",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 1,
+   "unit": "die"
+  },
+  "description": "<p>The primary enhancement for summoning spells is to buy the power level of creatures you can summon. Note that this does not compel or bind the creature—it is free to act as it wishes upon arrival unless other enhancements are used! Summoning requires an attack roll against the creature’s highest Defense. The cost is 1 MP for each die in the creature’s maximum dice pool.</p>"
+ },
+ {
+  "id": "HcR64jJEuPntrky2",
+  "skill": "transformation",
+  "group": "",
+  "name": "Animate",
+  "costText": "Cost 2 MP per die",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 2,
+   "unit": "die"
+  },
+  "description": "<p>Transform an object into a creature. The object gains a mind and intelligence appropriate to its new form, although the highest LOG, WIL, or CHA attribute it can gain is 3. The cost is 2 MP for each die in the creature’s maximum dice pool.</p>"
+ },
+ {
+  "id": "MRBnkelyr1TFcjWs",
+  "skill": "transformation",
+  "group": "",
+  "name": "Bulk Transform",
+  "costText": "Cost varies",
+  "cost": {
+   "type": "varies"
+  },
+  "description": "<p>Rather than simply changing a surface (as in Difficult Terrain), this transforms bulk material in 5' cubes. The effect must fit within the spell’s area, but in addition the spell costs 3 MP per 5' cube. This also applies to large structures such as castle walls, or to digging out ground (by transforming stone to air or something similar) for the duration of the spell.</p>"
+ },
+ {
+  "id": "1qPErh4ZbgRtbrae",
+  "skill": "transformation",
+  "group": "",
+  "name": "De-Animate",
+  "costText": "Cost 8 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 8
+  },
+  "description": "<p>Transform a creature into an object. To transform an unwilling subject, you must spend an additional 6 MP. This includes the ability to turn creatures to stone (petrification).</p>"
+ },
+ {
+  "id": "Tcjq8Xi6MO8PmFvv",
+  "skill": "transformation",
+  "group": "",
+  "name": "Difficult Terrain",
+  "costText": "Cost 0 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 0
+  },
+  "description": "<p>. Most terrain transformations are able to create difficult terrain. Difficult terrain halves a creature’s Speed unless it has an ability which allows it to move normally in such terrain. Difficult terrain can be caused by snow (ice), mud (ooze or earth), rubble (earth), swamp (water), deep undergrowth (plant), and more.</p>"
+ },
+ {
+  "id": "6YDUKZQ9ZVPfU8vZ",
+  "skill": "transformation",
+  "group": "",
+  "name": "Elemental Damage",
+  "costText": "Cost 0 or 1 MP",
+  "cost": {
+   "type": "choice",
+   "options": [
+    0,
+    1
+   ]
+  },
+  "description": "<p>Damage caused by transformed terrain can do up to 1 point of damage for free. By spending 1 MP, the damage can be increased to 1d6 damage of the appropriate type. This damage is automatic, and requires no attack roll. For more damage, evocation spells must be used instead. Elements useful for damaging effects include lava, acid, plants (thorns), earth (jagged ground), and so on.</p>"
+ },
+ {
+  "id": "yeFqYMhjdgi5ZNA0",
+  "skill": "transformation",
+  "group": "",
+  "name": "Enlarge/Shrink",
+  "costText": "Cost 4 MP per size category",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 4,
+   "unit": "size category"
+  },
+  "description": "<p>You can enlarge or shrink an object or creature.</p>"
+ },
+ {
+  "id": "ym6hI1sveo5bULLf",
+  "skill": "transformation",
+  "group": "",
+  "name": "Immobilize",
+  "costText": "Cost 5 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 5
+  },
+  "description": "<p>An immobilized creature suffers the severe Mobility status when it enters or starts its turn in the area. It can shake this off as normal. An immobilized creature cannot move from its spot on its own power (including flight) but is not paralyzed and can take actions normally. A creature might be immobilized by sticky mud (earth), ooze, grasping plants or even freezing ice.</p>"
+ },
+ {
+  "id": "eqjTVXZAi5AECOdB",
+  "skill": "transformation",
+  "group": "",
+  "name": "Slick",
+  "costText": "Cost 2 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 2
+  },
+  "description": "<p>Slick areas are more slippery even than slippery areas. While a slippery area is merely difficult terrain (half Speed), a slick area is also almost impossible to stand on. Creatures can move safely across slick terrain at a Speed of 1. If they move faster than this, they must make a Difficult [16] AGI check or fall prone, ending their movement for that action. Note that slick areas are difficult terrain, too.</p>"
+ },
+ {
+  "id": "oXT5qhxbR7pTbzcg",
+  "skill": "transformation",
+  "group": "",
+  "name": "Split",
+  "costText": "Cost varies",
+  "cost": {
+   "type": "varies"
+  },
+  "description": "<p>You can split the target into multiple entities (1 MP for each). If transforming a target into multiple creatures, the total cost is that used for the Transform Creature enhancement. They all recombine when the spell ends as long as at least one is left.</p>"
+ },
+ {
+  "id": "5oWhHfWMOZUY3506",
+  "skill": "transformation",
+  "group": "",
+  "name": "Transform Creature",
+  "costText": "Cost 2 MP per die",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 2,
+   "unit": "die"
+  },
+  "description": "<p>Transform a creature into another creature. The target is transformed into a creature of the specified type. To transform an unwilling subject, you must spend an additional 6 MP. The cost is 2 MP for each die in the new creature’s maximum dice pool (minimum 2 MP).</p>"
+ },
+ {
+  "id": "TswcgcDMCMciPIKF",
+  "skill": "transformation",
+  "group": "",
+  "name": "Transform Element",
+  "costText": "Cost 1 MP per 300 gc value or by size",
+  "cost": {
+   "type": "perUnit",
+   "base": 0,
+   "per": 1,
+   "unit": "300 gc value or by size"
+  },
+  "description": "<p>Transform an object into another object of similar size. For example, this can transform scraps of wood into a wagon wheel. This also enables the object’s new form to be of a different material. Use the value or the size of the object, whichever is larger.</p>"
+ },
+ {
+  "id": "yikoeIDZ9A0Ujvkp",
+  "skill": "transformation",
+  "group": "",
+  "name": "Water Breathing",
+  "costText": "Cost 1 MP",
+  "cost": {
+   "type": "fixed",
+   "base": 1
+  },
+  "description": "<p>The target is able to breathe normally underwater. For 2 MP, the target doesn’t need to breathe at all for the spell’s duration.</p><p>Note that the maximum depth/height of a transform effect that alters terrain is 5'. Deeper or taller effects can be achieved by layering effects one atop (or underneath) the other until the desired depth/height is achieved.</p>"
+ }
+]

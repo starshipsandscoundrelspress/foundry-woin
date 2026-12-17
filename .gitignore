@@ -1,0 +1,9 @@
+tests/
+*.bak
+__pycache__/
+
+packs/*
+!packs/_source/
+
+tools/import-equipment.py
+tools/import-woingear.py

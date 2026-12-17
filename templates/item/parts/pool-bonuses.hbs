@@ -1,0 +1,24 @@
+<fieldset class="pool-bonuses">
+  <legend>
+    {{localize "WOIN.PoolBonus.Title"}}
+    <a data-action="addPoolBonus" data-tooltip="WOIN.PoolBonus.Add"><i class="fa-solid fa-plus"></i></a>
+  </legend>
+  <p class="hint">{{localize "WOIN.PoolBonus.Hint"}} {{localize "WOIN.PoolBonus.OptionalHint"}}</p>
+  {{#each poolBonuses as |b|}}
+  <div class="pool-bonus" data-index="{{b.index}}">
+    <select name="system.poolBonuses.{{b.index}}.selector">
+      {{selectOptions @root.selectorOptions selected=b.selectValue valueAttr="value" labelAttr="label"}}
+    </select>
+    {{#if b.isSkill}}
+    <input type="text" name="system.poolBonuses.{{b.index}}.skillName" value="{{b.skillName}}"
+           placeholder="{{localize "WOIN.PoolBonus.SkillName"}}">
+    {{/if}}
+    <input type="number" name="system.poolBonuses.{{b.index}}.dice" value="{{b.dice}}" data-tooltip="WOIN.PoolBonus.Dice">
+    <input type="text" name="system.poolBonuses.{{b.index}}.label" value="{{b.label}}" placeholder="{{localize "WOIN.PoolBonus.Label"}}">
+    <label class="always" data-tooltip="WOIN.PoolBonus.AlwaysHint">
+      <input type="checkbox" name="system.poolBonuses.{{b.index}}.always" {{checked b.always}}> {{localize "WOIN.PoolBonus.Always"}}
+    </label>
+    <a data-action="removePoolBonus" data-tooltip="WOIN.Sheet.Delete"><i class="fa-solid fa-trash"></i></a>
+  </div>
+  {{/each}}
+</fieldset>

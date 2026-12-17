@@ -1,0 +1,5372 @@
+{
+ "folders": [
+  {
+   "_id": "c448xWTK0NeYnoUx",
+   "name": "Herbs",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null,
+   "description": "",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "J2OUZAt4qoLUmctc",
+   "name": "Mounts",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null,
+   "description": "",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "Eb7KVofy3gCpftp7",
+   "name": "Services & Foodstuffs",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null,
+   "description": "",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "dMh4Tq5Vxa4HMsnK",
+   "name": "Cybernetics",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null,
+   "description": "",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "aFOShOWzk6THNHMv",
+   "name": "Drugs",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null,
+   "description": "",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "CtU9R5cDsnnppjSe",
+   "name": "Special Ammunition",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null,
+   "description": "",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  }
+ ],
+ "documents": [
+  {
+   "_id": "1b46QI1u473khv2y",
+   "name": "Abyssal bloom",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Abyssal bloom</td><td>Happiness</td><td>10</td><td>Gum</td><td><em>Challenging [13]</em></td><td>—</td></tr></tbody></table><p>These common herbs are used to create a feeling of well-being or happiness for four hours. They are used recreationally by many and are easily available, though mildly addictive. Users are immune to the Angry and Afraid conditions while under the effect.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "10",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "hisvkwrQUhcZsxhm",
+   "name": "Acorn of the pipemold flower",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Acorn of the pipemold flower</td><td>Healing</td><td>100</td><td>Swallowed</td><td><em>Difficult [16]</em></td><td>medicine</td></tr></tbody></table><p>These acorns are potent indeed. Stored correctly by an experienced herbalist in a vial of vinegar, the acorn becomes brittle and hard. Simply swallowing it is enough to recover 1d6 Health, although doing so is a fairly unpleasant task and requires the recipient to swallow it whole.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "100",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "OZfbNoPDBz3pVS1g",
+   "name": "Alfalfa",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Alfalfa</td><td>Good fortune</td><td>500</td><td>Leaf</td><td><em>Demanding [21]</em></td><td>—</td></tr></tbody></table><p>Alfalfa brings good fortune. Using this herb replenishes a LUC dice pool by one die; any given creature can only benefit from this herb once per day.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "500",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "qBOag7i4VbYLPOJc",
+   "name": "Angelica",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Angelica</td><td>Protection from spirits</td><td>250</td><td>Incense</td><td><em>Demanding [21]</em></td><td>religion</td></tr></tbody></table><p>This herb protects from spirits and is used in exorcisms. It grants +2 Defense vs. spirits for one hour.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "250",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "xN64BLe03wlQe7yE",
+   "name": "Bittervine",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Bittervine</td><td>Pain relief</td><td>30</td><td>Compress</td><td><em>Difficult [16]</em></td><td>medicine</td></tr></tbody></table><p>Painkillers can be used to grant temporary Health—however, the effects wear off, and the temporary Health wears off at the same time. The vine grants 2d6 temporary Health for one hour.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "30",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "vEbDuRnyZqccWBWY",
+   "name": "Blessed bean",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Blessed bean</td><td>Protection from evil</td><td>100</td><td>Soup</td><td><em>Difficult [16]</em></td><td>—</td></tr></tbody></table><p>These beans grant the user a +4 Defense vs. creatures with the Evil virtue for one hour.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "100",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "eUyNtCVyNanAlH8P",
+   "name": "Bulb of the goldbark bud",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Bulb of the goldbark bud</td><td>Concentration</td><td>75</td><td>Chewed</td><td><em>Challenging [13]</em></td><td>Any [magical]</td></tr></tbody></table><p>Sometimes used by student scholars and apprentice wizards, this foul- tasting bulb can be chewed to gain a degree of mental clarity. For one minute, those who chew the bulb gain +1d6 on all Logic-based checks. Unfortunately, there is a side effect: for one hour afterwards, the recipient suffers –1d6 to those same checks.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "75",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "49VsBSBaAv5NIcps",
+   "name": "Chamomile",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Chamomile</td><td>Sleep</td><td>250</td><td>Potion</td><td><em>Demanding [21]</em></td><td>—</td></tr></tbody></table><p>This herb can be turned into a sleep potion. The herbalist makes a LOG check vs. the target’s Vital Defense; if he succeeds, the target falls asleep for 5 minutes.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "250",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "1hNlUY7iks5R0mqX",
+   "name": "Darkberry",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Darkberry</td><td>Darksight</td><td>100</td><td>Tea</td><td><em>Difficult [16]</em></td><td>mining</td></tr></tbody></table><p>The darkberry is a small, sweet fruit with the ability to endow darkvision on those who eat it. Upon consuming the berry, the recipient gains superior darksight for ten minutes.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "100",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "0lbjuYQMGbZQ1O14",
+   "name": "Death seed",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Death seed</td><td>Adrenaline</td><td>100</td><td>Raw</td><td><em>Difficult [16]</em></td><td>—</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "100",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "AU4Fvrwfb3oSWU4u",
+   "name": "Devil’s berry",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Devil’s berry</td><td>Strong pain relief</td><td>50</td><td>Salve</td><td><em>Difficult [16]</em></td><td>medicine</td></tr></tbody></table><p>Painkillers can be used to grant temporary Health—however, the effects wear off, and the temporary Health wears off at the same time. A berry grants 3d6 temporary Health for one hour, but when it wears off, the imbiber loses an additional 1d6 Health.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "50",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "ZiyDU1C43atnLIzY",
+   "name": "Elder bean",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Elder bean</td><td>Antidote</td><td>50</td><td>Tea</td><td><em>Challenging [13]</em></td><td>medicine</td></tr></tbody></table><p>Antidotes work to counteract slow- acting toxins. The elder bean grants poison immunity for one minute.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "50",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "Jg8lv7RLGO6ZT2Q2",
+   "name": "Firedrake petals",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Firedrake petals</td><td>Fire protection</td><td>200</td><td>Ointment</td><td><em>Difficult [16]</em></td><td>—</td></tr></tbody></table><p>Firedrake is a leafy bush, noted for its almost complete imperviousness to fire. Indeed, many craftsmen try to incorporate it into the walls of buildings, but the effects sadly do not last. When crushed and mixed into an ointment, and smeared all over the body, the recipient gains Soak 10 (fire) for one hour.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "200",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "ecpdjcMA9bMPOhvR",
+   "name": "Garlic",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Garlic</td><td>Repel vampires</td><td>250</td><td>Worn</td><td><em>Demanding [21]</em></td><td>religion</td></tr></tbody></table><p>Properly prepared, garlic can repel vampires. This herb grants +4 Defense vs. vampires.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "250",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "3HzF5A0gJycPHEbO",
+   "name": "Gilly flower",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Gilly flower</td><td>Magic resistance</td><td>500</td><td>Smoked</td><td><em>Demanding [21]</em></td><td>—</td></tr></tbody></table><p>A group of very rare, valuable herbs. They are highly addictive, and extremely expensive, but they grant a +4 Defense vs. magic for one hour.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "500",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "9aSAASp6BRryGnTL",
+   "name": "Horsebloom",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Horsebloom</td><td>Disease resistance</td><td>50</td><td>Smoked</td><td><em>Challenging [13]</em></td><td>—</td></tr></tbody></table><p>Immunity boosters are used as preventative herbs; they increase the user’s resistance to disease. Horsebloom gives the user a +2d6 bonus to disease dice pools for one day. These herbs are often used in long-term medical care. Note that the +2d6 bonus is temporary—it wears off after a day (although another dose can be taken at that time).</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "50",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "5X2EHiXNuT7CDIDQ",
+   "name": "Lotus nut",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Lotus nut</td><td>Remove memories</td><td>500</td><td>Nut</td><td><em>Demanding [21]</em></td><td>—</td></tr></tbody></table><p>Lotus nuts are used to remove memories. Developed for trauma victims to help them forget certain events, less beneficial uses were soon found. The herbalist makes a LOG check vs. the target’s Mental Defense; on a success, the last day’s event’s are forgotten. There is a risk that more will be lost: roll 1d6, and on a roll of 6 the user loses one skill rank from a random skill.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "500",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "rgZGIF23igC67ZPV",
+   "name": "Marjoram",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Marjoram</td><td>Ease sickness</td><td>250</td><td>Tea</td><td><em>Demanding [21]</em></td><td>medicine</td></tr></tbody></table><p>Marjoram eases coughs and similar ailments. It removes the Sick condition.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "250",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "BFWwmCHHkkggxU4A",
+   "name": "Mistletoe",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Mistletoe</td><td>Enhance nature magic</td><td>100</td><td>Worn</td><td><em>Difficult [16]</em></td><td>—</td></tr></tbody></table><p>This herb is used by druids and shamans to focus nature magic. Magic using the secret of plants gains +1d6 when this herb is worn by the caster. Mistletoe counts as an implement and does not stack with any other implement.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "100",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "RbhpNnCcr8lpDzyt",
+   "name": "Pepper foil",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Pepper foil</td><td>Oxygenation</td><td>75</td><td>Paste</td><td><em>Challenging [13]</em></td><td>—</td></tr></tbody></table><p>This herb can enable a creature to operate as if they can breathe normally in a zero-oxygen environment (such as underwater) for 5 minutes, or in a low-oxygen environment (like thin mountaintop air) for one hour.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "75",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "iQDwSaLeOT9Ip6W4",
+   "name": "Pipe grass",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Pipe grass</td><td>Tranquilizer</td><td>100</td><td>Oil</td><td><em>Difficult [16]</em></td><td>—</td></tr></tbody></table><p>Tranquilizers are used to put a patient (or victim) to sleep. These are used by hunters, criminals, and also by customers who have trouble with insomnia. The herbalist makes a LOG check vs. the target’s Mental Defense; if he succeeds, the target falls asleep for 5 minutes.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "100",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "eC2nUroNcWDOdDfG",
+   "name": "Queen’s orchid",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Queen’s orchid</td><td>Adrenaline</td><td>30</td><td>Incense</td><td><em>Challenging [13]</em></td><td>—</td></tr></tbody></table><p>A basic, cheap herb which grants the user a temporary burst of strength. This herb gives the user a +1d6 bonus to her STR attribute for one minute. Doses do not stack with each other—taking two does not increase the bonus to +2d6.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "30",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "lOUMRFNTdNu36Wem",
+   "name": "Silver garlic",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Silver garlic</td><td>Protection from undead</td><td>500</td><td>Worn</td><td><em>Demanding [21]</em></td><td>religion</td></tr></tbody></table><p>Silver garlic is a particularly potent form of garlic found near silver mines. It has powerful warding properties against the undead when worn around the neck in the form of a necklace, although the smell can be off-putting. The wearer gains +4 Defense vs. all undead creatures for one hour; however, the wearer suffers a –1d6 penalty to all stealth related activity due to the obvious aroma. The bonus does not stack with the one granted by ordinary garlic.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "500",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "vobnhtE3AYlKR4Do",
+   "name": "Spiderbulb",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Spiderbulb</td><td>Sight</td><td>100</td><td>Under tongue</td><td><em>Difficult [16]</em></td><td>—</td></tr></tbody></table><p>Spiderbulb grows in the ground, and has a pungent, spicy taste and aroma which can sting the eyes. When carefully sliced and placed under the tongue, it heightens the recipient’s senses of sight and hearing for ten minutes, granting +1d6 to all perception- based checks.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "100",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "zdSWJwBJInCK63U2",
+   "name": "Spirit petal",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Spirit petal</td><td>Fake death</td><td>1,000</td><td>Powder</td><td><em>Strenuous [25]</em></td><td>—</td></tr></tbody></table><p>An extremely potent form of metabolic depressor, this herb completely halts metabolism and life signs for 4 hours. The user appears dead to a cursory visual inspection. The user is unconscious during this time.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "1,000",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "Tr1NSS0A4gYTUppn",
+   "name": "Sticky graysap",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Sticky graysap</td><td>Stops bleeding</td><td>100</td><td>Paste</td><td><em>Difficult [16]</em></td><td>medicine</td></tr></tbody></table><p>This sap is made into a paste which is able to stop bleeding. Smeared over a creature’s wounds, it removes the Bleeding condition.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "100",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "rWRAo5JlNbevdpC1",
+   "name": "Stinkfruit",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Stinkfruit</td><td>Ward off hunger</td><td>250</td><td>Eaten</td><td><em>Demanding [21]</em></td><td>—</td></tr></tbody></table><p>These fruits ward off the need for food and water for 24 hours. They are highly addictive, but fortunately they are so much more expensive than actual food and water that there is little risk of them becoming a societal problem.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "250",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "BkOYeZBXEbTVxyoj",
+   "name": "Swamp slime",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Swamp slime</td><td>Cures blindness</td><td>250</td><td>Smeared</td><td><em>Demanding [21]</em></td><td>—</td></tr></tbody></table><p>A disgusting, foul-smelling ointment, when smeared across the eyes swamp slime can cure blindness. Any creature suffering from the Blind condition due to illness, poison, or other effects, but not including situations where vision is merely obscured, has its sight restored.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "250",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "3QFtiYGJz0MVmDk8",
+   "name": "Tanglethorn",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Tanglethorn</td><td>Mild antibiotic</td><td>5</td><td>Jelly</td><td><em>Challenging [13]</em></td><td>medicine</td></tr></tbody></table><p>An antibiotic jelly which can treat small injuries. Application of tanglethorn cures 1 point of Health. However, a person can only benefit from it once per day.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "5",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "MRccbyW36CiD56kB",
+   "name": "Thunder flower",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Thunder flower</td><td>Truth drug</td><td>250</td><td>Tea</td><td><em>Demanding [21]</em></td><td>—</td></tr></tbody></table><p>Truth herbs like thunder flower compel the imbiber to talk truthfully. In reality, they’re not a guarantee—the herbalist makes a LOG check vs. the target’s Mental Defense. The herb wears off after just 20 minutes.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "250",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "VqdvTg67Q6eNEt8d",
+   "name": "Violet mold",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Violet mold</td><td>Quick reactions</td><td>100</td><td>Brewed</td><td><em>Difficult [16]</em></td><td>—</td></tr></tbody></table><p>Violet mold increases cognitive processing, awareness, and reaction speed. It adds +1d6 to Initiative checks for one hour, and is mildly addictive.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "100",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "mCAIzgsQzNRdHlTU",
+   "name": "Whistling vine",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Whistling vine</td><td>Youth</td><td>1,000</td><td>Ointment</td><td><em>Strenuous [25]</em></td><td>—</td></tr></tbody></table><p>Anti-aging herbs are applied monthly, and each application effectively reduces the user’s age by 1d6 years. However, they are slightly addictive. If an application is missed, the user ages 3d6 years (but will not age beyond his actual, natural age).</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "1,000",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "EsXtf3UgwnHqtBDq",
+   "name": "Yellow bark",
+   "type": "equipment",
+   "img": "icons/svg/oak.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Herb</th><th>Use</th><th>Cost (gc)</th><th>Preparation</th><th>Difficulty</th><th>Alternate Skills</th></tr></thead><tbody><tr><td>Yellow bark</td><td>Cures madness</td><td>250</td><td>Incense</td><td><em>Demanding [21]</em></td><td>medicine</td></tr></tbody></table><p>The yellow bark of the yewclaw is a wonderful way to ease the strain of madness on an afflicted person. Burnt as an incense, and deeply inhaled, the resultant smoke calms the mind, suppressing a short-term madness completely, and easing a long-term madness for one hour.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "250",
+    "category": "herb",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "c448xWTK0NeYnoUx",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "3FyuEq5qVq82Mdq5",
+   "name": "Camel",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Mount</th><th>Cost (gc)</th><th>Size</th><th>Carry (lbs.)</th><th>Speed</th><th>Jump (ft.)</th></tr></thead><tbody><tr><td>Camel</td><td>175</td><td>L</td><td>1d6+1 × 100</td><td>3d6–2</td><td>2d6+4/1d6</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "175",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "HpfCvzh3yzidcFZG",
+   "name": "Dog, riding",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Mount</th><th>Cost (gc)</th><th>Size</th><th>Carry (lbs.)</th><th>Speed</th><th>Jump (ft.)</th></tr></thead><tbody><tr><td>Dog, riding</td><td>100</td><td>S</td><td>3d6+2 × 10</td><td>3d6</td><td>3d6/1d6+2</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "100",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "3tgf856algOASGri",
+   "name": "Donkey",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Mount</th><th>Cost (gc)</th><th>Size</th><th>Carry (lbs.)</th><th>Speed</th><th>Jump (ft.)</th></tr></thead><tbody><tr><td>Donkey</td><td>30</td><td>M</td><td>3d6 × 10</td><td>2d6</td><td>1d6+2/1d6–1</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "30",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "qlGyoUrd4uq1Illh",
+   "name": "Eagle, giant",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Mount</th><th>Cost (gc)</th><th>Size</th><th>Carry (lbs.)</th><th>Speed</th><th>Jump (ft.)</th></tr></thead><tbody><tr><td>Eagle, giant</td><td>12,000</td><td>E</td><td>1d6+2 × 100</td><td>3d6+6</td><td>Flight</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "12,000",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "VMOpoTnaPuH089lD",
+   "name": "Elephant",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Mount</th><th>Cost (gc)</th><th>Size</th><th>Carry (lbs.)</th><th>Speed</th><th>Jump (ft.)</th></tr></thead><tbody><tr><td>Elephant</td><td>2,500</td><td>E</td><td>3d6 × 100</td><td>2d6</td><td>—</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "2,500",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "JL2XwC34E8RmuHz8",
+   "name": "Griffon",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Mount</th><th>Cost (gc)</th><th>Size</th><th>Carry (lbs.)</th><th>Speed</th><th>Jump (ft.)</th></tr></thead><tbody><tr><td>Griffon</td><td>10,000</td><td>L</td><td>1d6 × 100</td><td>3d6+4</td><td>Flight</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "10,000",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "IuknGzY5H1NMnlER",
+   "name": "Horse, heavy warhorse",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Mount</th><th>Cost (gc)</th><th>Size</th><th>Carry (lbs.)</th><th>Speed</th><th>Jump (ft.)</th></tr></thead><tbody><tr><td>Horse, heavy warhorse</td><td>1,500</td><td>L</td><td>1d6+2 × 100</td><td>3d6</td><td>2d6+2/1d6+4</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "1,500",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "6TpAn8nIl7U7gTRR",
+   "name": "Horse, light warhorse",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Mount</th><th>Cost (gc)</th><th>Size</th><th>Carry (lbs.)</th><th>Speed</th><th>Jump (ft.)</th></tr></thead><tbody><tr><td>Horse, light warhorse</td><td>1,000</td><td>L</td><td>1d6 × 100</td><td>3d6</td><td>2d6+4/1d6+4</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "1,000",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "cgp1aTIgm7KQyNVH",
+   "name": "Horse, riding",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Mount</th><th>Cost (gc)</th><th>Size</th><th>Carry (lbs.)</th><th>Speed</th><th>Jump (ft.)</th></tr></thead><tbody><tr><td>Horse, riding</td><td>150</td><td>L</td><td>1d6 × 100</td><td>3d6+2</td><td>3d6/2d6+3</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "150",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "MlxaAeYsgXen6DRk",
+   "name": "Mule",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Mount</th><th>Cost (gc)</th><th>Size</th><th>Carry (lbs.)</th><th>Speed</th><th>Jump (ft.)</th></tr></thead><tbody><tr><td>Mule</td><td>40</td><td>M</td><td>2d6 × 20</td><td>2d6–1</td><td>1d6/1d6+2</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "40",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "8e83FCuXnmL8lz8S",
+   "name": "Pony",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Mount</th><th>Cost (gc)</th><th>Size</th><th>Carry (lbs.)</th><th>Speed</th><th>Jump (ft.)</th></tr></thead><tbody><tr><td>Pony</td><td>50</td><td>M</td><td>3d6 × 10</td><td>2d6+2</td><td>2d6+2/1d6+1</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "50",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "eTH2vQ740goGtqSl",
+   "name": "Tiger",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Mount</th><th>Cost (gc)</th><th>Size</th><th>Carry (lbs.)</th><th>Speed</th><th>Jump (ft.)</th></tr></thead><tbody><tr><td>Tiger</td><td>4,000</td><td>L</td><td>1d6+2 × 100</td><td>3d6</td><td>3d6+5/2d6</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "4,000",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "zyTDe5SMnjDTUaRp",
+   "name": "Wolf, great",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Mount</th><th>Cost (gc)</th><th>Size</th><th>Carry (lbs.)</th><th>Speed</th><th>Jump (ft.)</th></tr></thead><tbody><tr><td>Wolf, great</td><td>600</td><td>L</td><td>3d6 × 20</td><td>3d6–1</td><td>3d6+5/2d6</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "600",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "ooJ9KK85EF1qKorO",
+   "name": "Cloth",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Barding</th><th>Medium Size Cost (gc)</th><th>Soak</th></tr></thead><tbody><tr><td>Cloth</td><td>30</td><td>2</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "3csYzsz6thldTgJM",
+   "name": "Padded",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Barding</th><th>Medium Size Cost (gc)</th><th>Soak</th></tr></thead><tbody><tr><td>Padded</td><td>35</td><td>2</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "NlvrYnFY7XDFauFY",
+   "name": "Hide",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Barding</th><th>Medium Size Cost (gc)</th><th>Soak</th></tr></thead><tbody><tr><td>Hide</td><td>40</td><td>3</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "OMgaiKum3VhtLdCW",
+   "name": "Leather",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Barding</th><th>Medium Size Cost (gc)</th><th>Soak</th></tr></thead><tbody><tr><td>Leather</td><td>50</td><td>4</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "leC7mP6LT9LwzxKU",
+   "name": "Ringmail",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Barding</th><th>Medium Size Cost (gc)</th><th>Soak</th></tr></thead><tbody><tr><td>Ringmail</td><td>70</td><td>5</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "IUTgE6PsZKkWAvjX",
+   "name": "Scalemail",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Barding</th><th>Medium Size Cost (gc)</th><th>Soak</th></tr></thead><tbody><tr><td>Scalemail</td><td>130</td><td>6</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "T8OfmONrW0hmyLdm",
+   "name": "Chainmail",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Barding</th><th>Medium Size Cost (gc)</th><th>Soak</th></tr></thead><tbody><tr><td>Chainmail</td><td>250</td><td>6</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "sIsCdgwS0xhBKpFJ",
+   "name": "Platemail",
+   "type": "equipment",
+   "img": "icons/svg/pawprint.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Barding</th><th>Medium Size Cost (gc)</th><th>Soak</th></tr></thead><tbody><tr><td>Platemail</td><td>2,000</td><td>9</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "",
+    "category": "mount",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "J2OUZAt4qoLUmctc",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "N0Hn9a2dV1QWgx4g",
+   "name": "Carriage, per mile",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>Carriage, per mile</td><td>1</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "1",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "O5Bo37nfCITT8d65",
+   "name": "Drink, beer",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>Drink, beer</td><td>2</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "2",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "Eaj21AZzRa41dCCQ",
+   "name": "Drink, coffee, tea",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>Drink, coffee, tea</td><td>1</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "1",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "6SLCpNv2Jm3CEhQW",
+   "name": "Drink, spirit, common",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>Drink, spirit, common</td><td>3</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "3",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "eelc54sysSxqxb8X",
+   "name": "Drink, spirit, exotic",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>Drink, spirit, exotic</td><td>10</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "10",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "I81T5x2v5wrNnLa3",
+   "name": "Inn, average, per night",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>Inn, average, per night</td><td>20</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "20",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "g8cwdmroTRJ6ynuq",
+   "name": "Inn, cheap, per night",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>Inn, cheap, per night</td><td>5</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "5",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "3YxLda4mJyMPhvxO",
+   "name": "Inn, luxury, per day",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>Inn, luxury, per day</td><td>100</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "100",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "fAbXpIbaUog2QM2J",
+   "name": "Meal, restaurant, luxury",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>Meal, restaurant, luxury</td><td>25</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "25",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "53vzL3pPJA0FOsIy",
+   "name": "Meal, restaurant, typical",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>Meal, restaurant, typical</td><td>7</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "7",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "1VAY4snZsZeRQV5a",
+   "name": "Meal, street vendor",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>Meal, street vendor</td><td>3</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "3",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "87kNyBusNVKnMGXc",
+   "name": "Meal, tavern",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>Meal, tavern</td><td>5</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "5",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "r18EHLvJt4G3vgCP",
+   "name": "Messenger, per mile",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>Messenger, per mile</td><td>0.5</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "0.5",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "dwP3zP4JZaCK1NmA",
+   "name": "River crossing",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>River crossing</td><td>2</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "2",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "cJIF1dkDFZ71FSTl",
+   "name": "Ship, basic, per mile",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>Ship, basic, per mile</td><td>1</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "1",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "5ob4zBmsgWfkGtp4",
+   "name": "Ship, luxury, per mile",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>Ship, luxury, per mile</td><td>4</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "4",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "SxKE5cVk6Ehba6AY",
+   "name": "Theater, play or show",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>Theater, play or show</td><td>20</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "20",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "yTy1t2JwO7teWpYe",
+   "name": "Wagon, per mile",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>Wagon, per mile</td><td>0.5</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "0.5",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "UkyDkG6FyxTD1a7L",
+   "name": "Scribe, per page",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>Scribe, per page</td><td>1</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "1",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "euPtP1YacKOiXQmU",
+   "name": "Bath, hot, private",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>Bath, hot, private</td><td>0.5</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "0.5",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "MX2hobFQ4nfkPIwv",
+   "name": "Bath, public",
+   "type": "equipment",
+   "img": "icons/svg/coins.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Services</th><th>Cost (gc)</th></tr></thead><tbody><tr><td>Bath, public</td><td>0.1</td></tr></tbody></table>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "0.1",
+    "category": "service",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "folder": "Eb7KVofy3gCpftp7",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "Ehb2njpxMpXkcNyL",
+   "name": "Artificial arm",
+   "type": "equipment",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Enhancement</th><th>Type</th><th>Cost (cr)</th><th>Effect</th></tr></thead><tbody><tr><td>Artificial arm</td><td>Major</td><td>100,000</td><td>+1d6 to STRENGTH dice pool</td></tr></tbody></table><p><strong>Artificial Limbs.</strong> Artificial arms and legs interface directly with nerves and work exactly like a regular limb – albeit stronger and faster. Arms add to STRENGTH, and legs increase AGILITY (cumulatively, so a full set of four limbs adds +2d6 STR and +2d6 AGI).</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": true,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "100,000",
+    "category": "cybernetic",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [
+     {
+      "selector": "attr:str",
+      "dice": 1,
+      "label": "",
+      "always": true
+     }
+    ],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "dMh4Tq5Vxa4HMsnK",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "a1v1NyKcSCJKFDQf",
+   "name": "Artificial leg",
+   "type": "equipment",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Enhancement</th><th>Type</th><th>Cost (cr)</th><th>Effect</th></tr></thead><tbody><tr><td>Artificial leg</td><td>Major</td><td>125,000</td><td>+1d6 to AGILITY dice pool</td></tr></tbody></table><p><strong>Artificial Limbs.</strong> Artificial arms and legs interface directly with nerves and work exactly like a regular limb – albeit stronger and faster. Arms add to STRENGTH, and legs increase AGILITY (cumulatively, so a full set of four limbs adds +2d6 STR and +2d6 AGI).</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": true,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "125,000",
+    "category": "cybernetic",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [
+     {
+      "selector": "attr:agi",
+      "dice": 1,
+      "label": "",
+      "always": true
+     }
+    ],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "dMh4Tq5Vxa4HMsnK",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "GFCG9MWxe6Bq9I19",
+   "name": "Digiclaws",
+   "type": "equipment",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Enhancement</th><th>Type</th><th>Cost (cr)</th><th>Effect</th></tr></thead><tbody><tr><td>Digiclaws</td><td>Minor</td><td>100,000</td><td>+1d6 natural damage</td></tr></tbody></table><p><strong>Digiclaws.</strong> These sharp metal talons are hidden within the fingertips and release or detract as a reaction. A creature with digiclaws increases its natural damage by +1d6 and may inflict slashing or piercing damage. Characters or creatures with natural claws (including felans) cannot benefit from this enhancement.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": true,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "100,000",
+    "category": "cybernetic",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": [
+     {
+      "stat": "unarmedDice",
+      "value": 1,
+      "damageType": "",
+      "label": ""
+     }
+    ]
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "dMh4Tq5Vxa4HMsnK",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "dYr9hooufnLuCYjW",
+   "name": "Durarmor/sub-dermal plating",
+   "type": "equipment",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Enhancement</th><th>Type</th><th>Cost (cr)</th><th>Effect</th></tr></thead><tbody><tr><td>Durarmor/sub-dermal plating</td><td>Major</td><td>200,000</td><td>SOAK 5</td></tr></tbody></table><p><strong>Durarmor/sub-dermal plating.</strong> Durarmor is a more substantial, advanced form of duraskin - an actual layer of armor under the skin. Flexible layers of resilient duranium increase a character’s natural SOAK by 5.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": true,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "200,000",
+    "category": "cybernetic",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": [
+     {
+      "stat": "soakNatural",
+      "value": 5,
+      "damageType": "",
+      "label": ""
+     }
+    ]
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "dMh4Tq5Vxa4HMsnK",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "5Wtrh9EQSvNQO5NM",
+   "name": "Duraskin",
+   "type": "equipment",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Enhancement</th><th>Type</th><th>Cost (cr)</th><th>Effect</th></tr></thead><tbody><tr><td>Duraskin</td><td>Major</td><td>50,000</td><td>SOAK 2, SOAK 5 (fire)</td></tr></tbody></table><p><strong>Duraskin.</strong> Duraskin is a skin transplant. The material is tougher than regular skin, as well as being fairly fireproof. It has a slight yellow tinge, however.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": true,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "50,000",
+    "category": "cybernetic",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": [
+     {
+      "stat": "soakNatural",
+      "value": 2,
+      "damageType": "",
+      "label": ""
+     },
+     {
+      "stat": "soakNatural",
+      "value": 5,
+      "damageType": "heat",
+      "label": ""
+     }
+    ]
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "dMh4Tq5Vxa4HMsnK",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "DQPnXEs8GDmaPTuo",
+   "name": "Exosuit, partial",
+   "type": "equipment",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Enhancement</th><th>Type</th><th>Cost (cr)</th><th>Effect</th></tr></thead><tbody><tr><td>Exosuit, partial</td><td>Major</td><td>75,000</td><td>+1d6 to STRENGTH dice pool</td></tr></tbody></table><p><strong>Exosuit.</strong> Exosuits are old-fashioned, almost primitive forms of cybernetics. They consist of frameworks on the outside of the body which tap directly in to the wearer’s nervous system, almost like an integrated suit of power armor. A partial exosuit covers just the upper half of the body, while a full exosuit includes the legs.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": true,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "75,000",
+    "category": "cybernetic",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [
+     {
+      "selector": "attr:str",
+      "dice": 1,
+      "label": "",
+      "always": true
+     }
+    ],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "dMh4Tq5Vxa4HMsnK",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "QlUYS93UdfXBY8Vs",
+   "name": "Exosuit, full",
+   "type": "equipment",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Enhancement</th><th>Type</th><th>Cost (cr)</th><th>Effect</th></tr></thead><tbody><tr><td>Exosuit, full</td><td>Major</td><td>175,000</td><td>+1d6 to STRENGTH, +1d6 to AGILITY</td></tr></tbody></table><p><strong>Exosuit.</strong> Exosuits are old-fashioned, almost primitive forms of cybernetics. They consist of frameworks on the outside of the body which tap directly in to the wearer’s nervous system, almost like an integrated suit of power armor. A partial exosuit covers just the upper half of the body, while a full exosuit includes the legs.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": true,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "175,000",
+    "category": "cybernetic",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [
+     {
+      "selector": "attr:str",
+      "dice": 1,
+      "label": "",
+      "always": true
+     },
+     {
+      "selector": "attr:agi",
+      "dice": 1,
+      "label": "",
+      "always": true
+     }
+    ],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "dMh4Tq5Vxa4HMsnK",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "4vPFnv4LQ5cQ9Hgo",
+   "name": "Hormonal regulators",
+   "type": "equipment",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Enhancement</th><th>Type</th><th>Cost (cr)</th><th>Effect</th></tr></thead><tbody><tr><td>Hormonal regulators</td><td>Minor</td><td>30,000</td><td>+1d6 to social interactions three times per day</td></tr></tbody></table><p><strong>Hormonal Regulators.</strong> A character with hormonal regulators is able to expel gathered hormones of various types for the appropriate situation. Three timesper day the character may add +1d6 to a social attribute check with another living creature.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": true,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "30,000",
+    "category": "cybernetic",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [
+     {
+      "selector": "attr:cha",
+      "dice": 1,
+      "label": "",
+      "always": false
+     }
+    ],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "dMh4Tq5Vxa4HMsnK",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "DK0uVWBIQoT3Fbsq",
+   "name": "Injector implant",
+   "type": "equipment",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Enhancement</th><th>Type</th><th>Cost (cr)</th><th>Effect</th></tr></thead><tbody><tr><td>Injector implant</td><td>Minor</td><td>18,000</td><td>One drug type, injects as a free action</td></tr></tbody></table><p><strong>Injector Implants.</strong> An injector implant stores a chemical or drug for rapid deployment as a free action. The implant stores three uses of the drug before it needs to be refilled.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": true,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "18,000",
+    "category": "cybernetic",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "dMh4Tq5Vxa4HMsnK",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "w5JxTNmRzi4SnyX1",
+   "name": "Input jacks",
+   "type": "equipment",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Enhancement</th><th>Type</th><th>Cost (cr)</th><th>Effect</th></tr></thead><tbody><tr><td>Input jacks</td><td>Minor</td><td>50,000</td><td>+1d6 to computer operations</td></tr></tbody></table><p><strong>Input Jacks.</strong> These attachments allow you to interface with any electronic system (so long as it has an output), granting a +1d6 bonus to computer operations and cracking checks.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": true,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "50,000",
+    "category": "cybernetic",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [
+     {
+      "selector": "skill:computers",
+      "dice": 1,
+      "label": "",
+      "always": true
+     }
+    ],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "dMh4Tq5Vxa4HMsnK",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "xd3qJCTsH1loYCd7",
+   "name": "Memory chip",
+   "type": "equipment",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Enhancement</th><th>Type</th><th>Cost (cr)</th><th>Effect</th></tr></thead><tbody><tr><td>Memory chip</td><td>Minor</td><td>25,000</td><td>+1d6 to LOG dice pool</td></tr></tbody></table><p><strong>Memory Chip.</strong> Memory chips increase a characters LOG attribute. Multiple chips can be implanted, which work cumulatively, but every two chips reduces the character’s WIL dice pool by 1d6 as their sense of self is gradually eroded. Skill implants count towards this total.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": true,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "25,000",
+    "category": "cybernetic",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [
+     {
+      "selector": "attr:log",
+      "dice": 1,
+      "label": "",
+      "always": true
+     }
+    ],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "dMh4Tq5Vxa4HMsnK",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "yZ0jU8PiIMPUrSJ3",
+   "name": "Olfactory sensors",
+   "type": "equipment",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Enhancement</th><th>Type</th><th>Cost (cr)</th><th>Effect</th></tr></thead><tbody><tr><td>Olfactory sensors</td><td>Minor</td><td>25,000</td><td>+1d6 to smell-based INT checks</td></tr></tbody></table><p><strong>Olfactory Sensors.</strong> This cybernetic alteration laces the character’s nasal cavities with a mesh of metal that vastly increases its sense of smell, granting a +1d6 bonus to relevant checks (if the creature already has a scent-based bonus, this is cumulative).</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": true,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "25,000",
+    "category": "cybernetic",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [
+     {
+      "selector": "attr:int",
+      "dice": 1,
+      "label": "",
+      "always": false
+     }
+    ],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "dMh4Tq5Vxa4HMsnK",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "3HHGQKEFTCn43eJ8",
+   "name": "Psionic scrambler",
+   "type": "equipment",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Enhancement</th><th>Type</th><th>Cost (cr)</th><th>Effect</th></tr></thead><tbody><tr><td>Psionic scrambler</td><td>Minor</td><td>50,000</td><td>+5 MENTAL DEFENSE</td></tr></tbody></table><p><strong>Psionic Scrambler.</strong> This crude cranial implant helps protect the user against psionic attacks. However, someone with this implant automatically has a PSI attribute of 0.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": true,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "50,000",
+    "category": "cybernetic",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": [
+     {
+      "stat": "defenseMental",
+      "value": 5,
+      "damageType": "",
+      "label": ""
+     }
+    ]
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "dMh4Tq5Vxa4HMsnK",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "LNisWWjqHl6YP52t",
+   "name": "Retinal implant",
+   "type": "equipment",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Enhancement</th><th>Type</th><th>Cost (cr)</th><th>Effect</th></tr></thead><tbody><tr><td>Retinal implant</td><td>Minor</td><td>15,000</td><td>Night, telescopic, magnifying, infra-red</td></tr></tbody></table><p><strong>Retinal Implants.</strong> These implants grant permanent powers of enhanced vision. A basic implant grants one ability from the list below (a character can have a different implant in each eye). More advanced implants offer multiple abilities in one device at the cost of the total value of each ability separately multiplied by the number of abilities.</p><p>Night vision This enables the user to see in darkness for 60’. Grants an environmental die in darkness or lowlight.</p><p>Telescopic This doubles the user’s visual range and increases range increments on weapons by 50%.</p><p>Magnifying This enables the user to see tiny details, increasing the chance to spot clues by a +1d6 bonus.</p><p>Infra-red This is a little like night vision, but has a longer range and only reveals objects or creatures which give off heat. Grants an environmental die in darkness, but not low-light.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": true,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "15,000",
+    "category": "cybernetic",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "dMh4Tq5Vxa4HMsnK",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "jmxdBavqWLjomfC6",
+   "name": "Skeletal reinforcement",
+   "type": "equipment",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Enhancement</th><th>Type</th><th>Cost (cr)</th><th>Effect</th></tr></thead><tbody><tr><td>Skeletal reinforcement</td><td>Major</td><td>110,000</td><td>+1d6 to ENDURANCE dice pool</td></tr></tbody></table><p><strong>Skeletal Reinforcement.</strong> This lengthy and painful procedure fortifies a character’s entire skeleton, bracing bones with layers of duranium. The over result is that the character’s stamina is increased overall, as well as the ability to withstand physical damage.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": true,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "110,000",
+    "category": "cybernetic",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [
+     {
+      "selector": "attr:end",
+      "dice": 1,
+      "label": "",
+      "always": true
+     }
+    ],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "dMh4Tq5Vxa4HMsnK",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "5ObeQooRNxdOLTYN",
+   "name": "Skill implant",
+   "type": "equipment",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Enhancement</th><th>Type</th><th>Cost (cr)</th><th>Effect</th></tr></thead><tbody><tr><td>Skill implant</td><td>Minor</td><td>15,000</td><td>1 new skill at 1d6</td></tr></tbody></table><p><strong>Skill Implant.</strong> A chip similar to the memory chip, a skill implant gives a character a brand new skill. Implants only grant a basic level of proficiency in the skill. Multiple chips can be implanted, with different skills, but every two chips reduces the character’s WIL dice pool by 1d6 as his sense of self is gradually eroded. Memory chips count towards this total.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": true,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "15,000",
+    "category": "cybernetic",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "dMh4Tq5Vxa4HMsnK",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "MtRIhYKFF5U5D2qZ",
+   "name": "Static dynamo",
+   "type": "equipment",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Enhancement</th><th>Type</th><th>Cost (cr)</th><th>Effect</th></tr></thead><tbody><tr><td>Static dynamo</td><td>Major</td><td>50,000</td><td>Discharge energy as an attack</td></tr></tbody></table><p><strong>Static Dynamo.</strong> A character with this modification is capable of storing up an impressive charge of energy. Three times per day when hit with a melee attack, they may release some of this energy on their attacker, dealing an amount of damage equal to the character’s total number of career grades.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": true,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "50,000",
+    "category": "cybernetic",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "dMh4Tq5Vxa4HMsnK",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "036DBBXsQ69Tp4Th",
+   "name": "Weapon integration",
+   "type": "equipment",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Enhancement</th><th>Type</th><th>Cost (cr)</th><th>Effect</th></tr></thead><tbody><tr><td>Weapon integration</td><td>Major</td><td>50,000</td><td>Plus price of weapon</td></tr></tbody></table><p><strong>Weapon Integration.</strong> A character with an existing cybernetic limb can have a weapon integrated into it. The weapon operates as normal, but cannot be dropped or disarmed. The weapon must be two size categories smaller than the character, and must be paid for in addition to the integration.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": true,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "50,000",
+    "category": "cybernetic",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "dMh4Tq5Vxa4HMsnK",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "UslWm0Jhwh509g9u",
+   "name": "Voice synthesizer",
+   "type": "equipment",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Enhancement</th><th>Type</th><th>Cost (cr)</th><th>Effect</th></tr></thead><tbody><tr><td>Voice synthesizer</td><td>Minor</td><td>25,000</td><td>-</td></tr></tbody></table><p><strong>Voice Synthesizer.</strong> A voice synthesizer enables a character to use fake voices. When doing so, the character gains a +1d6 bonus to CHA checks made to deceive others.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": true,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "25,000",
+    "category": "cybernetic",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [
+     {
+      "selector": "attr:cha",
+      "dice": 1,
+      "label": "",
+      "always": false
+     }
+    ],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "dMh4Tq5Vxa4HMsnK",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "N9rFH4uHBezvWrT2",
+   "name": "Wavelength receiver",
+   "type": "equipment",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Enhancement</th><th>Type</th><th>Cost (cr)</th><th>Effect</th></tr></thead><tbody><tr><td>Wavelength receiver</td><td>Minor</td><td>50,000</td><td>Sense/read/hear energy/radiation wavelengths</td></tr></tbody></table><p><strong>Wavelength Receiver.</strong> This implant affects the cerebral cortex, causing it to generate complex organic structures in the vision center of the brain that allow a creature to perceive wavelengths of energy. As a reaction a creature with a wavelength receiver can tune it to detect magnetic, radio, cellphone, radar, or even chi (and any other type of energy field the GM sees fit).</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": true,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "50,000",
+    "category": "cybernetic",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "dMh4Tq5Vxa4HMsnK",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "bOyYt7J8jeDQ8aPP",
+   "name": "Amnesia drug",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Amnesia drug</td><td>500</td><td>Pill</td><td>I</td></tr></tbody></table><p><strong>Amnesia drug.</strong> Amnesia drugs are used to remove memories. Developed for trauma victims to help them forget certain events, less beneficial uses were soon found. The user gets a Difficult [16] WIL check; on a failure, the last day’s event’s are forgotten. There is a risk that more will be lost: roll 1d6, and on a roll of 6 the user loses one skill rank from a random skill.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "500",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "xFZgQpILGIwjN98b",
+   "name": "Antiagiatics",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Antiagiatics</td><td>1,000</td><td>Injection</td><td>II</td></tr></tbody></table><p><strong>Antiagiatics.</strong> Aging is a trivial obstacle in the far future. Anti-aging drugs exist in infinite varieties and brands. These drugs are taken monthly, and each application effectively reduces the user’s age by 1d6 years. However, they are slightly addictive. If an application is missed, the user ages 3d6 years (but will not age beyond his actual, natural age). Brands include Gerasite, and YungAgen.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "1,000",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "a21WTNeSY9fpWMvp",
+   "name": "Antidote",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Antidote</td><td>50</td><td>Injection</td><td>II</td></tr></tbody></table><p><strong>Antidote.</strong> Antidotes work to counteract slow-acting toxins. They grant a bonus die to a poison dice pool.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "50",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "OKuNtbqqkodBe9pB",
+   "name": "Anti-addiction",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Anti-addiction</td><td>3,000</td><td>Injection</td><td>II</td></tr></tbody></table><p><strong>Anti-addiction.</strong> With the prevalence of addiction, it was only a matter of time before a drug to counteract that very thing was developed. The unfortunate side effect is that the drug is mildly addictive itself, which means it only gets prescribed for addiction classes III and IV. Taking the drug reduces an addition difficulty value of a particular addiction by 1 point. The drug only works once per day.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "3,000",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "QLf4r8NUHmJSvB9I",
+   "name": "Boosters, street",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Boosters, street</td><td>100</td><td>Pill</td><td>II</td></tr></tbody></table><p><strong>Boosters, street.</strong> Boosters are a basic, cheap drug which grants the user a temporary burst of strength, stamina, or even intelligence. The word “booster” is merely slang for an enormously wide range of chemicals – adrenaline shots, neural exciters, smart drugs, stimulants, performance enhancers, and more. A booster gives the user a +1d6 bonus to an attribute for one hour. Boosters do not stack with each other – taking two does not increase the bonus to +2d6. Boosters typically have street names like Azrael, Berzerk, Brilliance, Candy, Drive, Hype, Nectar, Snap, Stims, Venom, or Whiz.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "100",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "O5feE2N2vWIcVfcw",
+   "name": "Boosters, strong",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Boosters, strong</td><td>500</td><td>Pill</td><td>III</td></tr></tbody></table><p><strong>Boosters, strong.</strong> Strong boosters are rare, expensive and addictive. They grant a +2d6 bonus to an attribute, but for five minutes only, and that same attribute suffers a -2d6 penalty for an hour thereafter,</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "500",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "L3wlwqCNSXV691yc",
+   "name": "Boosters, ultra",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Boosters, ultra</td><td>5,000</td><td>Injection</td><td>IV</td></tr></tbody></table><p><strong>Boosters, ultra.</strong> Ultraboosters are a class of very rare, often experimental drugs which frequently have some form of side effect (roll once on the side-effects table). They are highly addictive, extremely expensive, and grant a +3d6 bonus to an attribute for one hour, but that same attribute suffers a -3d6 penalty for six hours thereafter.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "5,000",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "huh0G3KQ6ClLQa9f",
+   "name": "HealJel",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>HealJel</td><td>50</td><td>Gel</td><td>I</td></tr></tbody></table><p><strong>HealJel.</strong> An antibiotic jelly which can treat small injuries. Application of HealJel cures 1 point of HEALTH. However, a person can only benefit from it once per day. HealJel is a common brand name, but there are many more – Medi-Gel and JelAid are two other well-known ones.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "50",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "DfRYBdOk097AfORv",
+   "name": "Immunity booster",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Immunity booster</td><td>500</td><td>Injection</td><td>I</td></tr></tbody></table><p><strong>Immunity booster.</strong> Immunity boosters are used as preventative drugs; they increase the user’s resistance to disease. An immunity booster gives the user a 2d6 bonus to disease dice pools for one day.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "500",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "033UrTpp69o9wC0U",
+   "name": "Metabolic depressor",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Metabolic depressor</td><td>200</td><td>Injection</td><td>I</td></tr></tbody></table><p><strong>Metabolic depressor.</strong> Metabolic depressors slow the metabolism and life signs for one hour. One application can be enough to hide from scans, inflicting a 2-dice penalty to the detection difficulty. The common street name for metabolic depressors (which can be used for criminal infiltration activities) is Zombie.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "200",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "bDShHk1WeBM8JBeD",
+   "name": "Metabolism stopper",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Metabolism stopper</td><td>2,000</td><td>Injection</td><td>I</td></tr></tbody></table><p><strong>Metabolism stopper.</strong> An extremely potent form of metabolic depressor, this injection completely halts metabolism and life signs for 4 hours. The user is completely invisible to scans and detection equipment, and appears dead to a cursory visual inspection. The user is unconscious during this time.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "2,000",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "agV4mqJmUYNZoRJ2",
+   "name": "Mood enhancers",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Mood enhancers</td><td>25</td><td>Pill</td><td>II</td></tr></tbody></table><p><strong>Mood enhancers.</strong> These common drugs are used to create a feeling of well-being or happiness for four hours. They are used recreationally by many, and are easily available, though mildly addictive. The most common versions are Okay, Glee, Equinox, The Eucharist, and Allswell.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "25",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "yj0ONxND1Se2MiLx",
+   "name": "Oxygenation",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Oxygenation</td><td>100</td><td>Injection</td><td>I</td></tr></tbody></table><p><strong>Oxygenation.</strong> Injections such as Tri- Ox can enable a creature to operate normally in a zero oxygen environment for 5 minutes, or a low-oxygen environment for one hour.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "100",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "5CrmP4IFZ7pvQXmt",
+   "name": "Pain relief",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Pain relief</td><td>10</td><td>Pill</td><td>II</td></tr></tbody></table><p><strong>Pain relief.</strong> Painkillers can be used to grant temporary HEALTH – however, the effects wear off, and the temporary HEALTH wears off at the same time. A basic pain relief pill grants 1d6 temporary HEALTH for one hour.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "10",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "bagbRN6MFabaSl6p",
+   "name": "Pain relief, strong",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Pain relief, strong</td><td>50</td><td>Pill</td><td>III</td></tr></tbody></table><p><strong>Pain relief, strong.</strong> Extremely strong painkillers work much like regular ones. They are more expensive, and more addictive, but give a temporary 2d6 boost to HEALTH for one hour.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "50",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "XVOmgY4p8jd2Ri7n",
+   "name": "Reaction enhancers",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Reaction enhancers</td><td>250</td><td>Pill</td><td>II</td></tr></tbody></table><p><strong>Reaction enhancers.</strong> These increase cognitive processing, awareness, and reaction speed. They add 1d6 to INITIATIVE checks for one hour, and are mildly addictive. The most famous brand is Flash.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "250",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "VgWBR1o4Tye0zDpg",
+   "name": "Regenerative",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Regenerative</td><td>1,000</td><td>Injection</td><td>III</td></tr></tbody></table><p><strong>Regenerative.</strong> Regeneratives are a powerful form of drug which endow the user with rapid healing. The drug increases daily natural healing by 3d6 HEALTH for the day it is used.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "1,000",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "ckm3lvKMttlffVTm",
+   "name": "Survival compound",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Survival compound</td><td>200</td><td>Pill</td><td>III</td></tr></tbody></table><p><strong>Survival compounds.</strong> These pills ward off the need for food and water for 24 hours. They are highly addictive, but are fortunately so much more expensive than actual food and water that they never became a societal problem.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "200",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "9XsfQG7hPhyA1bsP",
+   "name": "Tranquilizer, medium",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Tranquilizer, medium</td><td>100</td><td>Injection/Pill</td><td>II</td></tr></tbody></table><p><strong>Tranquilizer.</strong> Tranquilizers are used to put a patient (or victim) to sleep. These are used by hunters, police, and also by customers who have trouble with insomnia. The imbiber makes a Difficult [16] END check or falls asleep for 5 minutes.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "100",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "ugiH3txgpYAdfVsE",
+   "name": "Tranquilizer, large",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Tranquilizer, large</td><td>250</td><td>Injection/Pill</td><td>II</td></tr></tbody></table><p><strong>Tranquilizer.</strong> Tranquilizers are used to put a patient (or victim) to sleep. These are used by hunters, police, and also by customers who have trouble with insomnia. The imbiber makes a Difficult [16] END check or falls asleep for 5 minutes.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "250",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "BnSILQ8fUlJJLgK3",
+   "name": "Tranquilizer, huge",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Tranquilizer, huge</td><td>500</td><td>Injection/Pill</td><td>II</td></tr></tbody></table><p><strong>Tranquilizer.</strong> Tranquilizers are used to put a patient (or victim) to sleep. These are used by hunters, police, and also by customers who have trouble with insomnia. The imbiber makes a Difficult [16] END check or falls asleep for 5 minutes.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "500",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "hFwDyBOJoRBU7XR9",
+   "name": "Tranquilizer, enormous",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Tranquilizer, enormous</td><td>1,000</td><td>Injection/Pill</td><td>II</td></tr></tbody></table><p><strong>Tranquilizer.</strong> Tranquilizers are used to put a patient (or victim) to sleep. These are used by hunters, police, and also by customers who have trouble with insomnia. The imbiber makes a Difficult [16] END check or falls asleep for 5 minutes.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "1,000",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "nYlUPrFoeRrvT6Sb",
+   "name": "Truth drugs",
+   "type": "equipment",
+   "img": "icons/svg/pill.svg",
+   "system": {
+    "description": "<table class=\"woin-stats\"><thead><tr><th>Drug</th><th>Cost (cr)</th><th>Delivery</th><th>Addiction Class</th></tr></thead><tbody><tr><td>Truth drugs</td><td>1,000</td><td>Injection</td><td>I</td></tr></tbody></table><p><strong>Truth drugs.</strong> Truth drugs compel the imbiber to talk truthfully. In reality, they’re not a guarantee – the user can resist with a Difficult [16] WIL check. The drug wears off after just 20 minutes. Brand names include Diathol, Tellit, and Tell-all.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 0,
+    "cost": "1,000",
+    "category": "drug",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "aFOShOWzk6THNHMv",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "QsgpEtM8TAZCq3r1",
+   "name": "Armor-Piercing",
+   "type": "equipment",
+   "img": "icons/svg/target.svg",
+   "system": {
+    "description": "<p><strong>Armor-Piercing (100 $/cr).</strong> Armor-piercing rounds ignore 10 points of SOAK, but do half damage.</p><p>Special ammunition can be obtained for projectile weapons in clips of 20 rounds (weight of 1lb) at the indicated price. A weapon can only hold ammo of one type at a given time unless otherwise noted. Switching ammo counts as reloading. Only projectile weapons which do ballistic damage can use special ammunition.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 1,
+    "cost": "100",
+    "category": "ammunition",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "CtU9R5cDsnnppjSe",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "a7E1jGqjEO0rKF0K",
+   "name": "Hollow Point",
+   "type": "equipment",
+   "img": "icons/svg/target.svg",
+   "system": {
+    "description": "<p><strong>Hollow Point (100 $/cr).</strong> Hollow point rounds do extra damage to unarmored targets. They increase the damage of a projectile weapon by 1d6, but double the target's SOAK.</p><p>Special ammunition can be obtained for projectile weapons in clips of 20 rounds (weight of 1lb) at the indicated price. A weapon can only hold ammo of one type at a given time unless otherwise noted. Switching ammo counts as reloading. Only projectile weapons which do ballistic damage can use special ammunition.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 1,
+    "cost": "100",
+    "category": "ammunition",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "CtU9R5cDsnnppjSe",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "h2ZWif332SCMZWuG",
+   "name": "Rubber Bullets",
+   "type": "equipment",
+   "img": "icons/svg/target.svg",
+   "system": {
+    "description": "<p><strong>Rubber Bullets (100 $/cr).</strong> Rubber bullets can be used to cause non-lethal damage to the target (giving it the Stun trait). They are popular with bounty hunters seeking to take their prey alive, although the default on the frontiers tends to be “Dead or Alive”; and dead is easier. Rubber ammunition can be purchased for the same price as regular ammunition in any projectile non-automatic weapon.</p><p>Special ammunition can be obtained for projectile weapons in clips of 20 rounds (weight of 1lb) at the indicated price. A weapon can only hold ammo of one type at a given time unless otherwise noted. Switching ammo counts as reloading. Only projectile weapons which do ballistic damage can use special ammunition.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 1,
+    "cost": "100",
+    "category": "ammunition",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "CtU9R5cDsnnppjSe",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "5FZSZTeITrItsqn6",
+   "name": "Tracers",
+   "type": "equipment",
+   "img": "icons/svg/target.svg",
+   "system": {
+    "description": "<p><strong>Tracers (100 $/cr).</strong> Highly visible rounds which assist in aiming, directing fire, and marking targets at the expense of revealing the gunner’s position. Using tracer rounds causes a 1d6 penalty to any cover or concealment bonus enjoyed by the gunner, but grants a +1d6 bonus for one round to all ranged combatants firing on the same target (a successful hit is not required to grant this bonus). Note that beam weapons like phasers can act like tracers if the operator so chooses. Using tracer rounds (or a beam weapon as a tracer) requires two actions.</p><p>Special ammunition can be obtained for projectile weapons in clips of 20 rounds (weight of 1lb) at the indicated price. A weapon can only hold ammo of one type at a given time unless otherwise noted. Switching ammo counts as reloading. Only projectile weapons which do ballistic damage can use special ammunition.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "al": null,
+    "equipped": false,
+    "carried": true,
+    "quantity": 1,
+    "weight": 1,
+    "cost": "100",
+    "category": "ammunition",
+    "armorType": "",
+    "ineffective": "",
+    "poolBonuses": [],
+    "statBonuses": []
+   },
+   "effects": [],
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "folder": "CtU9R5cDsnnppjSe",
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  }
+ ]
+}

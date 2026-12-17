@@ -1,0 +1,18 @@
+<input type="search" data-picker-search placeholder="{{localize "WOIN.Grants.Filter"}}">
+<ol class="woin-picker-list">
+  {{#each entries as |e|}}
+  <li data-entry-id="{{e.id}}" data-search="{{e.search}}" class="{{#if e.owned}}owned{{/if}}">
+    <label class="checkbox">
+      <input type="{{#if @root.multiple}}checkbox{{else}}radio{{/if}}" name="entry" value="{{e.id}}">
+      <img src="{{e.img}}" alt="">
+      <span class="name">{{e.name}}</span>
+      {{#if e.tag}}<span class="tag">{{e.tag}}</span>{{/if}}
+      {{#if e.folder}}<span class="folder">{{e.folder}}</span>{{/if}}
+      {{#if e.owned}}<i class="fa-solid fa-check" data-tooltip="WOIN.Picker.Owned"></i>{{/if}}
+    </label>
+  </li>
+  {{else}}
+  <li class="empty">{{localize "WOIN.Picker.Empty"}}</li>
+  {{/each}}
+</ol>
+<p class="hint">{{localize "WOIN.Picker.Hint"}}</p>

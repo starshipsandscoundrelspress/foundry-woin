@@ -1,0 +1,18 @@
+<div class="woin chat-card turn-start-card">
+  <header><h4 class="card-title">{{localize "WOIN.Turn.Start" name=name}}</h4></header>
+  {{#if confusion}}
+  <p class="confusion">{{localize "WOIN.Turn.Confused" roll=confusion.roll condition=confusion.name stage=confusion.stage}}</p>
+  {{/if}}
+  {{#each countdowns as |c|}}
+  <button type="button" data-action="woin-countdown" data-owner="{{@root.owner}}" data-countdown-id="{{c.id}}">
+    <i class="fa-solid fa-hourglass-half"></i> {{localize "WOIN.Countdown.RollNamed" name=c.label dice=c.dice}}
+  </button>
+  {{/each}}
+  {{#each damage as |d|}}
+  <button type="button" data-action="woin-condition-damage" data-owner="{{@root.owner}}" data-formula="{{d.formula}}"
+          data-label="{{d.name}}" data-type="{{d.damageType}}">
+    <i class="fa-solid fa-droplet"></i> {{d.name}}: {{d.formula}} {{#if d.typeLabel}}{{localize d.typeLabel}}{{/if}}
+  </button>
+  {{#if d.burningMetal}}<p class="hint">{{localize "WOIN.Turn.BurningMetal"}}</p>{{/if}}
+  {{/each}}
+</div>

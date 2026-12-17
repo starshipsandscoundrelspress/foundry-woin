@@ -1,0 +1,78 @@
+<section class="tab {{tab.cssClass}}" data-group="primary" data-tab="inventory">
+  <div class="inventory-summary">
+    <div class="currency">
+      <label>{{currency.label}}</label>
+      {{#if editMode}}
+      <input type="number" name="system.currency" value="{{source.currency}}" min="0" step="any">
+      {{else}}
+      <span class="value">{{system.currency}}</span>
+      {{/if}}
+      <span class="abbr">{{currency.abbr}}</span>
+    </div>
+    <div class="carry {{#if system.carry.encumbered}}encumbered{{/if}}"
+         data-tooltip="{{localize "WOIN.Stat.lift"}}: {{system.carry.lift}}">
+      <label>{{localize "WOIN.Stat.carry"}}</label>
+      <div class="carry-bar"><span style="width: {{system.carry.pct}}%"></span></div>
+      <span class="value">{{system.carry.value}} / {{system.carry.max}}</span>
+    </div>
+  </div>
+
+  <h3>
+    {{localize "WOIN.Tab.inventory"}}
+    <span class="expand-controls">
+      <a data-action="expandAll" data-tooltip="WOIN.Sheet.ExpandAllHint"><i class="fa-solid fa-angles-down"></i> {{localize "WOIN.Sheet.ExpandAll"}}</a>
+      <a data-action="collapseAll" data-tooltip="WOIN.Sheet.CollapseAllHint"><i class="fa-solid fa-angles-up"></i> {{localize "WOIN.Sheet.CollapseAll"}}</a>
+    </span>
+    {{#if editMode}}
+    <a class="item-control" data-action="createOrImport" data-type="equipment" data-tooltip="WOIN.Sheet.AddEquipment">
+      <i class="fa-solid fa-plus"></i>
+    </a>
+    <a class="item-control" data-action="createOrImport" data-type="weapon" data-tooltip="WOIN.Sheet.AddWeapon">
+      <i class="fa-solid fa-sword"></i>
+    </a>
+    {{/if}}
+  </h3>
+  <ol class="item-list inventory-list">
+    <li class="item-header">
+      <span class="img"></span>
+      <span class="name">{{localize "Name"}}</span>
+      <span class="type">{{localize "WOIN.Sheet.Type"}}</span>
+      <span class="quantity">{{localize "WOIN.Item.Quantity"}}</span>
+      <span class="weight">{{localize "WOIN.Item.Weight"}}</span>
+      <span class="controls"></span>
+    </li>
+    {{#each inventory as |i|}}
+    <li class="item {{#unless i.system.carried}}stored{{/unless}}" data-item-id="{{i.id}}">
+      <img src="{{i.img}}" alt="">
+      <a class="name" data-action="toggleItem" data-tooltip="WOIN.Sheet.ItemClickHint">
+        <i class="fa-solid {{#if i.expanded}}fa-caret-down{{else}}fa-caret-right{{/if}}"></i> {{i.name}}
+      </a>
+      <span class="type">{{localize i.typeLabel}}</span>
+      {{#if @root.editMode}}
+      <input class="quantity" type="number" min="0" value="{{i.system.quantity}}" data-item-field="system.quantity">
+      {{else}}
+      <span class="quantity">{{i.system.quantity}}</span>
+      {{/if}}
+      <span class="weight">{{i.totalWeight}}</span>
+      <span class="controls">
+        <a data-action="toggleCarried" data-tooltip="{{#if i.system.carried}}WOIN.Sheet.Carried{{else}}WOIN.Sheet.Stored{{/if}}">
+          <i class="fa-solid fa-weight-hanging {{#unless i.system.carried}}inactive{{/unless}}"></i>
+        </a>
+        <a data-action="toggleEquipped" data-tooltip="WOIN.Sheet.Equipped">
+          <i class="fa-solid fa-shield-halved {{#unless i.system.equipped}}inactive{{/unless}}"></i>
+        </a>
+        {{#if @root.editMode}}
+        <a data-action="deleteItem" data-tooltip="WOIN.Sheet.Delete"><i class="fa-solid fa-trash"></i></a>
+        {{/if}}
+      </span>
+      {{#if i.expanded}}
+      <div class="item-description">
+        {{#if i.description}}{{{i.description}}}{{else}}<p class="hint">{{localize "WOIN.Sheet.NoDescription"}}</p>{{/if}}
+      </div>
+      {{/if}}
+    </li>
+    {{else}}
+    <li class="empty">{{localize "WOIN.Sheet.NoEquipment"}}</li>
+    {{/each}}
+  </ol>
+</section>

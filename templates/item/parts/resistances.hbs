@@ -1,0 +1,28 @@
+<fieldset class="resistances">
+  <legend>
+    {{localize "WOIN.Resist.Title"}}
+    <a data-action="addVulnerability" data-tooltip="WOIN.Resist.AddVulnerability"><i class="fa-solid fa-plus"></i></a>
+  </legend>
+  <p class="hint">{{localize "WOIN.Resist.Hint"}}</p>
+  {{#each source.vulnerabilities as |v index|}}
+  <div class="pool-bonus vulnerability" data-index="{{index}}">
+    <span class="label">{{localize "WOIN.Resist.Vulnerable"}}</span>
+    <select name="system.vulnerabilities.{{index}}.type">{{selectOptions @root.config.damageTypes selected=v.type localize=true}}</select>
+    <input type="number" min="0" name="system.vulnerabilities.{{index}}.dice" value="{{v.dice}}" data-tooltip="WOIN.Resist.VulnerableDice">
+    <span>d6</span>
+    <a data-action="removeVulnerability" data-tooltip="WOIN.Sheet.Delete"><i class="fa-solid fa-trash"></i></a>
+  </div>
+  {{/each}}
+  <div class="form-group">
+    <label>{{localize "WOIN.Resist.ImmuneDamage"}}</label>
+    <multi-select name="system.immunities.damage">
+      {{#each damageImmunityOptions as |o|}}<option value="{{o.value}}" {{#if o.selected}}selected{{/if}}>{{o.label}}</option>{{/each}}
+    </multi-select>
+  </div>
+  <div class="form-group">
+    <label>{{localize "WOIN.Resist.ImmuneConditions"}}</label>
+    <multi-select name="system.immunities.conditions">
+      {{#each conditionImmunityOptions as |o|}}<option value="{{o.value}}" {{#if o.selected}}selected{{/if}}>{{o.label}}</option>{{/each}}
+    </multi-select>
+  </div>
+</fieldset>

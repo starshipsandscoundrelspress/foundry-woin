@@ -1,0 +1,22 @@
+<fieldset class="stat-bonuses">
+  <legend>
+    {{localize "WOIN.StatBonus.Title"}}
+    <a data-action="addStatBonus" data-tooltip="WOIN.StatBonus.Add"><i class="fa-solid fa-plus"></i></a>
+  </legend>
+  <p class="hint">{{localize "WOIN.StatBonus.Hint"}}</p>
+  {{#each source.statBonuses as |b index|}}
+  <div class="pool-bonus" data-index="{{index}}">
+    <select name="system.statBonuses.{{index}}.stat">
+      {{selectOptions @root.config.statBonusTargets selected=b.stat localize=true}}
+    </select>
+    {{#if (or (eq b.stat "soakNatural") (eq b.stat "soakArmor") (eq b.stat "soakSpecial") (eq b.stat "soakStacking"))}}
+    <select name="system.statBonuses.{{index}}.damageType" data-tooltip="WOIN.Soak.DamageTypeHint">
+      {{selectOptions @root.config.damageTypes selected=b.damageType blank=(localize "WOIN.Soak.AllTypes") localize=true}}
+    </select>
+    {{/if}}
+    <input type="number" name="system.statBonuses.{{index}}.value" value="{{b.value}}" data-tooltip="WOIN.StatBonus.Value">
+    <input type="text" name="system.statBonuses.{{index}}.label" value="{{b.label}}" placeholder="{{localize "WOIN.PoolBonus.Label"}}">
+    <a data-action="removeStatBonus" data-tooltip="WOIN.Sheet.Delete"><i class="fa-solid fa-trash"></i></a>
+  </div>
+  {{/each}}
+</fieldset>

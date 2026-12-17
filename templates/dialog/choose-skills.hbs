@@ -1,0 +1,15 @@
+<p>{{localize "WOIN.Grants.ChooseSkills" count=count}}</p>
+{{#if isCareer}}<p class="hint">{{localize "WOIN.Grants.DefensiveSkillsHint"}}</p>{{/if}}
+{{#each rows as |i|}}
+<div class="form-group skill-pick" data-pick="{{i}}">
+  <select name="pick-{{i}}">
+    <option value="">—</option>
+    {{#each @root.groups as |g|}}
+    <optgroup label="{{g.label}}">
+      {{#each g.options as |o|}}<option value="{{o.value}}">{{o.label}}</option>{{/each}}
+    </optgroup>
+    {{/each}}
+  </select>
+  <input class="custom-skill hidden" type="text" name="custom-{{i}}" placeholder="{{localize "WOIN.Grants.CustomSkillName"}}">
+</div>
+{{/each}}

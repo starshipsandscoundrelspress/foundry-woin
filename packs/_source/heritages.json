@@ -1,0 +1,1595 @@
+{
+ "folders": [
+  {
+   "_id": "N3D19Kh22Hf3OzA3",
+   "name": "Human",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null,
+   "description": "",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "5NPr31lf6AaxQ0yt",
+   "name": "Fantasy Heritages",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null,
+   "description": "",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "eG7cJbubq074RayJ",
+   "name": "Modern Heritages",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null,
+   "description": "",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "gTfSd6xi6RhW8vU0",
+   "name": "Future Heritages",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null,
+   "description": "",
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  }
+ ],
+ "documents": [
+  {
+   "_id": "KXzmJbJ6X6kX1luc",
+   "name": "Human",
+   "type": "heritage",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "description": "<p>There's a reasonably strong chance that you, the reader, are Human. You might be a little extra-human, with mechanical improvements (glasses, a hearing aid, maybe some genuine replacement parts) but when things boil down, you are a homo sapiens. This isn’t to say that Humans are not diverse—there is a wide range of cultures and peoples across the worlds of <em>O.L.D.</em>, <em>N.O.W.</em>, and <em>N.E.W.</em>—but all of them have 10 toes, two eyes, and so on. Where you are from and who raised you influence your outlook on life more than anything else.</p><p>Human adventurers are extremely varied, from private eyes to blackhats, from knights to starship captains, from martial artists to doctors, from wizards to space marines — the world, indeed the universe, is at your fingertips!</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attributes": {
+     "fixed": {
+      "luc": 2
+     },
+     "choices": [
+      {
+       "count": 1,
+       "amount": 2,
+       "options": [],
+       "distinct": true
+      },
+      {
+       "count": 1,
+       "amount": 1,
+       "options": [],
+       "distinct": true
+      }
+     ],
+     "note": "",
+     "chosen": []
+    },
+    "skills": {
+     "options": [],
+     "any": true,
+     "count": 3,
+     "ledger": []
+    },
+    "exploits": {
+     "granted": [
+      "Compendium.woin.exploits.Item.6B5UTKJBpmEyhqc8",
+      "Compendium.woin.exploits.Item.LOHkrDXTCipSrSRs",
+      "Compendium.woin.exploits.Item.sNKfsRW9tAzcn8jt"
+     ],
+     "options": [],
+     "count": 0,
+     "universal": false
+    },
+    "age": {
+     "young": 17,
+     "old": 60
+    },
+    "size": "medium",
+    "sizeNote": "",
+    "creatureType": "humanoid"
+   },
+   "effects": [],
+   "folder": "N3D19Kh22Hf3OzA3",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "vLmE2wjsoSGI0kof",
+   "name": "Clockfolk",
+   "type": "heritage",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "description": "<p>These sentient clockwork people tick quietly, an unnerving noise audible to those who stand close to them. Made completely of clockwork, their bodies are filled with cogs and gears, and they move with a certain stiffness, their faces stuck in a single expression.</p><p>A technically proficient scavenger race, Clockfolk have the unnerving ability to use their surroundings to repair themselves. Damage a Clockfolk, and it might pick up a nearby knife or fork, spare part, or random trinket and use it to replace a damaged component. They can even use organic “components,” with the result that some look particularly gruesome.</p><p>Clockfolk are generally uncomfortable with chaos and disorder. In a hierarchy, they need to know the exact structure and their place within it, and will not deviate from that chain, for good or ill. Even simply entering an untidy room will distress a Clockfolk, who will likely begin tidying it up immediately. If they find broken objects, they feel the need to repair them. For obvious reasons, this also makes Clockfolk excellent non-magical healers.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attributes": {
+     "fixed": {
+      "str": 1,
+      "log": 2,
+      "wil": 2
+     },
+     "choices": [],
+     "note": "",
+     "chosen": []
+    },
+    "skills": {
+     "options": [
+      "engineering",
+      "astronomy",
+      "law",
+      "history",
+      "medicine"
+     ],
+     "any": false,
+     "count": 3,
+     "ledger": []
+    },
+    "exploits": {
+     "granted": [
+      "Compendium.woin.exploits.Item.fRRk4scF4aTz9mlJ",
+      "Compendium.woin.exploits.Item.9R9P2hqh3LcL35MV",
+      "Compendium.woin.exploits.Item.zNIDTJD4hBXyNmdZ",
+      "Compendium.woin.exploits.Item.qD8ntkMty4SvWAk7",
+      "Compendium.woin.exploits.Item.NPqsks78vYUqx9Bz"
+     ],
+     "options": [],
+     "count": 0,
+     "universal": false
+    },
+    "age": {
+     "young": 17,
+     "old": 60
+    },
+    "size": "medium",
+    "sizeNote": "",
+    "creatureType": "automaton (humanoid)"
+   },
+   "effects": [],
+   "folder": "5NPr31lf6AaxQ0yt",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "qHWOTW6Ox1IWJSBA",
+   "name": "Goblin",
+   "type": "heritage",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "description": "<p>Goblins are small goblinoids. Nasty, cunning, and scrappy, with poor hygiene, these creatures are looked down upon by most sentient races. Goblins come from the deep, living underground in dark caverns in large packs. They stand about 3 feet tall, with green skin and scrawny bodies. Their jagged, yellow teeth are suited to tearing meat apart, and their yellow eyes are suited to seeing in the darkness of deep caverns and caves.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attributes": {
+     "fixed": {
+      "agi": 2,
+      "int": 2
+     },
+     "choices": [],
+     "note": "",
+     "chosen": []
+    },
+    "skills": {
+     "options": [
+      "thievery",
+      "climbing",
+      "stealth",
+      "survival",
+      "mining",
+      "running",
+      "knives"
+     ],
+     "any": false,
+     "count": 3,
+     "ledger": []
+    },
+    "exploits": {
+     "granted": [
+      "Compendium.woin.exploits.Item.OiqSfIJLsRL6fOWI",
+      "Compendium.woin.exploits.Item.x3WmaJzDavDJdiZ6",
+      "Compendium.woin.exploits.Item.hOrKtqoWmb3a2BXT",
+      "Compendium.woin.exploits.Item.y8pwRT2rWxw6IDKl",
+      "Compendium.woin.exploits.Item.Q5eHXeEUXppIwhIl"
+     ],
+     "options": [],
+     "count": 0,
+     "universal": false
+    },
+    "age": {
+     "young": 17,
+     "old": 60
+    },
+    "size": "small",
+    "sizeNote": "",
+    "creatureType": "fey humanoid"
+   },
+   "effects": [],
+   "folder": "5NPr31lf6AaxQ0yt",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "wdH3DGpoFeX2Qit3",
+   "name": "Grand Elf",
+   "type": "heritage",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "description": "<p>Grand Elves are an ancient race. Masters of gunpowder, there is nothing more awe-inspiring than the sight of ranks of Grand Elves lined up with their muskets in the driving rain, felling row after row of charging goblin hordes. Tall, pale, and serious, Grand Elves are strong believers in the good of the community being more important than that of the individual.</p><p>Grand Elves are slightly taller and slimmer than humans, with grave, stoic bearing. Their ears are pointed, and their faces tend towards the angular. They are immortal, and do not age past middle-age, although can still be slain by accident, illness, or violence.</p><p>Music is important to Grand Elves. Most are able to play one or more musical instruments, and singing comes naturally to them. Their music is beautiful and ethereal.</p><p>Grand Elf adventurers tend to be musketeers, alchemists, and sailors.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attributes": {
+     "fixed": {
+      "agi": 2,
+      "log": 2,
+      "luc": -2,
+      "mag": 3
+     },
+     "choices": [],
+     "note": "",
+     "chosen": []
+    },
+    "skills": {
+     "options": [
+      "[magical]",
+      "[musical]",
+      "alchemy",
+      "intimidate",
+      "law",
+      "muskets",
+      "pistols",
+      "sailing",
+      "swords"
+     ],
+     "any": false,
+     "count": 3,
+     "ledger": []
+    },
+    "exploits": {
+     "granted": [
+      "Compendium.woin.exploits.Item.Sgxeg1t834gibvof",
+      "Compendium.woin.exploits.Item.XHEifkzdgUwWh1zx",
+      "Compendium.woin.exploits.Item.5RvQKsR2ThRmU5UA",
+      "Compendium.woin.exploits.Item.3YWJ09enEXIkfki8",
+      "Compendium.woin.exploits.Item.KWoJoWgxZo1wMoKt",
+      "Compendium.woin.exploits.Item.02ZFnEH7qqxtQYb4",
+      "Compendium.woin.exploits.Item.WGHDBBQaspljNrXm"
+     ],
+     "options": [],
+     "count": 0,
+     "universal": false
+    },
+    "age": {
+     "young": 17,
+     "old": 60
+    },
+    "size": "medium",
+    "sizeNote": "",
+    "creatureType": "fey"
+   },
+   "effects": [],
+   "folder": "5NPr31lf6AaxQ0yt",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "z06PIUZ1IYdc3OBe",
+   "name": "Minotaur",
+   "type": "heritage",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "description": "<p>Imposing figures with the head of a bull and the body of a man, Minotaurs are powerful, proud creatures. Typically the size and build of a tall, powerful Human, Minotaurs are incredible sailors, using their innate navigation prowess to sail the high seas. Minotaur pirates are feared, and Grand Elves traditionally have an enmity with the race, hunting down and bringing such pirates to justice.</p><p>Minotaurs are arrogant, certain of their own superiority. However, they are also loyal—a minotaur will never break its word. Minotaurs are fond of tridents and nets, although many also choose to wield large and powerful axes. A Minotaur will traditionally wear a kilt and a breastplate of iron or bronze. Minotaurs make excellent gladiators, sailors, pirates, and lair guardians.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attributes": {
+     "fixed": {
+      "str": 2,
+      "int": 2,
+      "end": 1,
+      "rep": 1
+     },
+     "choices": [],
+     "note": "",
+     "chosen": []
+    },
+    "skills": {
+     "options": [
+      "navigation",
+      "sailing",
+      "brawling",
+      "axes",
+      "polearms",
+      "tracking",
+      "scent"
+     ],
+     "any": false,
+     "count": 3,
+     "ledger": []
+    },
+    "exploits": {
+     "granted": [
+      "Compendium.woin.exploits.Item.aia8TSqLiZJqDFgR",
+      "Compendium.woin.exploits.Item.muGcP8CW6H47gdC5",
+      "Compendium.woin.exploits.Item.Eq2N1O4EthIMmh9z",
+      "Compendium.woin.exploits.Item.AcN6rs66jq7Ft6ku",
+      "Compendium.woin.exploits.Item.FZTxEDlKJYeZ5GIE"
+     ],
+     "options": [],
+     "count": 0,
+     "universal": false
+    },
+    "age": {
+     "young": 17,
+     "old": 60
+    },
+    "size": "medium",
+    "sizeNote": "",
+    "creatureType": "fey (humanoid)"
+   },
+   "effects": [],
+   "folder": "5NPr31lf6AaxQ0yt",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "Cy1gKujHFNv2n8nt",
+   "name": "Mountain Dwarf",
+   "type": "heritage",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "description": "<p>Mountain Dwarves are a sturdy folk who live in great mountain strongholds. They have a love of treasure, and great skill at mining and engineering. They can be very serious about their work, but are amongst the world’s greatest carousers.</p><p>An honorable race, Mountain Dwarves tend toward the serious-minded, although their reputation for sometimes excessive pride is not undeserved. Craftsmen, engineers, miners, metalworkers, stone workers—Mountain Dwarves are skilled with their hands, and most are equally skilled using weapons reminiscent of the tools of their trade. Hammers and axes, therefore, are common Dwarven weapons.</p><p>Mountain Dwarves, like most Dwarves, are stocky and broad. They stand about 4 feet tall; the males almost invariably sport beards, while the females do not. They are stronger and tougher than Humans, though they lack grace and agility. Mountain Dwarves are mortal; they live for about 250 years on average.</p><p>A reputation for greed follows all Mountain Dwarves. Almost every member of the race is born with an innate appreciation of precious metals and rare gems, and much of their industry has historically been based around these things.</p><p>Mountain Dwarf adventurers are usually warriors. They tend to shun magic and have no innate natural ability.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attributes": {
+     "fixed": {
+      "end": 2,
+      "wil": 2
+     },
+     "choices": [],
+     "note": "",
+     "chosen": []
+    },
+    "skills": {
+     "options": [
+      "[crafting]",
+      "alchemy",
+      "appraisal",
+      "axes",
+      "engineering",
+      "carousing",
+      "hammers",
+      "mining"
+     ],
+     "any": false,
+     "count": 3,
+     "ledger": []
+    },
+    "exploits": {
+     "granted": [
+      "Compendium.woin.exploits.Item.zNpFPklKzU2iyxmW",
+      "Compendium.woin.exploits.Item.VhgmuGzVMekxNEz7",
+      "Compendium.woin.exploits.Item.5W6u5Q4xPJuRzwup",
+      "Compendium.woin.exploits.Item.Kdyriaeb2MN9qseg",
+      "Compendium.woin.exploits.Item.dXjVdqqixtUz1gGO",
+      "Compendium.woin.exploits.Item.unXzAHcnvBd9iGTU"
+     ],
+     "options": [],
+     "count": 0,
+     "universal": false
+    },
+    "age": {
+     "young": 17,
+     "old": 60
+    },
+    "size": "small",
+    "sizeNote": "",
+    "creatureType": "humanoid"
+   },
+   "effects": [],
+   "folder": "5NPr31lf6AaxQ0yt",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "vnfqdnbjnvy0wIOV",
+   "name": "Ogre",
+   "type": "heritage",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "description": "<p>Ogres stand 7 feet tall. Towering masses of muscle, accompanied by green skin and bestial tusks, Ogres have a well-earned reputation for stupidity.</p><p>Ogres have greasy, lice-ridden black hair, and are often covered in warts and other blemishes. They smell terrible, and an indescribable odor reminiscent of a mixture of stale sweat and rotting food.</p><p>Ogres are technically goblinoids, distantly related to orcs and goblins, but some giant blood was added in the long past. They are brutish, prone to violence, and tend to act on instinct.</p><p>Ogre adventurers tend to be mercenaries and soldiers. Tribal in nature, those which have joined adventuring outfits tend to curb their worst instincts and possess slightly higher intelligence than their wilder brethren.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attributes": {
+     "fixed": {
+      "str": 3,
+      "end": 3
+     },
+     "choices": [],
+     "note": "",
+     "chosen": []
+    },
+    "skills": {
+     "options": [
+      "axes",
+      "brawling",
+      "bravery",
+      "carrying",
+      "clubs",
+      "hardy",
+      "intimidate",
+      "swords"
+     ],
+     "any": false,
+     "count": 3,
+     "ledger": []
+    },
+    "exploits": {
+     "granted": [
+      "Compendium.woin.exploits.Item.IZ8BWHnldTQlonOs",
+      "Compendium.woin.exploits.Item.2X2O1Tu3Nf0iP8Z7",
+      "Compendium.woin.exploits.Item.9QseAoOgpTb4T4KC",
+      "Compendium.woin.exploits.Item.hphDya64h89QgcL4",
+      "Compendium.woin.exploits.Item.Qzi7wnIFPX6ImrbR"
+     ],
+     "options": [],
+     "count": 0,
+     "universal": false
+    },
+    "age": {
+     "young": 17,
+     "old": 60
+    },
+    "size": "large",
+    "sizeNote": "",
+    "creatureType": "goblinoid"
+   },
+   "effects": [],
+   "folder": "5NPr31lf6AaxQ0yt",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "YRHPxUo5JMW5YYCq",
+   "name": "Orc",
+   "type": "heritage",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "description": "<p>Orcs are tribal, aggressive, violent, quick to anger and easy to offend. Strong and tough, Orcs can be a little slow on the uptake.</p><p>The warlike Orcs have a barbaric, strength-based society. Orcs venerate warriors to the extreme, and include violence in most social rituals. Orcs believe that those who die gloriously in battle are guaranteed an afterlife of drinking, carousing, and fighting.</p><p>Orcs tend to be slightly taller, stronger, and broader than humans, with green skin and black hair. Their ears are pointed, and some historians claim they are an ancient corrupted mockery of the Elves. Like Ogres, they are goblinoids, perhaps with Elven lineage in the distant past.</p><p>Orcs tend to be crafty and cunning, both on the battlefield and elsewhere. They are adept at crafting weapons, and wield many custom blades with unusual shapes. Equally, they are at home underground.</p><p>Orcs excel at soldiery and other warrior pursuits.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attributes": {
+     "fixed": {
+      "str": 2,
+      "agi": 2,
+      "int": 3
+     },
+     "choices": [],
+     "note": "",
+     "chosen": []
+    },
+    "skills": {
+     "options": [
+      "[combat]",
+      "blacksmithing",
+      "carousing",
+      "hunting",
+      "intimidation",
+      "mining",
+      "running",
+      "tactics",
+      "tracking"
+     ],
+     "any": false,
+     "count": 3,
+     "ledger": []
+    },
+    "exploits": {
+     "granted": [
+      "Compendium.woin.exploits.Item.FTB9wOrsZvIceTMM",
+      "Compendium.woin.exploits.Item.WjMl4vDzRsqoM7n7",
+      "Compendium.woin.exploits.Item.mXKI3qXMUbAPrAou"
+     ],
+     "options": [],
+     "count": 0,
+     "universal": false
+    },
+    "age": {
+     "young": 17,
+     "old": 60
+    },
+    "size": "medium",
+    "sizeNote": "",
+    "creatureType": "goblinoid"
+   },
+   "effects": [],
+   "folder": "5NPr31lf6AaxQ0yt",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "tNmTeJl5sMO2CJPo",
+   "name": "Smallfolk",
+   "type": "heritage",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "description": "<p>Smallfolk are welcome in most places. Standing at about 3 feet in height, with ruddy cheeks and simple clothing, they have a reputation for good cheer and friendliness.</p><p>Homebodies, Smallfolk are agile and resilient, and are good with their hands. They make excellent farmers and shopkeepers.</p><p>Smallfolk favor simple clothes in bright colors. They tend towards the stout (though not nearly so much as Dwarves), and live to over 100 years of age. They boast pointed ears, although not as pronounced as those of the Elves, and frequently hidden by their curly hair.</p><p>Jovial in nature, it can be hard to make a Smallfolk take offense. Smallfolk will put a positive spin on almost anything, a trait which endears them to many. They are as generous as they are jovial, and always happy to welcome others to their homes: indeed, entertaining others is a prime instinct for the Smallfolk.</p><p>Many view the Smallfolk as weak, sometimes even cowardly. While it is true that the race does not tend towards violence, a cornered Smallfolk will defend his or her friends to the death. In truth, Smallfolk are the most courageous of all races.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attributes": {
+     "fixed": {
+      "agi": 2,
+      "cha": 2,
+      "luc": 2,
+      "mag": 1
+     },
+     "choices": [],
+     "note": "",
+     "chosen": []
+    },
+    "skills": {
+     "options": [
+      "[crafting]",
+      "appraisal",
+      "bluffing",
+      "brewing",
+      "cooking",
+      "diplomacy",
+      "farming",
+      "fishing",
+      "slings",
+      "stealth",
+      "thievery"
+     ],
+     "any": false,
+     "count": 3,
+     "ledger": []
+    },
+    "exploits": {
+     "granted": [
+      "Compendium.woin.exploits.Item.QDn6yWfK7IR87Vg8",
+      "Compendium.woin.exploits.Item.aY2ThD367ilajLK1",
+      "Compendium.woin.exploits.Item.ObM8VT5fvYqiD2bb"
+     ],
+     "options": [],
+     "count": 0,
+     "universal": false
+    },
+    "age": {
+     "young": 17,
+     "old": 60
+    },
+    "size": "small",
+    "sizeNote": "",
+    "creatureType": "humanoid"
+   },
+   "effects": [],
+   "folder": "5NPr31lf6AaxQ0yt",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "LDmQwiSfNbJ4Wz94",
+   "name": "Sylvan Elf",
+   "type": "heritage",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "description": "<p>Wild, fierce, and at one with nature, Sylvan Elves live in the woodlands and forests, armed with bow and spear. Sylvan Elves can be xenophobic at times, and are well-trained in the arts of both war and nature.</p><p>Sylvan Elves are slim, like their Grand Elf cousins, but much shorter, at about 5 feet in height. With pointed ears, their skin tones tend to be dark or earthy, their hair brown, black, or sometimes with a greenish tinge. Unlike the Grand Elves, Sylvan Elves are not immortal. However, they have extremely long life spans of up to two-thousand years.</p><p>Naturally magical, Sylvan Elves know the words and spells of the forest. They are known to talk to plants and command animals. At home in the trees, Sylvan Elves are also adept at hiding their presence, and more than a few unwary intruders have found themselves ambushed upon entering Sylvan woodlands.</p>",
+    "source": {
+     "setting": "old",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attributes": {
+     "fixed": {
+      "agi": 2,
+      "end": 2,
+      "mag": 2
+     },
+     "choices": [],
+     "note": "",
+     "chosen": []
+    },
+    "skills": {
+     "options": [
+      "[magical]",
+      "animal handling",
+      "bows",
+      "climbing",
+      "herbalism",
+      "nature",
+      "running",
+      "stealth",
+      "survival",
+      "tracking"
+     ],
+     "any": false,
+     "count": 3,
+     "ledger": []
+    },
+    "exploits": {
+     "granted": [
+      "Compendium.woin.exploits.Item.ui36cZ43A8SV5SQ4",
+      "Compendium.woin.exploits.Item.T738s5lxiLQWVhFE",
+      "Compendium.woin.exploits.Item.d4TTJknq6uOevNmR",
+      "Compendium.woin.exploits.Item.DGhrTqiIGdRCtq9N",
+      "Compendium.woin.exploits.Item.3tbkHq9EHM3nJ4JW",
+      "Compendium.woin.exploits.Item.bjrWnAAnR2o0awBs",
+      "Compendium.woin.exploits.Item.ZPdEYWpGfIkAszj8",
+      "Compendium.woin.exploits.Item.wuPltn7uZ5Au82CQ"
+     ],
+     "options": [],
+     "count": 0,
+     "universal": false
+    },
+    "age": {
+     "young": 17,
+     "old": 60
+    },
+    "size": "medium",
+    "sizeNote": "",
+    "creatureType": "fey"
+   },
+   "effects": [],
+   "folder": "5NPr31lf6AaxQ0yt",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "1hGyZkjfCllULmPb",
+   "name": "Augmented",
+   "type": "heritage",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "description": "<p>Maybe there were complications in your infancy, or tragedy struck during your childhood; either way you’ve received parts (organic or inorganic) that are an improvement over what you had before.</p><p>No matter how it is exactly that you came to be this way, you’re stronger for it and have an advantage over those regular humans, period. Whether or not you’re enlightened by this gift or malignant about it, however, depends much more on how exactly you’re different, and how that colored your upbringing.</p><p>Augmented adventurers make excellent mercenaries, covert ops agents, and knock-down, drag-out fighters—if you’re looking to get some prosthetic improvements and not overly interested in utilizing Chi, go down this road.</p>",
+    "source": {
+     "setting": "now",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attributes": {
+     "fixed": {
+      "end": 2
+     },
+     "choices": [],
+     "note": "",
+     "chosen": []
+    },
+    "skills": {
+     "options": [
+      "hardy",
+      "perception",
+      "reactions",
+      "[crafting]",
+      "[trivia]",
+      "[gaming]",
+      "[scientific]",
+      "[technical]"
+     ],
+     "any": false,
+     "count": 3,
+     "ledger": []
+    },
+    "exploits": {
+     "granted": [
+      "Compendium.woin.exploits.Item.3rv5dxiJEdraR3b4",
+      "Compendium.woin.exploits.Item.HvnmzPA5YC1X3UdK",
+      "Compendium.woin.exploits.Item.OmBLqv7wgP1CiPkS"
+     ],
+     "options": [],
+     "count": 0,
+     "universal": false
+    },
+    "age": {
+     "young": 17,
+     "old": 60
+    },
+    "size": "medium",
+    "sizeNote": "",
+    "creatureType": "humanoid"
+   },
+   "effects": [],
+   "folder": "eG7cJbubq074RayJ",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "QnKq2pd48VbwTJZX",
+   "name": "Chosen",
+   "type": "heritage",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "description": "<p>Something about you is simply better. Maybe you are the result of a sublime genetic match; perhaps your genome was manipulated, either before or after conception. You might be characterized by prophecy and legend and surrounded by stories or myths. Perhaps you are part of a hereditary line, and the touch of destiny graced you in the womb. Maybe you clearly meet the criteria listed in an old prophecy, and whether or not actual mysticism or magic is involved, you are just plain special.</p><p>How you came to be different is not truly important— how you are different is everything. Some Chosen are much more beautiful than the average human, others possess evolved mental acuity, and some are sterling models of what biomechanics or selective breeding can achieve.</p><p>Chosen adventurers are just as varied as humans and can fit very well into a wide variety of roles; their versatility from the start makes them likely to be great at practically anything they set their mind to.</p>",
+    "source": {
+     "setting": "now",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attributes": {
+     "fixed": {
+      "str": 1,
+      "cha": 1,
+      "chi": 3,
+      "rep": 2
+     },
+     "choices": [],
+     "note": "",
+     "chosen": []
+    },
+    "skills": {
+     "options": [
+      "negotiating",
+      "tactics",
+      "[crafting]",
+      "[trivia]",
+      "[gaming]",
+      "[scientific]"
+     ],
+     "any": false,
+     "count": 3,
+     "ledger": []
+    },
+    "exploits": {
+     "granted": [
+      "Compendium.woin.exploits.Item.9vnrvDw5bXr0wuux",
+      "Compendium.woin.exploits.Item.csGOn2IXsstP2vd4",
+      "Compendium.woin.exploits.Item.0GJ9yew7ZZZAxe5y"
+     ],
+     "options": [],
+     "count": 0,
+     "universal": false
+    },
+    "age": {
+     "young": 17,
+     "old": 60
+    },
+    "size": "medium",
+    "sizeNote": "",
+    "creatureType": "humanoid"
+   },
+   "effects": [],
+   "folder": "eG7cJbubq074RayJ",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "NeZgJEtoC5pr4RkY",
+   "name": "Mutant",
+   "type": "heritage",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "description": "<p>You were born different, your genetics a distinct variation from the norm. This might be blatantly obvious—you might exhibit physical differences like chartreuse skin, unnatural growths, discolored eyes, extra joints, or asymmetrical features—or it may harder to discern.</p><p>Regardless of the exact nature of this quirk of appearance, you typically hide it from society at large. Maybe you wear dark sunglasses to hide your entirely black eyes, cover yourself in makeup and wear flesh-colored tights to conceal your skin coloration, or wear voluminous clothing that hides your true nature.</p><p>Mutants can be excellent users of Chi, exploring their power to great effect (whether for combat, exploration, or otherwise). They don’t often do well socially, facing hurdles connected to widespread prejudice for being visibly and genetically different.</p><h3>Mutations</h3><p>Characters with the Mutant heritage have powers beyond those of normal men and women. Whatever the source of the mutation—post-apocalyptic radiation, bites from mutant insects, a genetic evolution—mutants are still human, albeit … mutated.</p><p>Mutants may choose two minor or one major power from the following list. Each power has a ladder of increasing power; during character advancement, Mutants may pay the XP cost of a new exploit to upgrade a minor mutation, and the XP cost of a new grade to upgrade a major mutation. However, once created, mutants cannot normally obtain brand new mutations.</p><p>Optionally, your GM may ask you to randomly roll d66 to choose your mutation(s). This can make for a fun, if unpredictable element to character creation. For that reason, the mutations below are listed as d66 entries.</p><h3>Major Mutations</h3><h3>Minor Mutations</h3>",
+    "source": {
+     "setting": "now",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attributes": {
+     "fixed": {
+      "chi": 1
+     },
+     "choices": [],
+     "note": "",
+     "chosen": []
+    },
+    "skills": {
+     "options": [
+      "hardy",
+      "intimidate",
+      "resistance",
+      "survival",
+      "[crafting]",
+      "[trivia]",
+      "[gaming]",
+      "stealth",
+      "disguise"
+     ],
+     "any": false,
+     "count": 3,
+     "ledger": []
+    },
+    "exploits": {
+     "granted": [
+      "Compendium.woin.exploits.Item.UPTIFO5KiePRpbcQ"
+     ],
+     "options": [
+      "Compendium.woin.exploits.Item.O9Ax5SYU9L4uoada",
+      "Compendium.woin.exploits.Item.btRtbUJ6PLjkT8AM",
+      "Compendium.woin.exploits.Item.s3PROMRB3ql40QVB",
+      "Compendium.woin.exploits.Item.ZQm5qrA3C2EM5D7m",
+      "Compendium.woin.exploits.Item.0j97oT2xxy89SaFI",
+      "Compendium.woin.exploits.Item.4olnq25GE8WNau2n",
+      "Compendium.woin.exploits.Item.U16FVPIczo8WZ3Jn",
+      "Compendium.woin.exploits.Item.JbvRxxU5eQYaVpp8",
+      "Compendium.woin.exploits.Item.sR3NahAJENzDXDEo",
+      "Compendium.woin.exploits.Item.1gh5VQQPZY20hmet",
+      "Compendium.woin.exploits.Item.r4ofkNU5vfPMpwXx",
+      "Compendium.woin.exploits.Item.X66Ku0fugfavGlGK",
+      "Compendium.woin.exploits.Item.wSy1iRm0QXYOBZAo",
+      "Compendium.woin.exploits.Item.TwKqmlHX3SinKSwM",
+      "Compendium.woin.exploits.Item.zYyXkuP2ZJSPgmlO",
+      "Compendium.woin.exploits.Item.G27DIfiKLOfHrvsv",
+      "Compendium.woin.exploits.Item.LZ5GCNHcto77NB3l",
+      "Compendium.woin.exploits.Item.NPNvEdUhjBG7KxIx",
+      "Compendium.woin.exploits.Item.HaDHlhN83XS21nLT",
+      "Compendium.woin.exploits.Item.Xf7UFtdd5T0zDd8X",
+      "Compendium.woin.exploits.Item.1GslRQKOZrNnAdtZ",
+      "Compendium.woin.exploits.Item.yePKSqhyM55vWKsp",
+      "Compendium.woin.exploits.Item.pA5VHGkuojJvig6N",
+      "Compendium.woin.exploits.Item.qwuDB1csnUhF0xoe",
+      "Compendium.woin.exploits.Item.NPqVSovhxpGEN4Vx",
+      "Compendium.woin.exploits.Item.KkGpdxqyAtivyXut",
+      "Compendium.woin.exploits.Item.fy91frxStYi9rqG0",
+      "Compendium.woin.exploits.Item.5BWwYRaTx7RygyNU",
+      "Compendium.woin.exploits.Item.lsGeeWgLypkQOAZd",
+      "Compendium.woin.exploits.Item.UXBigXV1xOjZQdkm",
+      "Compendium.woin.exploits.Item.lO1dYEZMPwOG8Hcf",
+      "Compendium.woin.exploits.Item.qT3wLOldgePQnEHl",
+      "Compendium.woin.exploits.Item.ubZEInLy7GlbHUQC",
+      "Compendium.woin.exploits.Item.8DwUa9FaIWQPdAce",
+      "Compendium.woin.exploits.Item.YottAtUrsZPlBgLc",
+      "Compendium.woin.exploits.Item.MkZYBL4mAjrPXb9Z",
+      "Compendium.woin.exploits.Item.iOQo1z7LBmCzwMmJ",
+      "Compendium.woin.exploits.Item.hD5BE1k0fhoi7ZcS",
+      "Compendium.woin.exploits.Item.nI0hVU4WmkM1D0Tw",
+      "Compendium.woin.exploits.Item.ya4NWFElRmLae3lO",
+      "Compendium.woin.exploits.Item.mwk618cOMEvmLBIQ",
+      "Compendium.woin.exploits.Item.6UmebcQ55HvJlPFg",
+      "Compendium.woin.exploits.Item.UHV7S0b2TK3QguY3",
+      "Compendium.woin.exploits.Item.SPjHbPQYnsGJ4Y3f",
+      "Compendium.woin.exploits.Item.rtQcj1IbreMfDsE2",
+      "Compendium.woin.exploits.Item.YMTC0csuCDFYfq9A",
+      "Compendium.woin.exploits.Item.YZn7Pdyjc77NdqJR",
+      "Compendium.woin.exploits.Item.AVlXrQxsu6RCrFe9",
+      "Compendium.woin.exploits.Item.SMAgkMlR3m7zXb9H",
+      "Compendium.woin.exploits.Item.n4DzmAPe9gm7UEaD",
+      "Compendium.woin.exploits.Item.eZosO4S4YQB5IanZ",
+      "Compendium.woin.exploits.Item.IKIbRDmEP6o8h5qn",
+      "Compendium.woin.exploits.Item.tvZSgtcG9o4aj2AR",
+      "Compendium.woin.exploits.Item.pwkS1ZFj6gr2jo8t",
+      "Compendium.woin.exploits.Item.yvdZgiBRd5mD1L5Y",
+      "Compendium.woin.exploits.Item.3spi6x182ZG0zwKT",
+      "Compendium.woin.exploits.Item.lOqNWYidErpkiIQg",
+      "Compendium.woin.exploits.Item.4DVp21PkpRMoigrW",
+      "Compendium.woin.exploits.Item.6VcxDcQflIzLQA0Y",
+      "Compendium.woin.exploits.Item.Ft1KIbIZRpQu6Dt8",
+      "Compendium.woin.exploits.Item.1mQscPty2cefJ00P",
+      "Compendium.woin.exploits.Item.EAPgDGgbAAN5PHd4",
+      "Compendium.woin.exploits.Item.4GTNwsEWweHKOVtA",
+      "Compendium.woin.exploits.Item.8FMRKsDkgoexQPvW",
+      "Compendium.woin.exploits.Item.M4DYbFRwM5KVRzmA",
+      "Compendium.woin.exploits.Item.oZ6ZMIrn2LY5iOLE",
+      "Compendium.woin.exploits.Item.ZckFvtknzUX2U1Fw",
+      "Compendium.woin.exploits.Item.WjI8qFZxDakTyJvz",
+      "Compendium.woin.exploits.Item.IuRiNxxLdAkrz8Be",
+      "Compendium.woin.exploits.Item.DVWrPNECi4i4kBBH",
+      "Compendium.woin.exploits.Item.TmNrI5arMve4vMcs",
+      "Compendium.woin.exploits.Item.sSWXxFpkTQCwdZ1X",
+      "Compendium.woin.exploits.Item.ySSt3syqEwQD4H2W"
+     ],
+     "count": 2,
+     "universal": false
+    },
+    "age": {
+     "young": 17,
+     "old": 60
+    },
+    "size": "medium",
+    "sizeNote": "",
+    "creatureType": "humanoid (some mutations can change your size)"
+   },
+   "effects": [],
+   "folder": "eG7cJbubq074RayJ",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "RFW0sXd0p5leUHrj",
+   "name": "Android",
+   "type": "heritage",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "description": "<p>Androids (sometime called “droids”, but never “robots”—the latter refers to non-sentient mechanoids) aren’t technically a species, and can vary greatly in appearance.</p><p>While Androids are frequently bipedal, they come in all shapes and sizes, from 1' tall cubes to 8' industrial models. There is no typical appearance for an Android, and they might feature wheels, legs, or more.</p><p>While many philosophers will debate whether or not Androids have true consciousness, they have passed every test imaginable and are legally considered to be sentient, and alive, with all the rights and responsibilities that entails.</p><p>Stronger and tougher than humans, with processors which can outpace the human mind, Androids aren’t always the most popular in the room. Androids do not usually exist as a separate culture (although at least one world is known to be populated exclusively by Androids).</p><p>Androids make excellent scientists, engineers, and doctors.</p><h3>Modification Exploits</h3><p>Androids choose two of the following exploits.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attributes": {
+     "fixed": {
+      "str": 2,
+      "log": 2
+     },
+     "choices": [],
+     "note": "PSI –",
+     "chosen": []
+    },
+    "skills": {
+     "options": [
+      "computers",
+      "engineering",
+      "running",
+      "linguistics",
+      "[technical]"
+     ],
+     "any": false,
+     "count": 3,
+     "ledger": []
+    },
+    "exploits": {
+     "granted": [
+      "Compendium.woin.exploits.Item.N74hhHTajTtKU9Ah",
+      "Compendium.woin.exploits.Item.2YIdFacqe0362tzj",
+      "Compendium.woin.exploits.Item.APv71UPUXZqiNYQh"
+     ],
+     "options": [
+      "Compendium.woin.exploits.Item.inxh8KSL90217XZr",
+      "Compendium.woin.exploits.Item.JchNqI5rp75dw58q",
+      "Compendium.woin.exploits.Item.qFkzOfJRtjvTCpRj",
+      "Compendium.woin.exploits.Item.HtBOQbMMMKi2WExq",
+      "Compendium.woin.exploits.Item.6ftWVmH11Da5BufF",
+      "Compendium.woin.exploits.Item.kKUqbJnFbABuMBZp",
+      "Compendium.woin.exploits.Item.xXlu0QhK4tC3QS6i",
+      "Compendium.woin.exploits.Item.z0mOLgDnHttxResY",
+      "Compendium.woin.exploits.Item.T7WuU1McLqLH9QyM",
+      "Compendium.woin.exploits.Item.WYovAo7v2o0TuhZp",
+      "Compendium.woin.exploits.Item.Ioqd4wx6obw92C9c",
+      "Compendium.woin.exploits.Item.spE6ixVCyoVipt93",
+      "Compendium.woin.exploits.Item.XBBSer8ppw2pI4BO",
+      "Compendium.woin.exploits.Item.CADrqT7Rewoyit8d",
+      "Compendium.woin.exploits.Item.TMpIFeu7zo3eTq2E",
+      "Compendium.woin.exploits.Item.eP9icz3ViPBWwrE2",
+      "Compendium.woin.exploits.Item.s3G7r4umxk4TKQKG",
+      "Compendium.woin.exploits.Item.D4cIt8HoeKXWC7hf",
+      "Compendium.woin.exploits.Item.rCO7OXyzmEXIAoKH",
+      "Compendium.woin.exploits.Item.rFi9ec4gTuu0kwdH",
+      "Compendium.woin.exploits.Item.RnGIxlRbxuAnFT2m",
+      "Compendium.woin.exploits.Item.HSHWywjLUos6miEC",
+      "Compendium.woin.exploits.Item.Z5GQi7IcnkTFW3du",
+      "Compendium.woin.exploits.Item.Q1Mpi6jAhlhnqcUU",
+      "Compendium.woin.exploits.Item.Q8HJgTvei8M2dZOe",
+      "Compendium.woin.exploits.Item.YGWd2oyjLKBK7AoI"
+     ],
+     "count": 2,
+     "universal": false
+    },
+    "age": {
+     "young": 17,
+     "old": 60
+    },
+    "size": "medium",
+    "sizeNote": "Small, medium, or large",
+    "creatureType": "mechanoid"
+   },
+   "effects": [],
+   "folder": "gTfSd6xi6RhW8vU0",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "ufOUXdVay0N3zit2",
+   "name": "Borian",
+   "type": "heritage",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "description": "<p>Welcome in most places, Borians are short, brightly colored humanoids with bald, spiked heads. Standing about 4-feet in height, Borians are sturdy, although not especially broad, weighing about 140 pounds. Blue Borians are stockier than Red Borians, while Red Borians are a little taller on average. A Borian’s skull is thick, and their bald heads are covered with spiky, bony protrusions. Male Borians almost always sport beards, which are almost always white; like the mythological Dwarves of human culture, a male Borian without a beard feels naked and exposed.</p><p>While not as long-lived as the Venetians, Borians do live extremely long lives. For all their technological bent, Borians do not tend to engage with life-extending procedures. Most Borians live to about 250 years of age. Indeed, a Borian is not considered old until she reaches around 210 years. Both Red and Blue Borians reach maturity at the age of 90. There is little visible change in a Borian’s appearance between the ages of 90 and 210, which makes it very hard to guess a Borian’s age. However, they do prize age and respect their elders, and will proudly tell you how many years they have been alive. Borians regard age as a measure of experience, and aspire to be like those older than themselves.</p><p>Borians famously come in two colors—red, and blue. This is no more consequential than skin color in humans, although it has in the past caused tensions and even conflict. Red and blue Borians are extremely similar, though there are some minor differences.</p><p>Borians have a reputation for good cheer and friendliness. This, coupled with their naturally robust constitution, also makes them renowned drinkers, and it has been said that Borians make the most common bartender race in the universe.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attributes": {
+     "fixed": {
+      "end": 1,
+      "int": 1,
+      "cha": 1,
+      "rep": 1
+     },
+     "choices": [],
+     "note": "",
+     "chosen": []
+    },
+    "skills": {
+     "options": [
+      "carousing",
+      "hardy",
+      "[crafting]",
+      "engineering",
+      "appraisal"
+     ],
+     "any": false,
+     "count": 3,
+     "ledger": []
+    },
+    "exploits": {
+     "granted": [
+      "Compendium.woin.exploits.Item.hIGzz2gudtTjFpeP",
+      "Compendium.woin.exploits.Item.fct1NviRwDEnUXj4",
+      "Compendium.woin.exploits.Item.ynALRAFrQ3ucPMPb",
+      "Compendium.woin.exploits.Item.k7FsWLLJFVxOZfXj",
+      "Compendium.woin.exploits.Item.OUsl5IWrsQDA3HbU"
+     ],
+     "options": [],
+     "count": 0,
+     "universal": false
+    },
+    "age": {
+     "young": 17,
+     "old": 60
+    },
+    "size": "small",
+    "sizeNote": "",
+    "creatureType": "humanoid"
+   },
+   "effects": [],
+   "folder": "gTfSd6xi6RhW8vU0",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "AXDxg5V7a7EUF05i",
+   "name": "Felan",
+   "type": "heritage",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "description": "<p>Felan are feline scavengers and merchants. Cat-like humanoids, Felans are shorter and slimmer than Humans, fur-covered, with feline features. Felan fur coloring varies as much as does that of domestic cats, from jet black through browns, grays, whites, and mixes thereof.</p><p>Felans, unimaginatively named by the first human explorers to encounter them, are a cat-like species. Like their four-legged namesake, Felans are often beautiful to the eye, and move with a graceful, acrobatic purpose. Easily able to jump and climb, Felans like to make use of their environment, and tend to sleep in precarious locations high above the ground.</p><p>Felans enter adulthood early, as 12 years of age, and reach old age at 30 years.</p><p>Felans have a deserved reputation for being easily distracted, and often flit from career to career, unable to settle.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attributes": {
+     "fixed": {
+      "agi": 2,
+      "int": 1,
+      "cha": 1,
+      "luc": 1
+     },
+     "choices": [],
+     "note": "",
+     "chosen": []
+    },
+    "skills": {
+     "options": [
+      "acrobatics",
+      "climbing",
+      "jumping",
+      "[unarmed fighting]",
+      "reactions",
+      "appraisal",
+      "bluffing",
+      "stealth",
+      "negotiating"
+     ],
+     "any": false,
+     "count": 3,
+     "ledger": []
+    },
+    "exploits": {
+     "granted": [
+      "Compendium.woin.exploits.Item.4PbKk8VOfQhySbbD",
+      "Compendium.woin.exploits.Item.fQU1sZELIm8O5dfY",
+      "Compendium.woin.exploits.Item.IvTdnVBb7dQvP12i",
+      "Compendium.woin.exploits.Item.BCXT9yeMTzZDXStU",
+      "Compendium.woin.exploits.Item.qR2M5Lx9NVVawKS1",
+      "Compendium.woin.exploits.Item.LFSpGB5eCvPEW7Ys"
+     ],
+     "options": [],
+     "count": 0,
+     "universal": false
+    },
+    "age": {
+     "young": 17,
+     "old": 60
+    },
+    "size": "medium",
+    "sizeNote": "",
+    "creatureType": "humanoid"
+   },
+   "effects": [],
+   "folder": "gTfSd6xi6RhW8vU0",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "yi7cnMfIuqhsEwGT",
+   "name": "Ogron",
+   "type": "heritage",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "description": "<p>Ogrons stand 7' tall. Towering masses of muscle, accompanied by green skin and bestial tusks, they so much resemble the ogres of fairytale and lore than humankind named them after the mythical creatures.</p><p>Ogrons have a reputation for stupidity. While it’s certainly true that most of humankind outstrips the Ogron species in terms of intelligence and education, Ogrons aren’t quite as stupid as many expect—they, as a species, do manage to operate and build starships, after all.</p><p>Ogrons are extremely strong—one of the mightiest races in the galaxy. Unlike most, Ogrons continue to grow stronger with age, and a 150-year old Ogron, while incredibly ancient, shows none of the signs of physical frailty that other races do. Venerable Ogrons of advanced age show levels of physical strength that defy belief.</p><p>Ogron adventurers tend to be mercenaries and soldiers. The Ogrons of Ogron IV and V do not invite allies or visitors, and are known for unscrupulous and unforgivable acts of piracy and slavery. Spacelanes, for that reason, tend to give Ogron space a wide berth, for there is little more fearsome than an advancing Ogron slaveship.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attributes": {
+     "fixed": {
+      "str": 2,
+      "end": 2
+     },
+     "choices": [],
+     "note": "",
+     "chosen": []
+    },
+    "skills": {
+     "options": [
+      "carrying",
+      "hardy",
+      "bravery",
+      "intimidate"
+     ],
+     "any": false,
+     "count": 3,
+     "ledger": []
+    },
+    "exploits": {
+     "granted": [
+      "Compendium.woin.exploits.Item.MEbEV9Qv6M5gi3Ve",
+      "Compendium.woin.exploits.Item.pECL0VFZWPZfNibA",
+      "Compendium.woin.exploits.Item.Hny7duH1HZWWgqMg",
+      "Compendium.woin.exploits.Item.v5aHF9xQaBenD5MF",
+      "Compendium.woin.exploits.Item.PptU4OwXwngxAqMh"
+     ],
+     "options": [],
+     "count": 0,
+     "universal": false
+    },
+    "age": {
+     "young": 17,
+     "old": 60
+    },
+    "size": "large",
+    "sizeNote": "",
+    "creatureType": "humanoid"
+   },
+   "effects": [],
+   "folder": "gTfSd6xi6RhW8vU0",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "AMs9oTrX1QZhE4K5",
+   "name": "Spartan",
+   "type": "heritage",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "description": "<p>A fierce, warrior race with dreams of conquest.</p><p>Spartans are similar to humans in build, although they have sharp horns on their head rather than hair. While they appear very humanoid on the outside, Spartans have evolved a number of redundant organs; most vital physical structures within their bodies are duplicated, meaning that a Spartan can shrug off seemingly mortal wounds</p><p>Spartans were named after the mythological human legends because of their warrior-based culture. Aggressive, violent, quick to anger and easy to offend, a group of Spartans can empty a bar in minutes. Add in their love of heavy drinking and the sheer joy they get from combat, it’s easy to see why Spartans are not the most popular of species. However, they do get frequently misunderstood—they are rarely bullies (indeed, they’d see it as cowardly to attack someone weaker).</p><p>Spartans excel as soldiers and other warriors. They abhor indirect conflict, and will tend to avoid careers which involve subterfuge or deception.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attributes": {
+     "fixed": {
+      "str": 1,
+      "agi": 1,
+      "end": 1
+     },
+     "choices": [],
+     "note": "",
+     "chosen": []
+    },
+    "skills": {
+     "options": [
+      "[combat]",
+      "intimidate",
+      "carousing"
+     ],
+     "any": false,
+     "count": 3,
+     "ledger": []
+    },
+    "exploits": {
+     "granted": [
+      "Compendium.woin.exploits.Item.FYzt3BZnpD6kvbOg",
+      "Compendium.woin.exploits.Item.pd5PuuRZP5YhQ77u",
+      "Compendium.woin.exploits.Item.8SNTJ1pQus31VRJO"
+     ],
+     "options": [],
+     "count": 0,
+     "universal": false
+    },
+    "age": {
+     "young": 17,
+     "old": 60
+    },
+    "size": "medium",
+    "sizeNote": "",
+    "creatureType": "humanoid"
+   },
+   "effects": [],
+   "folder": "gTfSd6xi6RhW8vU0",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "ZzIHtyVLdQCJWod9",
+   "name": "Vendalyrian",
+   "type": "heritage",
+   "img": "icons/svg/mystery-man.svg",
+   "system": {
+    "description": "<p>Vendalyrians are a slim, hairless species, standing at roughly the same height as humans. They tend towards the ascetic, and, indeed, have a society which highly favors the monastic orders to which so many belong.</p><p>The Vendalyrian style of self-discipline and avoidance of indulgence gives the species a somewhat aloof demeanor which can be off-putting. Vendalyrians are naturally psionic.</p><p>Many of the Vendalyrian monastic orders, of which there are thousands, focus on the martial arts and self-discipline. For this reason, Vendalyrians—while being pacifistic in nature— are often very skilled combatants.</p><p>Vendalyrian adventurers tend to be priests, healers, and scientists.</p><p>Vendalyrians stand roughly five and a half to six feet tall and weigh an average of 160 pounds. Though generally slender, most Vendalyrians are well-muscled due to an active lifestyle of regimented exercise and martial training. Skin tones among the Vendalyrians tend toward a very narrow range of tan. Their slim, hairless build plus the pointed ears and the epicanthal fold of the upper eyelids give the Vendalyrians a vaguely elfin look.</p>",
+    "source": {
+     "setting": "new",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attributes": {
+     "fixed": {
+      "agi": 1,
+      "log": 2,
+      "luc": -2,
+      "psi": 3
+     },
+     "choices": [],
+     "note": "",
+     "chosen": []
+    },
+    "skills": {
+     "options": [
+      "reactions",
+      "acrobatics",
+      "perception",
+      "concentration",
+      "religion",
+      "[scientific]"
+     ],
+     "any": false,
+     "count": 3,
+     "ledger": []
+    },
+    "exploits": {
+     "granted": [
+      "Compendium.woin.exploits.Item.zWlf9SerwHrlziRC",
+      "Compendium.woin.exploits.Item.YcAY4nxoFmEmGggP",
+      "Compendium.woin.exploits.Item.GLOzKETH8tfcSzxj",
+      "Compendium.woin.exploits.Item.KtUSS6iaILbisuPa",
+      "Compendium.woin.exploits.Item.yON9F5m9qhxbf0dJ",
+      "Compendium.woin.exploits.Item.k9Y9uSgum86UAjHt"
+     ],
+     "options": [],
+     "count": 0,
+     "universal": false
+    },
+    "age": {
+     "young": 17,
+     "old": 60
+    },
+    "size": "medium",
+    "sizeNote": "",
+    "creatureType": "humanoid"
+   },
+   "effects": [],
+   "folder": "gTfSd6xi6RhW8vU0",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+<header class="woin-sheet-header">
+  <div class="name-row">
+    {{#if editMode}}
+    <input class="actor-name" type="text" name="name" value="{{actor.name}}" placeholder="{{localize "Name"}}">
+    {{else}}
+    <h1 class="actor-name">{{actor.name}}</h1>
+    {{/if}}
+  </div>
+  {{!-- Round portrait with the trackers on an arc around its right side. Positions come from the sheet (trackerArc). --}}
+  <div class="portrait">
+    <img class="profile" src="{{actor.img}}" alt="{{actor.name}}" {{#if editMode}}data-action="editImage" data-edit="img"{{/if}}>
+    {{#if editable}}
+    <a class="portrait-action rest" data-action="rest" data-tooltip="WOIN.Rest.Hint"><i class="fa-solid fa-bed"></i></a>
+    <a class="portrait-action heal" data-action="heal" data-tooltip="WOIN.Healing.Receive"><i class="fa-solid fa-hand-holding-medical"></i></a>
+    {{/if}}
+    <div class="tracker health" style="{{trackerArc.health}}">
+      <span class="badge"><i class="fa-solid fa-heart"></i></span>
+      <label>{{localize "WOIN.Actor.Health"}}</label>
+      <input type="number" name="system.health.value" value="{{source.health.value}}">
+      <span class="sep">/</span>
+      {{#if editMode}}<input type="number" name="system.health.max" value="{{source.health.max}}">
+      {{else}}<span class="derived">{{system.health.max}}</span>{{/if}}
+      {{#if editable}}
+        {{#if editMode}}<a data-action="rollHealth" data-tooltip="WOIN.Actor.RollHealthHint"><i class="fa-solid fa-dice"></i></a>
+        {{else}}<a class="daily {{#if system.healing.recovery.used}}used{{/if}}" data-action="rollRecovery"
+             data-tooltip="{{#if system.healing.recovery.used}}WOIN.Rest.RecoveryUsedHint{{else}}WOIN.Rest.RecoveryButtonHint{{/if}}"><i class="fa-solid fa-heart-pulse"></i></a>{{/if}}
+      {{/if}}
+    </div>
+    <div class="tracker luck" style="{{trackerArc.luck}}">
+      <span class="badge"><i class="fa-solid fa-clover"></i></span>
+      <label>{{localize "WOIN.Actor.Luck"}}</label>
+      <input type="number" name="system.luck.value" value="{{system.luck.value}}" min="0" max="{{system.luck.max}}">
+      <span class="sep">/</span>
+      <span class="derived" data-tooltip="WOIN.Actor.LuckMaxHint">{{system.luck.max}}</span>
+    </div>
+    {{#each power as |p|}}
+    <div class="tracker power power-{{p.key}}" style="{{p.arc}}">
+      <span class="badge"><i class="fa-solid {{p.icon}}"></i></span>
+      <label data-tooltip="{{p.label}}">{{localize p.abbr}}</label>
+      <input type="number" name="system.power.{{p.key}}.value" value="{{p.value}}" min="0" max="{{p.max}}">
+      <span class="sep">/</span>
+      {{#if (eq p.key "pp")}}
+        {{#if @root.editMode}}<input type="number" name="system.power.pp.max" value="{{p.source.max}}" min="0">
+        {{else}}<span class="derived">{{p.max}}</span>{{/if}}
+        {{#if @root.editable}}<a data-action="rollPsionicPoints" data-tooltip="WOIN.Power.RollPP"><i class="fa-solid fa-dice"></i></a>{{/if}}
+      {{else}}
+        <span class="derived" data-tooltip="{{localize (concat "WOIN.Power." p.key "MaxHint")}}">{{p.max}}</span>
+        {{#if @root.editable}}<a class="daily {{#if p.recovered}}used{{/if}}" data-action="recoverPower" data-power="{{p.key}}"
+           data-tooltip="{{#if p.recovered}}WOIN.Rest.PowerUsedHint{{else}}WOIN.Rest.PowerButtonHint{{/if}}"><i class="fa-solid fa-rotate-left"></i></a>{{/if}}
+      {{/if}}
+    </div>
+    {{/each}}
+  </div>
+  {{!-- The tooltip sits on the list item because a read-only sheet disables the button, and disabled buttons get no hover. --}}
+  <ol class="healing-sources">
+    {{#each healingTypes as |h|}}
+    <li class="derived-stat healing-source {{#if h.used}}used{{/if}}" data-tooltip="{{h.tooltip}}">
+      <span class="label">{{localize h.title}}</span>
+      <button type="button" data-action="toggleHealing" data-healing="{{h.key}}" aria-label="{{h.tooltip}}"><i class="fa-solid {{h.icon}}"></i></button>
+    </li>
+    {{/each}}
+  </ol>
+  <div class="header-side">
+    <div class="derived-stat grade">
+      <span class="label">{{localize "WOIN.Actor.Grade"}}</span>
+      <span class="value">{{system.grade}}</span>
+    </div>
+    <div class="derived-stat max-pool">
+      <span class="label" data-tooltip="WOIN.Actor.MaxPoolHint">{{localize "WOIN.Actor.MDP"}}</span>
+      {{#if editMode}}
+      <input type="number" name="system.maxPool.override" value="{{source.maxPool.override}}" min="0"
+             placeholder="{{system.maxPool.auto}}" data-tooltip="WOIN.Actor.MaxPoolOverrideHint">
+      {{else}}<span class="value">{{system.maxPool.value}}d6</span>{{/if}}
+    </div>
+    <div class="derived-stat experience">
+      <span class="label" data-tooltip="WOIN.Actor.XPHint">{{localize "WOIN.Actor.XP"}}</span>
+      <input type="number" name="system.experience" value="{{source.experience}}" min="0" {{#unless editable}}disabled{{/unless}}>
+    </div>
+  </div>
+</header>

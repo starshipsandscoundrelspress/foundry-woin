@@ -1,0 +1,7013 @@
+{
+ "folders": [],
+ "documents": [
+  {
+   "_id": "pWzdYKSqndvjMO3u",
+   "name": "literature",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "academic",
+     "artistic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "SSOyRvnCKC1lW4uq",
+   "name": "accounting",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "academic",
+     "lore",
+     "other"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "5G6SAIyNMOh9LFGl",
+   "name": "law",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "academic",
+     "lore",
+     "other"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "nLZBt7lwwaied5FQ",
+   "name": "history",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "academic",
+     "lore",
+     "other"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "zx1isqKvvDCyWGTI",
+   "name": "linguistics",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "academic",
+     "social"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "xAdn6NQNjD49AxO4",
+   "name": "art",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "academic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "wRhDlEH6FuhSAIA0",
+   "name": "theology",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "academic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "C0wP8fpZAOfjTO3f",
+   "name": "philosophy",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "academic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "19qopFV3fenVYxmM",
+   "name": "politics",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "academic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "D6TQUn1PKc5gdJDx",
+   "name": "economics",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "academic",
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "gDHyFXO7dkMeVNxs",
+   "name": "geography",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "academic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "diEgp3myY8A9n8hX",
+   "name": "journalism",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "academic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "A3oxvc4zzApo7PKe",
+   "name": "painting",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "artistic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "nOO6H2TpphdQOzg4",
+   "name": "sculpting",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "artistic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "UL4vm5tXY3UhqX0Q",
+   "name": "calligraphy",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "artistic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "jsKjjwP42qP3R35h",
+   "name": "pottery",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "artistic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "P05WxnOqLMWFoSkL",
+   "name": "poetry",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "artistic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "XAwAQ8SdlxjgncXU",
+   "name": "film-making",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "artistic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "ibpZp21Wsd5AkpiS",
+   "name": "photography",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "artistic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "iRojeCrBwBcvvG8R",
+   "name": "printmaking",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "artistic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "8GNd8KlhMnhdWkMS",
+   "name": "modelling",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "artistic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "UZRioD9yIzvHrHNb",
+   "name": "tactics",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "combat"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "ltqVkY4AYbkqroOA",
+   "name": "reactions",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "combat"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "BfuaE3d3F1bfxtrs",
+   "name": "unarmed fighting",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><strong>Weapons. </strong>In combat, unarmed fighting, and weapon skills all add to relevant AGI, INT, or STR attack checks. Melee weapons include categories of weapon type (<em>swords, axes, clubs, knives,</em>etc.); ranged weapons similarly include weapon types, such as <em>bows, pistols, rifles, </em>or <em>heavy weapons</em>. <em>Gunnery </em>refers to vehicle or ship-mounted weapons. Unarmed combat types include (but are not limited to) <em>boxing, wrestling, brawling, </em>and<em>martial arts</em>.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "combat"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "j25YsrsrqNeG5bIC",
+   "name": "pistols",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><strong>Weapons. </strong>In combat, unarmed fighting, and weapon skills all add to relevant AGI, INT, or STR attack checks. Melee weapons include categories of weapon type (<em>swords, axes, clubs, knives,</em>etc.); ranged weapons similarly include weapon types, such as <em>bows, pistols, rifles, </em>or <em>heavy weapons</em>. <em>Gunnery </em>refers to vehicle or ship-mounted weapons. Unarmed combat types include (but are not limited to) <em>boxing, wrestling, brawling, </em>and<em>martial arts</em>.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "combat",
+     "ranged weapon"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "Iu1H7tPyxLzJ2M8Q",
+   "name": "rifles",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><strong>Weapons. </strong>In combat, unarmed fighting, and weapon skills all add to relevant AGI, INT, or STR attack checks. Melee weapons include categories of weapon type (<em>swords, axes, clubs, knives,</em>etc.); ranged weapons similarly include weapon types, such as <em>bows, pistols, rifles, </em>or <em>heavy weapons</em>. <em>Gunnery </em>refers to vehicle or ship-mounted weapons. Unarmed combat types include (but are not limited to) <em>boxing, wrestling, brawling, </em>and<em>martial arts</em>.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "combat",
+     "ranged weapon"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "hg5qoJiphqkn9rt1",
+   "name": "bows",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><strong>Weapons. </strong>In combat, unarmed fighting, and weapon skills all add to relevant AGI, INT, or STR attack checks. Melee weapons include categories of weapon type (<em>swords, axes, clubs, knives,</em>etc.); ranged weapons similarly include weapon types, such as <em>bows, pistols, rifles, </em>or <em>heavy weapons</em>. <em>Gunnery </em>refers to vehicle or ship-mounted weapons. Unarmed combat types include (but are not limited to) <em>boxing, wrestling, brawling, </em>and<em>martial arts</em>.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "combat",
+     "ranged weapon"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "StdhETnkVihwqMhu",
+   "name": "heavy weapons",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><strong>Weapons. </strong>In combat, unarmed fighting, and weapon skills all add to relevant AGI, INT, or STR attack checks. Melee weapons include categories of weapon type (<em>swords, axes, clubs, knives,</em>etc.); ranged weapons similarly include weapon types, such as <em>bows, pistols, rifles, </em>or <em>heavy weapons</em>. <em>Gunnery </em>refers to vehicle or ship-mounted weapons. Unarmed combat types include (but are not limited to) <em>boxing, wrestling, brawling, </em>and<em>martial arts</em>.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "combat",
+     "ranged weapon"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "hE7ivgXaUbzJtRff",
+   "name": "melee weapon",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><strong>Weapons. </strong>In combat, unarmed fighting, and weapon skills all add to relevant AGI, INT, or STR attack checks. Melee weapons include categories of weapon type (<em>swords, axes, clubs, knives,</em>etc.); ranged weapons similarly include weapon types, such as <em>bows, pistols, rifles, </em>or <em>heavy weapons</em>. <em>Gunnery </em>refers to vehicle or ship-mounted weapons. Unarmed combat types include (but are not limited to) <em>boxing, wrestling, brawling, </em>and<em>martial arts</em>.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "combat"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "dhn9NJorcToo131V",
+   "name": "light armor",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><strong>Armor. </strong>Armor is divided into <em>light, medium, heavy, </em>and <em>powered </em>armor. Each is a separate skill. Note that armor, like any other equipment, provides quality benefits only as far as the wearer's skill allows (see dice pools).</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "combat",
+     "armor"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "pndAIwzqT06GhmPM",
+   "name": "medium armor",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><strong>Armor. </strong>Armor is divided into <em>light, medium, heavy, </em>and <em>powered </em>armor. Each is a separate skill. Note that armor, like any other equipment, provides quality benefits only as far as the wearer's skill allows (see dice pools).</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "combat",
+     "armor"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "WLjK4VD69iPqCYo4",
+   "name": "heavy armor",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><strong>Armor. </strong>Armor is divided into <em>light, medium, heavy, </em>and <em>powered </em>armor. Each is a separate skill. Note that armor, like any other equipment, provides quality benefits only as far as the wearer's skill allows (see dice pools).</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "combat",
+     "armor"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "Cnftm8oBlNvHcVFd",
+   "name": "powered armor",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><strong>Armor. </strong>Armor is divided into <em>light, medium, heavy, </em>and <em>powered </em>armor. Each is a separate skill. Note that armor, like any other equipment, provides quality benefits only as far as the wearer's skill allows (see dice pools).</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "combat",
+     "armor"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "KnvTua2gAxOMZ5As",
+   "name": "shields",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "combat"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "xA8y9qBAVbU1bfXq",
+   "name": "appraisal",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "crafting",
+     "subterfuge"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "9zFhzjZcSlCbRO4v",
+   "name": "carpentry",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "crafting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "H0mvqpgAM3QH0Wim",
+   "name": "cooking",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "crafting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "hoGTZqrQq3PH2Ku8",
+   "name": "blacksmith",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "crafting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "RCNNavoqIo2Zj8ez",
+   "name": "basket-weaving",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "crafting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "9IibRTtNaG3ib11F",
+   "name": "stone-masonry",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "crafting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "V1KD3GWBVTgvfHtj",
+   "name": "armorer",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "crafting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "dAKRBwT2r58HREQy",
+   "name": "weaponsmith",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "crafting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "dwpYbgKYSiBaPtWq",
+   "name": "perception",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "personal"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "ZRqEjGmWZh8ZKzKR",
+   "name": "insight",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "personal"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "RuQebzX2nBnHvvMI",
+   "name": "concentration",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "personal"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "vj1QMpim4uuAv73G",
+   "name": "meditation",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "personal"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "RpDlekXHkt7mpkfQ",
+   "name": "bravery",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "personal"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "7yyNgDPsF7h1FHUO",
+   "name": "resistance",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "personal"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "y7tUvau7A5HeRklG",
+   "name": "hardy",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "personal"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "MQm4eVaZBhWgCNxj",
+   "name": "chess",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "gaming"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "wQyq4QK8NvNm7h7u",
+   "name": "checkers",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "gaming"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "sHHktFIzVMSvy7t9",
+   "name": "dominoes",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "gaming"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "D5ExxrfKT7ZRNvwo",
+   "name": "draughts",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "gaming"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "VIgM4RBJ9VUNvqJG",
+   "name": "poker",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "gaming"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "5dbCOWGclBhwxWms",
+   "name": "blackjack",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "gaming"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "iLhKNMnLhSMLNsle",
+   "name": "backgammon",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "gaming"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "CG3ibQ9e8uIKY9lu",
+   "name": "pool",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "gaming"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "6o8ozxYeR3ldGWMS",
+   "name": "darts",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "gaming"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "gxGnsiT1QrniACHZ",
+   "name": "herbalism",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "lore"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "Pbme7iMlgXHKTDb7",
+   "name": "alchemy",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "lore"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "gxxqZ47WAeJZ44TG",
+   "name": "nature",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "lore",
+     "outdoor"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "0CIiBLuwLMY6PmHw",
+   "name": "religion",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "lore"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "MpzOsP42ghWmtKpQ",
+   "name": "heraldry",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "lore"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "hIVy42vCwMELAKgD",
+   "name": "local knowledge",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><em>Local knowledge </em>is a catch-all term; the skill should actually be the name of a place.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "lore",
+     "other"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "pt2yhmLCcqADy38t",
+   "name": "bureaucracy",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "lore",
+     "other"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "sbG9QCc1Xwl5ATiK",
+   "name": "infliction",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "magical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "TfhRJq4wmeTMqfoH",
+   "name": "evocation",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "magical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "SXHGHAlWaZosuU6O",
+   "name": "movement",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "magical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "mu2eA8GHKdLM5kLx",
+   "name": "compulsion",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "magical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "sG88kkJnAHZ6WYjg",
+   "name": "illusion",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "magical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "tnMgtuVjyOxGHKF3",
+   "name": "infusion",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "magical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "Dfm3vnaaCELeb8xx",
+   "name": "summoning",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "magical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "Ytsava4OsPYgeoc3",
+   "name": "enchantment",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "magical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "UqPVc2rNBiU864o4",
+   "name": "hexes",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "magical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "AQEvbn1WkdCMKEJU",
+   "name": "transformation",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "magical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "sogQZSbqzeNMTJHV",
+   "name": "creation",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "magical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "0O4tzfGhRCPvE9ss",
+   "name": "abjuration",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "magical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "4H59JZOjhiSH4NFX",
+   "name": "displacement",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "magical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "CpSQXQvMdGW7Pzc3",
+   "name": "divination",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "magical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "GVX2hPlKDrkSR9zs",
+   "name": "healing",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "magical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "Cv9tQP2CW8NasvuV",
+   "name": "brewing",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "hobby"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "RgHFJk3hyxoZcvYb",
+   "name": "fishing",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "hobby",
+     "outdoor"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "Li3IFfDUrSfawu1Q",
+   "name": "gardening",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "hobby"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "e2VjJzgEM94LIEHg",
+   "name": "hunting",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "hobby",
+     "outdoor"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "MgM6ZunuftkO2XmD",
+   "name": "riddles",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "hobby"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "c1AgsK6nmCXBNeb0",
+   "name": "sewing",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "hobby"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "A5eHpZy4sZCYRLOX",
+   "name": "ornithology",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "hobby"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "nYtMZ5ZbL5b25OZ5",
+   "name": "climbing",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "physical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "ix2jf52Ry5dP1DnJ",
+   "name": "swimming",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "physical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "loc4Y0TFmB3ir5VP",
+   "name": "jumping",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "physical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "nBgEY0xYkfcuj4H9",
+   "name": "carrying",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "physical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "VbqfXclpuOYSaW7j",
+   "name": "running",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "physical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "LppxgINWvxauXiiv",
+   "name": "acrobatics",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "physical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "5P7HAkpfHAKEnA6O",
+   "name": "zero-g",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "physical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "1Wmsi70lZyxHBM6w",
+   "name": "throwing",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "physical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "AZ4ekpdM8qRnKBYm",
+   "name": "acting",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "performance"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "tojmzCz3TZDdQYhF",
+   "name": "singing",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "performance"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "U3z03uzkhQ4GnvlT",
+   "name": "musical instrument",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "performance"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "W2mxkz49wixPp6RF",
+   "name": "dancing",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "performance"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "AsKsYYGdaTH8Tv8n",
+   "name": "mime",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "performance"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "kTe7q0sk4gdfRyRG",
+   "name": "magic",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "performance"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "Ht6NGUMH9mEYAz1Q",
+   "name": "storytelling",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "performance"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "2Z7C3RX12kxW6jkl",
+   "name": "comedy",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "performance"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "cChN9ot78hwdYTHT",
+   "name": "fortune-telling",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "performance"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "TZWjXBOYmSn1i1SF",
+   "name": "juggling",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "performance"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "VR9RG3ZrhyLQDlR2",
+   "name": "ventriloquism",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "performance"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "wgbr7jivOVe8p0OM",
+   "name": "biopsionics",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "psionic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "0gXS40SePcSfKq6Y",
+   "name": "clairsentience",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "psionic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "fqg0sM8iA4TMRYKu",
+   "name": "clairvoyance",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "psionic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "tqX8c5VR43rSlvoy",
+   "name": "ergokinesis",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "psionic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "kiyHNJmnv4ZavI1X",
+   "name": "metapsionics",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "psionic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "FsWLZc5VunftyOOz",
+   "name": "telekinesis",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "psionic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "rQA6rlcgriqv1STH",
+   "name": "telepathy",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "psionic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "j5EfiqNw5DSuDRZb",
+   "name": "teleportation",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "psionic"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "w8bR28AMgKZRf0Se",
+   "name": "physics",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "vgqiO1uBWjRxaquK",
+   "name": "astronomy",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "Mylc6beZ5HskTZeV",
+   "name": "chemistry",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "6UbhRZfPByU4MK9H",
+   "name": "ecology",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "AMQ25ULp7VUmLh0f",
+   "name": "oceanography",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "rlWoTrlB1Vi7K211",
+   "name": "geology",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "bn6dTleKpGLBWMeI",
+   "name": "meteorology",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "05C87J7Lvo1357KY",
+   "name": "biology",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "pghFaQ95DZ5aF4Bj",
+   "name": "zoology",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "4XWc222ihix2Ozyv",
+   "name": "botany",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "ZFltsFfW9sbPKDzP",
+   "name": "mathematics",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "pyV48vAYtNfywG2C",
+   "name": "archaeology",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "z2EQKaRsUn43VqJq",
+   "name": "criminology",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "0QT3KtHctrUMHUEX",
+   "name": "psychology",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "HxdtbUQ0OBhxZUC1",
+   "name": "sociology",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "ioXv0SIscNRZ19cM",
+   "name": "medicine",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "7GiMfxUX6jUzmxoF",
+   "name": "genetics",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "9CQmLMKa0vdYwAHZ",
+   "name": "nanotechnology",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "SdcmfZxYrolR1QFj",
+   "name": "xenology",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "nFh6AB0VUwBjeoHo",
+   "name": "climatology",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "scientific"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "6kmjFsCO3a29qkt5",
+   "name": "football",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "sporting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "cb7qjgTgBs1F4o9s",
+   "name": "tennis",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "sporting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "64DhHhhm3r4HJpQK",
+   "name": "volleyball",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "sporting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "8UuzeBSMwU7iKnMV",
+   "name": "cricket",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "sporting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "p5ovt17mBNc9zcHG",
+   "name": "baseball",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "sporting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "5jLpfTn6cqyHYFAW",
+   "name": "basketball",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "sporting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "L0yuvH4KoyVsxKjG",
+   "name": "rugby",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "sporting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "wZdiV9vbGjssDyMX",
+   "name": "bowling",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "sporting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "jRzH97ZyN0NC4eO8",
+   "name": "dodgeball",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "sporting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "IWx8azLIZMK6gOnI",
+   "name": "badminton",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "sporting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "3VcvDp1VpXb06DWx",
+   "name": "squash",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "sporting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "rN9W8SZly43C56d9",
+   "name": "table tennis",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "sporting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "8OUUAldx4oSPppq6",
+   "name": "sailing",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "sporting",
+     "vehicle"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "cwzsnkErWNfsQ5Kq",
+   "name": "jousting",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "sporting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "p7mm1LxSO4jq4v6I",
+   "name": "cryptology",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "subterfuge"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "7gqx9VYbPPOC5rVq",
+   "name": "disguise",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "subterfuge"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "AneYwKXdJmD3Xk8V",
+   "name": "stealth",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "subterfuge"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "xLgW2qx48vwJ0anm",
+   "name": "thievery",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "subterfuge"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "iHxe6e8dgGIiSVHi",
+   "name": "escape artist",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "subterfuge"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "pskteTG5nJiyTIlK",
+   "name": "bribery",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "subterfuge"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "GOdZlcn7rP9J3oOs",
+   "name": "forgery",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "subterfuge"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "pBQWxmUEVNpFNcr5",
+   "name": "interrogation",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "subterfuge"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "Dd1mc0SWiXO89kz4",
+   "name": "intimidate",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "social"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "gng6bA7TKIn6GKRS",
+   "name": "flirtation",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "social"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "qvbFUQ1CgwaG5gnF",
+   "name": "carousing",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "social"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "hinRei7CDBQE3qjI",
+   "name": "negotiating",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "social"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "gymc1igfAsjzJiJs",
+   "name": "bluffing",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "social"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "lgUWKHeif5DTldlW",
+   "name": "leadership",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "social"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "Wk4QruqQokOzT3O2",
+   "name": "hypnotism",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "social"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "OyMF5YYEO7AUhgoc",
+   "name": "computers",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><em>Computers </em>includes use of scanners and starship sensor/comms systems.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "technical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "ZxPJUTny4262kEbT",
+   "name": "engineering",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "technical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "cbCIbykZ98TVVoQK",
+   "name": "demolitions",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "technical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "MddOzl4FHbpcp38q",
+   "name": "electronic",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "technical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "zGBSESv5WrBGqdNq",
+   "name": "robotics",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "technical"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "wSNcwCIZgmrDbr3c",
+   "name": "movies",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "trivia"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "RrIlqCSzxV0oYiWC",
+   "name": "rock 'n roll",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "trivia"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "ggNHRoy9NtwnNODF",
+   "name": "historical period",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "trivia"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "etWrtKB7MyJleIOV",
+   "name": "celebrities",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "trivia"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "qqM6lBgaO8GTpULQ",
+   "name": "astrology",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "trivia"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "851kxQF2cB2Z3RJE",
+   "name": "theater",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "trivia"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "EXNJ9vRagTIsxnni",
+   "name": "piloting",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "vehicle"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "CMQBdqXgvIkLaMDo",
+   "name": "riding",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "vehicle"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "VFLo7XwlW3iKuGZg",
+   "name": "driving",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "vehicle"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "hIfmmB7HI6GYF45N",
+   "name": "gunnery",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><strong>Weapons. </strong>In combat, unarmed fighting, and weapon skills all add to relevant AGI, INT, or STR attack checks. Melee weapons include categories of weapon type (<em>swords, axes, clubs, knives,</em>etc.); ranged weapons similarly include weapon types, such as <em>bows, pistols, rifles, </em>or <em>heavy weapons</em>. <em>Gunnery </em>refers to vehicle or ship-mounted weapons. Unarmed combat types include (but are not limited to) <em>boxing, wrestling, brawling, </em>and<em>martial arts</em>.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "vehicle"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "ZyhVgOIaw6YxMAzs",
+   "name": "navigation",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><em>Navigation </em>refers to land-based travel. The space-based equivalent is <em>astrogation</em>.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "vehicle"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "Xwm0yfDYGK5DksTm",
+   "name": "astrogation",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><em>Navigation </em>refers to land-based travel. The space-based equivalent is <em>astrogation</em>.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "vehicle"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "Op0rBsjo20QkfVRw",
+   "name": "survival",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "outdoor"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "pGL8mcFDWrtBiLMQ",
+   "name": "animal handling",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "outdoor"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "NiZ1JTjP6vxJKDpE",
+   "name": "tracking",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "outdoor"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "9wEHozaXB6mR3uFE",
+   "name": "farming",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "outdoor"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "YZtfyE9oOUmaA2z5",
+   "name": "mining",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "outdoor"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "edVTiQU2lpHHd6g2",
+   "name": "dungeoneering",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "outdoor"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "nAHHk7M2fjdWtEqF",
+   "name": "swords",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><strong>Weapons. </strong>In combat, unarmed fighting, and weapon skills all add to relevant AGI, INT, or STR attack checks. Melee weapons include categories of weapon type (<em>swords, axes, clubs, knives,</em>etc.); ranged weapons similarly include weapon types, such as <em>bows, pistols, rifles, </em>or <em>heavy weapons</em>. <em>Gunnery </em>refers to vehicle or ship-mounted weapons. Unarmed combat types include (but are not limited to) <em>boxing, wrestling, brawling, </em>and<em>martial arts</em>.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "melee weapon"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "GrXnFbdeLrwij7hK",
+   "name": "axes",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><strong>Weapons. </strong>In combat, unarmed fighting, and weapon skills all add to relevant AGI, INT, or STR attack checks. Melee weapons include categories of weapon type (<em>swords, axes, clubs, knives,</em>etc.); ranged weapons similarly include weapon types, such as <em>bows, pistols, rifles, </em>or <em>heavy weapons</em>. <em>Gunnery </em>refers to vehicle or ship-mounted weapons. Unarmed combat types include (but are not limited to) <em>boxing, wrestling, brawling, </em>and<em>martial arts</em>.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "melee weapon"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "GJgOmbEwVDQVuFUC",
+   "name": "clubs",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><strong>Weapons. </strong>In combat, unarmed fighting, and weapon skills all add to relevant AGI, INT, or STR attack checks. Melee weapons include categories of weapon type (<em>swords, axes, clubs, knives,</em>etc.); ranged weapons similarly include weapon types, such as <em>bows, pistols, rifles, </em>or <em>heavy weapons</em>. <em>Gunnery </em>refers to vehicle or ship-mounted weapons. Unarmed combat types include (but are not limited to) <em>boxing, wrestling, brawling, </em>and<em>martial arts</em>.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "melee weapon"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "IrGAWUYa2VQ4dh8S",
+   "name": "knives",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><strong>Weapons. </strong>In combat, unarmed fighting, and weapon skills all add to relevant AGI, INT, or STR attack checks. Melee weapons include categories of weapon type (<em>swords, axes, clubs, knives,</em>etc.); ranged weapons similarly include weapon types, such as <em>bows, pistols, rifles, </em>or <em>heavy weapons</em>. <em>Gunnery </em>refers to vehicle or ship-mounted weapons. Unarmed combat types include (but are not limited to) <em>boxing, wrestling, brawling, </em>and<em>martial arts</em>.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "melee weapon"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "tO8EM37kCrM7OfEC",
+   "name": "boxing",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><strong>Weapons. </strong>In combat, unarmed fighting, and weapon skills all add to relevant AGI, INT, or STR attack checks. Melee weapons include categories of weapon type (<em>swords, axes, clubs, knives,</em>etc.); ranged weapons similarly include weapon types, such as <em>bows, pistols, rifles, </em>or <em>heavy weapons</em>. <em>Gunnery </em>refers to vehicle or ship-mounted weapons. Unarmed combat types include (but are not limited to) <em>boxing, wrestling, brawling, </em>and<em>martial arts</em>.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "unarmed fighting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "DeFhAtzrvhQk3TpN",
+   "name": "wrestling",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><strong>Weapons. </strong>In combat, unarmed fighting, and weapon skills all add to relevant AGI, INT, or STR attack checks. Melee weapons include categories of weapon type (<em>swords, axes, clubs, knives,</em>etc.); ranged weapons similarly include weapon types, such as <em>bows, pistols, rifles, </em>or <em>heavy weapons</em>. <em>Gunnery </em>refers to vehicle or ship-mounted weapons. Unarmed combat types include (but are not limited to) <em>boxing, wrestling, brawling, </em>and<em>martial arts</em>.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "unarmed fighting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "2gHqsDtgqEOtHTyA",
+   "name": "brawling",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><strong>Weapons. </strong>In combat, unarmed fighting, and weapon skills all add to relevant AGI, INT, or STR attack checks. Melee weapons include categories of weapon type (<em>swords, axes, clubs, knives,</em>etc.); ranged weapons similarly include weapon types, such as <em>bows, pistols, rifles, </em>or <em>heavy weapons</em>. <em>Gunnery </em>refers to vehicle or ship-mounted weapons. Unarmed combat types include (but are not limited to) <em>boxing, wrestling, brawling, </em>and<em>martial arts</em>.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "unarmed fighting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "XLASPkVYjwTkachD",
+   "name": "martial arts",
+   "type": "skill",
+   "img": "icons/svg/book.svg",
+   "system": {
+    "description": "<p><strong>Weapons. </strong>In combat, unarmed fighting, and weapon skills all add to relevant AGI, INT, or STR attack checks. Melee weapons include categories of weapon type (<em>swords, axes, clubs, knives,</em>etc.); ranged weapons similarly include weapon types, such as <em>bows, pistols, rifles, </em>or <em>heavy weapons</em>. <em>Gunnery </em>refers to vehicle or ship-mounted weapons. Unarmed combat types include (but are not limited to) <em>boxing, wrestling, brawling, </em>and<em>martial arts</em>.</p>",
+    "source": {
+     "setting": "universal",
+     "book": "WOIN Rules Reference Document"
+    },
+    "attribute": "",
+    "rank": 0,
+    "categories": [
+     "unarmed fighting"
+    ]
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+<div class="form-group">
+  <label data-tooltip="WOIN.Roll.AttributeHint">{{localize "WOIN.Item.Attribute"}}</label>
+  <select name="attributeKey">
+    {{#each attributeOptions as |a|}}<option value="{{a.key}}" {{#if a.selected}}selected{{/if}}>{{a.label}}</option>{{/each}}
+  </select>
+</div>
+{{#if skillChoices}}
+<div class="form-group">
+  <label data-tooltip="WOIN.Roll.SkillHint">{{localize "WOIN.Roll.Skill"}}</label>
+  <select name="skillId">
+    <option value="">{{localize "WOIN.Roll.NoSkill"}}</option>
+    {{#each skillChoices as |s|}}<option value="{{s.id}}">{{s.label}}</option>{{/each}}
+  </select>
+</div>
+{{/if}}
+<div class="woin-pool-summary">
+  {{#if skillLabel}}
+  <span class="{{#if untrained}}untrained{{/if}}">{{skillLabel}} {{skillDice}}d6{{#if untrained}} ({{localize "WOIN.Sheet.Untrained"}}){{/if}}</span>
+  {{/if}}
+  <span data-pool-summary></span>
+</div>
+{{#if modes}}
+<div class="form-group">
+  <label>{{localize "WOIN.Roll.AttackMode"}}</label>
+  <select name="attackMode">
+    {{#each modes as |m|}}<option value="{{m.value}}">{{localize m.label}}</option>{{/each}}
+  </select>
+</div>
+{{/if}}
+<div class="form-group stacked">
+  <label>{{localize "WOIN.Roll.Bonuses"}}</label>
+  <div class="bonus-list" data-bonus-list></div>
+</div>
+<div class="form-group">
+  <label data-tooltip="WOIN.Roll.SituationalHint">{{localize "WOIN.Roll.Situational"}}</label>
+  <input type="number" name="situational" value="0">
+</div>
+{{#if luckBlocked}}
+<p class="hint">{{localize "WOIN.Roll.LuckCursed"}}</p>
+{{else}}
+<div class="form-group">
+  <label>{{localize "WOIN.Roll.Luck"}}</label>
+  <input type="number" name="luck" value="0" min="0" max="{{luckAvailable}}">
+  <span class="hint">/ {{luckAvailable}}</span>
+</div>
+{{/if}}
+{{#if weapon}}
+<div class="form-group">
+  <label data-tooltip="WOIN.Roll.ExchangeHint">{{localize "WOIN.Roll.Exchange"}}</label>
+  <input type="number" name="exchanged" value="0" min="0">
+</div>
+{{/if}}
+<p class="woin-pool-preview" data-pool-preview></p>

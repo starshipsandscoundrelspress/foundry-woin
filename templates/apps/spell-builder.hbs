@@ -1,0 +1,156 @@
+<div class="spell-builder">
+  <div class="builder-steps">
+    <section class="step">
+      <h4 class="section-header"><span class="num">1</span> {{localize "WOIN.Spell.Step.Basics"}}</h4>
+      <div class="form-group">
+        <label>{{localize "Name"}}</label>
+        <input type="text" name="name" value="{{state.name}}">
+      </div>
+      <p class="hint">{{localize "WOIN.Spell.SkillsHint"}}</p>
+      <div class="spell-skills">
+        {{#each skillOptions as |s|}}
+        <label class="checkbox {{#unless s.has}}untrained{{/unless}}" data-tooltip="{{s.name}}{{#if s.has}} ({{s.dice}}d6){{/if}}">
+          <input type="checkbox" name="skill.{{s.key}}" {{checked s.selected}}> {{s.verb}}
+        </label>
+        {{/each}}
+      </div>
+      <p class="hint">{{localize "WOIN.Spell.SecretsHint"}}</p>
+      <div class="spell-secrets">
+        {{#each secretOptions as |x|}}
+        <label class="checkbox {{#unless x.known}}unknown{{/unless}}">
+          <input type="checkbox" name="secret.{{x.name}}" {{checked x.selected}}> {{x.name}}
+        </label>
+        {{/each}}
+        <input type="text" name="extraSecret" placeholder="{{localize "WOIN.Spell.OtherSecret"}}">
+      </div>
+      {{#if unknownSecrets.length}}
+      <p class="warning">{{localize "WOIN.Spell.UnknownSecrets" secrets=unknownSecretsText}}</p>
+      {{/if}}
+    </section>
+
+    <section class="step">
+      <h4 class="section-header"><span class="num">2</span> {{localize "WOIN.Spell.Step.Statistics"}}</h4>
+      <div class="form-group">
+        <label>{{localize "WOIN.Spell.Duration"}}</label>
+        <select name="duration">{{#each durations as |o|}}<option value="{{o.value}}" {{#if o.selected}}selected{{/if}}>{{o.label}}</option>{{/each}}</select>
+      </div>
+      <div class="form-group">
+        <label data-tooltip="WOIN.Spell.ContingencyHint">{{localize "WOIN.Spell.Contingency"}}</label>
+        <input type="checkbox" name="contingency" {{checked state.contingency}}>
+        {{#if state.contingency}}
+        <input type="text" name="contingencyTrigger" value="{{state.contingencyTrigger}}" placeholder="{{localize "WOIN.Spell.ContingencyTrigger"}}">
+        <span class="hint">{{localize "WOIN.Spell.ContingencyCost" mp=contingencyDuration}}</span>
+        {{/if}}
+      </div>
+      <div class="form-group">
+        <label>{{localize "WOIN.Spell.Range"}}</label>
+        <select name="range">{{#each ranges as |o|}}<option value="{{o.value}}" {{#if o.selected}}selected{{/if}}>{{o.label}}</option>{{/each}}</select>
+      </div>
+      <div class="form-group">
+        <label data-tooltip="WOIN.Spell.AreaHint">{{localize "WOIN.Spell.Area"}}</label>
+        <select name="area">{{#each areas as |o|}}<option value="{{o.value}}" {{#if o.selected}}selected{{/if}}>{{o.label}}</option>{{/each}}</select>
+      </div>
+      <div class="form-group">
+        <label data-tooltip="WOIN.Spell.DiscerningHint">{{localize "WOIN.Spell.Discerning"}}</label>
+        <input type="checkbox" name="discerning" {{checked state.discerning}}>
+      </div>
+      <div class="form-group">
+        <label data-tooltip="WOIN.Spell.CastingTimeHint">{{localize "WOIN.Spell.CastingTime"}}</label>
+        <select name="castingTime">{{#each castingTimes as |o|}}<option value="{{o.value}}" {{#if o.selected}}selected{{/if}}>{{o.label}}</option>{{/each}}</select>
+      </div>
+    </section>
+
+    <section class="step">
+      <h4 class="section-header"><span class="num">3</span> {{localize "WOIN.Spell.Step.Effects"}}</h4>
+      <p class="hint">{{localize "WOIN.Spell.EffectsHint"}}</p>
+      <div class="form-group add-enhancement">
+        <select name="pick">
+          {{#each available as |g|}}
+          <optgroup label="{{g.label}}">{{#each g.options as |o|}}<option value="{{o.id}}" {{#if o.selected}}selected{{/if}}>{{o.label}}</option>{{/each}}</optgroup>
+          {{/each}}
+        </select>
+        <button type="button" data-action="addEnhancement"><i class="fa-solid fa-plus"></i> {{localize "WOIN.Spell.Add"}}</button>
+      </div>
+      <ol class="enhancement-list">
+        {{#each added as |e|}}
+        <li class="enhancement" data-index="{{e.index}}">
+          <div class="enhancement-head">
+            <span class="tag">{{e.skillLabel}}</span>
+            <strong>{{e.name}}</strong>
+            <span class="cost-text hint">{{e.costText}}</span>
+            {{#if (eq e.type "dice")}}
+            <label><input type="number" min="0" name="enhancements.{{e.index}}.units" value="{{e.units}}"> {{e.cost.unit}}</label>
+            {{else if (eq e.type "perUnit")}}
+            <label><input type="number" min="0" name="enhancements.{{e.index}}.units" value="{{e.units}}"> × {{e.cost.unit}}</label>
+            {{else if (eq e.type "basePlus")}}
+            <label>+ <input type="number" min="0" name="enhancements.{{e.index}}.units" value="{{e.units}}"> {{e.cost.unit}}</label>
+            {{else if (eq e.type "choice")}}
+            <select name="enhancements.{{e.index}}.choice">{{#each e.choiceOptions as |o|}}<option value="{{o.value}}" {{#if o.selected}}selected{{/if}}>{{o.label}}</option>{{/each}}</select>
+            {{else if (eq e.type "varies")}}
+            <label data-tooltip="WOIN.Spell.VariesHint"><input type="number" min="0" name="enhancements.{{e.index}}.manual" value="{{e.manual}}"> MP</label>
+            {{/if}}
+            {{#if e.damageTypeOptions}}
+            <select name="enhancements.{{e.index}}.damageType" aria-label="{{localize "WOIN.Spell.DamageType"}}" data-tooltip="WOIN.Spell.DamageTypeHint">{{#each e.damageTypeOptions as |o|}}<option value="{{o.value}}" {{#if o.selected}}selected{{/if}}>{{o.label}}</option>{{/each}}</select>
+            {{/if}}
+            <span class="mp">{{e.mp}} MP</span>
+            <a data-action="removeEnhancement" data-tooltip="WOIN.Sheet.Delete"><i class="fa-solid fa-trash"></i></a>
+          </div>
+          <input type="text" class="enhancement-note" name="enhancements.{{e.index}}.note" value="{{e.note}}" placeholder="{{localize "WOIN.Spell.NotePlaceholder"}}">
+          {{#if e.description}}<details><summary>{{localize "WOIN.Item.Description"}}</summary>{{{e.description}}}</details>{{/if}}
+        </li>
+        {{else}}
+        <li class="empty">{{localize "WOIN.Spell.NoEffects"}}</li>
+        {{/each}}
+      </ol>
+    </section>
+
+    <section class="step">
+      <h4 class="section-header"><span class="num">4</span> {{localize "WOIN.Spell.Step.Conditions"}}</h4>
+      <p class="hint">{{localize "WOIN.Spell.ConditionsHint"}}</p>
+      <div class="form-group add-condition">
+        <button type="button" data-action="addCondition"><i class="fa-solid fa-plus"></i> {{localize "WOIN.Spell.Add"}}</button>
+      </div>
+      <ol class="condition-rows">
+        {{#each conditionRows as |c|}}
+        <li data-index="{{c.index}}">
+          <select name="conditions.{{c.index}}.key">{{#each c.options as |o|}}<option value="{{o.value}}" {{#if o.selected}}selected{{/if}}>{{o.label}}{{#if o.suggested}} ★{{/if}}</option>{{/each}}</select>
+          <label class="checkbox"><input type="checkbox" name="conditions.{{c.index}}.severe" {{checked c.severe}}> {{localize "WOIN.ConditionStage.2"}}</label>
+          <label class="checkbox" data-tooltip="WOIN.Spell.PersistentHint"><input type="checkbox" name="conditions.{{c.index}}.persistent" {{checked c.persistent}}> {{localize "WOIN.Spell.Persistent"}}</label>
+          <span class="mp">{{c.mp}} MP</span>
+          <a data-action="removeCondition" data-tooltip="WOIN.Sheet.Delete"><i class="fa-solid fa-trash"></i></a>
+        </li>
+        {{/each}}
+      </ol>
+    </section>
+
+    <section class="step">
+      <h4 class="section-header"><span class="num">5</span> {{localize "WOIN.Spell.Step.Target"}}</h4>
+      <div class="form-group">
+        <label data-tooltip="WOIN.Spell.UnwillingHint">{{localize "WOIN.Spell.Unwilling"}}</label>
+        <input type="checkbox" name="target.unwilling" {{checked state.target.unwilling}}>
+        {{#if state.target.unwilling}}
+        <select name="target.defense">{{#each defenses as |o|}}<option value="{{o.value}}" {{#if o.selected}}selected{{/if}}>{{o.label}}</option>{{/each}}</select>
+        {{/if}}
+      </div>
+      <div class="form-group stacked">
+        <label>{{localize "WOIN.Spell.Description"}}</label>
+        <textarea name="description" rows="3">{{state.description}}</textarea>
+      </div>
+    </section>
+  </div>
+
+  <aside class="builder-cost">
+    <h4 class="section-header">{{localize "WOIN.Spell.Cost"}}</h4>
+    <ul class="cost-lines">
+      {{#each cost.lines as |l|}}<li><span>{{l.label}}</span><span>{{l.mp}}</span></li>{{else}}<li class="hint">{{localize "WOIN.Spell.Cantrip"}}</li>{{/each}}
+      {{#if cost.reduction}}<li class="reduction"><span>{{localize "WOIN.Spell.CastingTime"}}</span><span>−{{cost.reduction}}</span></li>{{/if}}
+    </ul>
+    <p class="total"><span>{{localize "WOIN.Spell.Total"}}</span> <strong>{{cost.total}} MP</strong></p>
+    <p class="difficulty">{{localize "WOIN.Spell.DifficultyLine" difficulty=cost.difficulty}}</p>
+    {{#if (ne mag null)}}
+    <p class="limit {{#if overMagic}}over{{/if}}">{{localize "WOIN.Spell.MagicLimit" mag=mag}}</p>
+    <p class="limit {{#if overMP}}over{{/if}}">{{localize "WOIN.Spell.CurrentMP" mp=mp}}</p>
+    {{/if}}
+    <button type="button" data-action="save"><i class="fa-solid fa-floppy-disk"></i> {{localize "WOIN.Spell.Save"}}</button>
+  </aside>
+</div>

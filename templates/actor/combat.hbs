@@ -1,0 +1,221 @@
+<section class="tab {{tab.cssClass}}" data-group="primary" data-tab="combat">
+  <div class="defense-soak">
+  <div class="defenses">
+    <h4 class="section-header">{{localize "WOIN.Sheet.Defenses"}}</h4>
+    <div class="defense-grid">
+      {{#each defenses as |d|}}
+      <div class="defense {{#if d.note}}condition-override{{/if}}" data-tooltip="{{d.tooltip}}">
+        <span class="label">{{localize d.label}}</span>
+        <span class="value">{{d.value}}</span>
+        {{#if @root.editMode}}
+        <select name="system.defenses.{{d.key}}.skill" data-tooltip="WOIN.Defense.SkillHint">
+          <option value="">{{localize "WOIN.Defense.NoSkill"}}</option>
+          {{#each @root.skillNames as |name|}}
+          <option value="{{name}}" {{#if (eq name d.source.skill)}}selected{{/if}}>{{name}}</option>
+          {{/each}}
+        </select>
+        <input type="number" name="system.defenses.{{d.key}}.misc" value="{{d.source.misc}}" data-tooltip="WOIN.Defense.MiscHint">
+        {{else}}
+        <span class="skill {{#if d.skillMissing}}missing{{/if}}">{{#if d.skill}}{{d.skill}}{{else}}&nbsp;{{/if}}</span>
+        {{/if}}
+      </div>
+      {{/each}}
+    </div>
+  </div>
+
+  <div class="soak">
+    <h4 class="section-header" data-tooltip="WOIN.Soak.BestHint">{{localize "WOIN.Soak.Title"}}</h4>
+    <div class="defense-grid soak-grid">
+      {{#each soak as |k|}}
+      <div class="defense" {{#if k.bonus}}data-tooltip="{{localize "WOIN.Sheet.BaseBonus" base=k.base bonus=k.bonus}}"{{/if}}>
+        <span class="label">{{localize k.label}}</span>
+        {{#if @root.editMode}}
+        <span class="edit-total">
+          <input type="number" name="system.soak.{{k.key}}.base" value="{{k.base}}" min="0">
+          {{#if k.bonus}}<span class="bonus">→ {{k.value}}</span>{{/if}}
+        </span>
+        {{else}}<span class="value">{{k.value}}</span>{{/if}}
+      </div>
+      {{/each}}
+    </div>
+  </div>
+  </div>
+  {{#if soakExtras.tags.length}}
+    <div class="soak-typed"><strong>{{localize "WOIN.Soak.Typed"}}</strong>
+      {{#each soakExtras.tags as |t|}}<span class="tag soak" data-tooltip="{{t.kind}}{{#if t.sources}}: {{t.sources}}{{/if}}">{{t.label}}</span>{{/each}}
+    </div>
+  {{/if}}
+  {{#if soakExtras.ineffective}}<p class="hint">{{localize "WOIN.Soak.ArmorIneffective" types=soakExtras.ineffective}}</p>{{/if}}
+
+  <div class="resist-row">
+    <div class="resistances">
+      <h4 class="section-header">
+        {{localize "WOIN.Resist.Title"}}
+        {{#if editMode}}
+        <a class="item-control" data-action="addVulnerability" data-tooltip="WOIN.Resist.AddVulnerability"><i class="fa-solid fa-plus"></i></a>
+        {{/if}}
+      </h4>
+      <div class="resist-summary">
+        <div><strong>{{localize "WOIN.Resist.Vuln"}}</strong>
+          {{#each resist.vulnerable as |v|}}<span class="tag vuln" {{#if v.sources}}data-tooltip="{{v.sources}}"{{/if}}>{{v.label}} {{v.dice}}d6</span>{{else}}<span class="hint">—</span>{{/each}}
+        </div>
+        <div><strong>{{localize "WOIN.Resist.Immun"}}</strong>
+          {{#each resist.immune as |i|}}<span class="tag immune {{#if i.condition}}condition{{/if}}" {{#if i.sources}}data-tooltip="{{i.sources}}"{{/if}}>{{i.label}}</span>{{else}}<span class="hint">—</span>{{/each}}
+        </div>
+      </div>
+      {{#if editMode}}
+      {{#each resist.manualVulnerabilities as |v index|}}
+      <div class="pool-bonus vulnerability" data-index="{{index}}">
+        <span class="label">{{localize "WOIN.Resist.Vulnerable"}}</span>
+        <select name="system.vulnerabilities.{{index}}.type">{{selectOptions @root.config.damageTypes selected=v.type localize=true}}</select>
+        <input type="number" min="0" name="system.vulnerabilities.{{index}}.dice" value="{{v.dice}}"><span>d6</span>
+        <a data-action="removeVulnerability" data-tooltip="WOIN.Sheet.Delete"><i class="fa-solid fa-trash"></i></a>
+      </div>
+      {{/each}}
+      <div class="form-group">
+        <label>{{localize "WOIN.Resist.ImmuneDamage"}}</label>
+        <multi-select name="system.immunities.damage">{{#each resist.damageOptions as |o|}}<option value="{{o.value}}" {{#if o.selected}}selected{{/if}}>{{o.label}}</option>{{/each}}</multi-select>
+      </div>
+      <div class="form-group">
+        <label>{{localize "WOIN.Resist.ImmuneConditions"}}</label>
+        <multi-select name="system.immunities.conditions">{{#each resist.conditionOptions as |o|}}<option value="{{o.value}}" {{#if o.selected}}selected{{/if}}>{{o.label}}</option>{{/each}}</multi-select>
+      </div>
+      <p class="hint">{{localize "WOIN.Resist.SheetHint"}}</p>
+      {{/if}}
+    </div>
+
+    <div class="movement">
+      <div class="derived-stat speed">
+        <span class="label">{{localize "WOIN.Actor.Speed"}}</span>
+        {{#if editMode}}<input type="number" name="system.speed" value="{{source.speed}}" min="0">
+        {{else}}<span class="value {{#if (lt system.speed system.speedBase)}}reduced{{/if}}">{{system.speed}}</span>{{/if}}
+      </div>
+      <div class="derived-stat actions" data-tooltip="WOIN.Actor.ActionsHint">
+        <span class="label">{{localize "WOIN.Actor.Actions"}}</span>
+        {{#if editMode}}<input type="number" name="system.actions" value="{{source.actions}}" min="0">
+        {{else}}<span class="value">{{system.actions}}</span>{{/if}}
+      </div>
+    </div>
+  </div>
+
+  <div class="weapons">
+    <h4 class="section-header">
+      {{localize "WOIN.Sheet.Attacks"}}
+      {{#if editMode}}
+      <a class="item-control" data-action="createOrImport" data-type="weapon" data-tooltip="WOIN.Sheet.AddWeapon">
+        <i class="fa-solid fa-plus"></i>
+      </a>
+      {{/if}}
+    </h4>
+    <ol class="item-list weapon-list">
+      <li class="item weapon unarmed">
+        <img src="icons/svg/thrust.svg" alt="">
+        <a class="name rollable" data-action="rollUnarmed">{{localize "WOIN.Unarmed.Name"}}</a>
+        <span class="type">{{localize "WOIN.WeaponType.melee"}}</span>
+        <span class="skill {{#unless unarmed.trained}}untrained{{/unless}}">{{#if unarmed.skill}}{{unarmed.skill}}{{else}}{{localize "WOIN.Sheet.Untrained"}}{{/if}}</span>
+        <span class="damage">{{unarmed.damageLabel}}</span>
+        <span class="traits">
+          {{#if editMode}}
+          <select name="system.unarmed.damageType" data-tooltip="WOIN.Unarmed.DamageType">
+            {{selectOptions config.damageTypes selected=source.unarmed.damageType localize=true}}
+          </select>
+          {{/if}}
+        </span>
+        <span class="controls"></span>
+      </li>
+      {{#each exploitAttacks as |x|}}
+      <li class="item weapon exploit-attack" data-item-id="{{x.id}}">
+        <img src="{{x.img}}" alt="">
+        <a class="name rollable" data-action="rollExploitAttack">{{x.name}}</a>
+        <span class="type" data-tooltip="{{localize x.defense}}">{{localize x.typeLabel}}</span>
+        <span class="skill">{{#if x.fixedDice}}{{x.fixedDice}}d6{{else}}{{localize x.attribute}}{{#if x.skill}} + {{x.skill}}{{/if}}{{/if}}</span>
+        <span class="damage">{{x.damageLabel}}</span>
+        <span class="traits">{{#if x.range}}{{x.range}}{{/if}}</span>
+        <span class="controls">
+          <a data-action="editItem" data-tooltip="WOIN.Sheet.Edit"><i class="fa-solid fa-pen"></i></a>
+          {{#if x.fixedDice}}{{#if @root.editMode}}
+          <a data-action="deleteItem" data-tooltip="WOIN.Sheet.Delete"><i class="fa-solid fa-trash"></i></a>
+          {{/if}}{{/if}}
+        </span>
+      </li>
+      {{/each}}
+      {{#each weapons as |w|}}
+      <li class="item weapon" data-item-id="{{w.id}}">
+        <img src="{{w.img}}" alt="">
+        <a class="name rollable" data-action="rollWeapon">{{w.name}}</a>
+        <span class="type">{{localize w.typeLabel}}</span>
+        <span class="skill {{#unless w.trained}}untrained{{/unless}}"
+              {{#unless w.trained}}data-tooltip="WOIN.Sheet.Untrained"{{/unless}}>{{w.system.skill}}</span>
+        <span class="damage">{{w.damageLabel}}</span>
+        <span class="traits" {{#if w.traitsLabel}}data-tooltip="{{w.traitsLabel}}"{{/if}}>{{w.traitsLabel}}</span>
+        <span class="controls">
+          <a data-action="editItem" data-tooltip="WOIN.Sheet.Edit"><i class="fa-solid fa-pen"></i></a>
+          {{#if @root.editMode}}
+          <a data-action="deleteItem" data-tooltip="WOIN.Sheet.Delete"><i class="fa-solid fa-trash"></i></a>
+          {{/if}}
+        </span>
+      </li>
+      {{/each}}
+    </ol>
+  </div>
+
+  <div class="conditions">
+    <h4 class="section-header">
+      {{localize "WOIN.Condition.Title"}}
+      <span class="add-condition">
+        <select class="new-condition" data-no-submit>
+          {{#each conditionOptions as |c|}}<option value="{{c.key}}">{{c.label}}</option>{{/each}}
+        </select>
+        <a class="item-control" data-action="addCondition" data-tooltip="WOIN.Condition.AddHint"><i class="fa-solid fa-plus"></i></a>
+      </span>
+    </h4>
+    <ol class="condition-list">
+      {{#each conditions as |c|}}
+      <li class="condition stage-{{c.stage}}" data-condition="{{c.key}}">
+        <img src="{{c.img}}" alt="">
+        <div class="condition-body">
+          <div class="condition-head">
+            <strong>{{c.name}}</strong>
+            <span class="pips">
+              {{#each c.pips as |p|}}
+              <a class="pip {{#if p.active}}active{{/if}}" data-action="conditionStage" data-stage="{{p.n}}"
+                 data-tooltip="WOIN.ConditionStage.{{p.n}}"></a>
+              {{/each}}
+            </span>
+            <span class="stage-label">{{localize c.stageLabel}}</span>
+            <span class="controls">
+              {{#if c.canPersist}}
+              <a data-action="togglePersistent" class="{{#if c.persistent}}active{{/if}}"
+                 data-tooltip="{{#if c.persistent}}WOIN.Condition.Persistent{{else}}WOIN.Condition.Temporary{{/if}}">
+                <i class="fa-solid fa-moon"></i>
+              </a>
+              {{/if}}
+              {{#unless c.persistent}}
+              <a data-action="shakeOff" data-tooltip="WOIN.Condition.ShakeOff"><i class="fa-solid fa-dice-six"></i></a>
+              {{/unless}}
+              <a data-action="conditionStage" data-stage="0" data-tooltip="WOIN.Condition.Remove"><i class="fa-solid fa-xmark"></i></a>
+            </span>
+          </div>
+          <p class="condition-text">{{c.text}}</p>
+        </div>
+      </li>
+      {{else}}
+      <li class="empty">{{localize "WOIN.Condition.None"}}</li>
+      {{/each}}
+    </ol>
+  </div>
+
+  <div class="countdowns">
+    <h4 class="section-header">
+      {{localize "WOIN.Countdown.Title"}}
+      <a class="item-control" data-action="countdown" data-op="create" data-tooltip="WOIN.Countdown.Create"><i class="fa-solid fa-plus"></i></a>
+    </h4>
+    <ol class="countdown-list">
+      {{#each countdowns as |c|}}
+      {{> "systems/woin/templates/apps/countdown-row.hbs" c=c sheet=true}}
+      {{else}}
+      <li class="empty">{{localize "WOIN.Countdown.None"}}</li>
+      {{/each}}
+    </ol>
+  </div>
+</section>

@@ -1,0 +1,331 @@
+<section class="tab item-details {{tab.cssClass}}" data-group="primary" data-tab="details">
+<fieldset class="details-form" {{#unless editMode}}disabled{{/unless}}>
+  <div class="form-group">
+    <label>{{localize "WOIN.Source.Book"}}</label>
+    {{formInput fields.source.fields.book value=source.source.book}}
+  </div>
+
+  {{#if isType.skill}}
+  <div class="form-group">
+    <label data-tooltip="WOIN.Item.SkillAttributeHint">{{localize "WOIN.Item.Attribute"}}</label>
+    {{formInput fields.attribute value=source.attribute localize=true blank=(localize "WOIN.Item.AttributeWhenRolling")}}
+  </div>
+  <div class="form-group">
+    <label>{{localize "WOIN.Sheet.Rank"}}</label>
+    {{formInput fields.rank value=source.rank}}
+  </div>
+  <div class="form-group">
+    <label data-tooltip="WOIN.Item.CategoriesHint">{{localize "WOIN.Item.Categories"}}</label>
+    <input type="text" name="system.categoriesText" value="{{categoriesText}}" list="woin-skill-categories"
+           placeholder="academic, artistic">
+    <datalist id="woin-skill-categories">{{#each categoryOptions}}<option value="{{this}}"></option>{{/each}}</datalist>
+  </div>
+  {{/if}}
+
+  {{#if isType.spell}}
+  <p class="hint">{{localize "WOIN.Spell.SheetHint"}}</p>
+  <button type="button" data-action="openSpellBuilder"><i class="fa-solid fa-wand-sparkles"></i> {{localize "WOIN.Spell.OpenBuilder"}}</button>
+  {{/if}}
+
+  {{#if isType.exploit}}
+  <div class="form-group">
+    <label>{{localize "WOIN.Item.ExploitType"}}</label>
+    {{formInput fields.exploitType value=source.exploitType localize=true}}
+  </div>
+  <div class="form-group">
+    <label>{{localize "WOIN.Item.Prerequisites"}}</label>
+    {{formInput fields.prerequisites value=source.prerequisites}}
+  </div>
+  <div class="form-group">
+    <label data-tooltip="WOIN.Item.GrantsCreatureTypeHint">{{localize "WOIN.Item.GrantsCreatureType"}}</label>
+    {{formInput fields.creatureType value=source.creatureType placeholder="undead"}}
+  </div>
+  <div class="form-group">
+    <label data-tooltip="WOIN.Item.RepeatableHint">{{localize "WOIN.Item.Repeatable"}}</label>
+    <input type="checkbox" name="system.repeatable" {{checked source.repeatable}}>
+  </div>
+  <fieldset class="secret-grants">
+    <legend>{{localize "WOIN.Secret.Grants"}}</legend>
+    <p class="hint">{{localize "WOIN.Secret.GrantsHint"}}</p>
+    <div class="form-group">
+      <label>{{localize "WOIN.Secret.GrantedSecrets"}}</label>
+      <input type="text" name="system.secrets.grantedText" value="{{secretGrants.grantedText}}" placeholder="Beast, Plant">
+    </div>
+    <div class="form-group">
+      <label data-tooltip="WOIN.Secret.ChoiceCountHint">{{localize "WOIN.Secret.ChoiceCount"}}</label>
+      <input type="number" name="system.secrets.count" value="{{source.secrets.count}}" min="0">
+    </div>
+    <div class="form-group">
+      <label data-tooltip="WOIN.Secret.ChoiceOptionsHint">{{localize "WOIN.Secret.ChoiceOptions"}}</label>
+      <input type="text" name="system.secrets.optionsText" value="{{secretGrants.optionsText}}" placeholder="Air, Earth, Fire, Water">
+    </div>
+    <div class="form-group">
+      <label data-tooltip="WOIN.Secret.ChoiceCategoriesHint">{{localize "WOIN.Secret.ChoiceCategories"}}</label>
+      <div class="form-fields">
+        {{#each secretGrants.categories as |c|}}
+        <label class="checkbox"><input type="checkbox" name="system.secrets.categoryFlags.{{c.key}}" {{checked c.checked}}> {{localize c.label}}</label>
+        {{/each}}
+      </div>
+    </div>
+  </fieldset>
+  <fieldset class="exploit-attack">
+    <legend>
+      <label class="checkbox"><input type="checkbox" name="system.attack.enabled" {{checked source.attack.enabled}}> {{localize "WOIN.ExploitAttack.Title"}}</label>
+    </legend>
+    <p class="hint">{{localize "WOIN.ExploitAttack.Hint"}}</p>
+    {{#if source.attack.enabled}}
+    <div class="form-group">
+      <label>{{localize "WOIN.Item.WeaponType"}}</label>
+      {{formInput fields.attack.fields.weaponType value=source.attack.weaponType localize=true}}
+      <label>{{localize "WOIN.Item.Attribute"}}</label>
+      {{formInput fields.attack.fields.attribute value=source.attack.attribute localize=true}}
+    </div>
+    <div class="form-group">
+      <label>{{localize "WOIN.Sheet.Skill"}}</label>
+      {{formInput fields.attack.fields.skill value=source.attack.skill placeholder="evocation"}}
+      <label data-tooltip="WOIN.ExploitAttack.DiceHint">{{localize "WOIN.ExploitAttack.Dice"}}</label>
+      {{formInput fields.attack.fields.dice value=source.attack.dice}}
+      <label>{{localize "WOIN.ExploitAttack.Defense"}}</label>
+      {{formInput fields.attack.fields.defense value=source.attack.defense localize=true}}
+    </div>
+    <div class="form-group">
+      <label>{{localize "WOIN.Item.Damage"}}</label>
+      {{formInput fields.attack.fields.damage value=source.attack.damage placeholder="2d6"}}
+      <multi-select name="system.attack.types">
+        {{#each attackTypeOptions as |o|}}<option value="{{o.value}}" {{#if o.selected}}selected{{/if}}>{{o.label}}</option>{{/each}}
+      </multi-select>
+    </div>
+    <div class="form-group">
+      <label>{{localize "WOIN.Item.Range"}}</label>
+      {{formInput fields.attack.fields.range value=source.attack.range}}
+      <label data-tooltip="WOIN.ExploitAttack.DamageBonusHint">{{localize "WOIN.ExploitAttack.DamageBonus"}}</label>
+      {{formInput fields.attack.fields.damageBonus value=source.attack.damageBonus}}
+    </div>
+    {{/if}}
+  </fieldset>
+  {{> "systems/woin/templates/item/parts/pool-bonuses.hbs"}}
+  {{> "systems/woin/templates/item/parts/stat-bonuses.hbs"}}
+  {{> "systems/woin/templates/item/parts/damage-bonuses.hbs"}}
+  {{> "systems/woin/templates/item/parts/resistances.hbs"}}
+  {{/if}}
+
+  {{#if isType.weapon}}
+  <div class="form-group">
+    <label>{{localize "WOIN.Item.WeaponType"}}</label>
+    {{formInput fields.weaponType value=source.weaponType localize=true}}
+    <label>{{localize "WOIN.Item.Size"}}</label>
+    {{formInput fields.size value=source.size localize=true blank="—"}}
+  </div>
+  <div class="form-group">
+    <label>{{localize "WOIN.Sheet.Skill"}}</label>
+    {{formInput fields.skill value=source.skill}}
+  </div>
+  <fieldset class="damage-profiles">
+    <legend>
+      {{localize "WOIN.Item.Damage"}}
+      <a data-action="addDamage" data-tooltip="WOIN.Item.AddDamage"><i class="fa-solid fa-plus"></i></a>
+    </legend>
+    <p class="hint">{{localize "WOIN.Item.DamageHint"}}</p>
+    {{#each damageProfiles as |d|}}
+    <div class="damage-profile" data-index="{{d.index}}">
+      <input type="text" name="system.damage.{{d.index}}.label" value="{{d.label}}" placeholder="{{localize "WOIN.Item.DamageLabel"}}">
+      <input type="text" name="system.damage.{{d.index}}.formula" value="{{d.formula}}" placeholder="3d6+2">
+      <multi-select name="system.damage.{{d.index}}.types">
+        {{#each d.typeOptions as |o|}}<option value="{{o.value}}" {{#if o.selected}}selected{{/if}}>{{o.label}}</option>{{/each}}
+      </multi-select>
+      {{#if (gt @root.damageProfiles.length 1)}}
+      <a data-action="removeDamage" data-tooltip="WOIN.Sheet.Delete"><i class="fa-solid fa-trash"></i></a>
+      {{/if}}
+    </div>
+    {{/each}}
+  </fieldset>
+  <fieldset class="weapon-traits">
+    <legend>{{localize "WOIN.Item.Special"}}</legend>
+    <div class="form-group stacked">
+      <label data-tooltip="WOIN.Item.SpecialTextHint">{{localize "WOIN.Item.SpecialText"}}</label>
+      {{formInput fields.special value=source.special}}
+    </div>
+    <div class="trait-grid">
+      {{#each traitOptions as |t|}}
+      <label class="trait {{#if t.active}}active{{/if}}" data-tooltip="WOIN.TraitHint.{{t.key}}">
+        <input type="checkbox" name="system.traitFlags.{{t.key}}" {{checked t.active}}>
+        <span>{{localize t.label}}</span>
+        {{#if t.param}}
+        <input class="trait-value" type="text" name="system.traitValues.{{t.key}}" value="{{t.value}}" placeholder="#">
+        {{/if}}
+      </label>
+      {{/each}}
+    </div>
+    <p class="hint">{{localize "WOIN.Item.TraitsHint"}}</p>
+  </fieldset>
+  <div class="form-group">
+    <label data-tooltip="WOIN.Item.QualityDiceHint">{{localize "WOIN.Item.QualityDice"}}</label>
+    {{formInput fields.qualityDice value=source.qualityDice}}
+    <label>{{localize "WOIN.Item.Range"}}</label>
+    {{formInput fields.range value=source.range}}
+  </div>
+  <p class="hint">{{localize (concat "WOIN.Item.DamageBonusHint." source.weaponType)}}</p>
+  {{/if}}
+
+  {{#if isType.equipment}}
+  <div class="form-group">
+    <label>{{localize "WOIN.Item.Category"}}</label>
+    {{formInput fields.category value=source.category localize=true}}
+  </div>
+  <div class="form-group">
+    <label data-tooltip="WOIN.Item.ArmorTypeHint">{{localize "WOIN.Item.ArmorType"}}</label>
+    {{formInput fields.armorType value=source.armorType localize=true blank="—"}}
+    <label>{{localize "WOIN.Item.Ineffective"}}</label>
+    {{formInput fields.ineffective value=source.ineffective}}
+  </div>
+  {{/if}}
+
+  {{#if isPhysical}}
+  <div class="form-group">
+    <label>{{localize "WOIN.Item.Quantity"}}</label>
+    {{formInput fields.quantity value=source.quantity}}
+    <label>{{localize "WOIN.Item.Weight"}}</label>
+    {{formInput fields.weight value=source.weight}}
+    <label>{{localize "WOIN.Item.Cost"}}</label>
+    {{formInput fields.cost value=source.cost}}
+  </div>
+  <div class="form-group">
+    <label>{{localize "WOIN.Sheet.Equipped"}}</label>
+    {{formInput fields.equipped value=source.equipped}}
+    <label data-tooltip="WOIN.Sheet.CarriedHint">{{localize "WOIN.Sheet.Carried"}}</label>
+    {{formInput fields.carried value=source.carried}}
+  </div>
+  {{/if}}
+
+  {{#if isType.equipment}}
+  {{> "systems/woin/templates/item/parts/pool-bonuses.hbs"}}
+  {{> "systems/woin/templates/item/parts/stat-bonuses.hbs"}}
+  {{> "systems/woin/templates/item/parts/damage-bonuses.hbs"}}
+  {{> "systems/woin/templates/item/parts/resistances.hbs"}}
+  {{/if}}
+
+  {{#if isType.career}}
+  <div class="form-group">
+    <label data-tooltip="WOIN.Item.OriginHint">{{localize "WOIN.Item.Origin"}}</label>
+    {{formInput fields.origin value=source.origin}}
+    <label>{{localize "WOIN.Sheet.Grade"}}</label>
+    {{formInput fields.grade value=source.grade}}
+  </div>
+  <div class="form-group">
+    <label data-tooltip="WOIN.Item.TimeHint">{{localize "WOIN.Item.Time"}}</label>
+    {{formInput fields.time value=source.time}}
+  </div>
+  {{#if embedded}}
+  <div class="form-group">
+    <label>{{localize "WOIN.Age.Years"}}</label>
+    <span class="derived">{{#each system.years}}{{this}}{{#unless @last}}, {{/unless}}{{else}}—{{/each}}</span>
+  </div>
+  {{/if}}
+  <div class="form-group">
+    <label>{{localize "WOIN.Item.Prerequisites"}}</label>
+    {{formInput fields.prerequisites value=source.prerequisites}}
+  </div>
+  {{/if}}
+
+  {{#if isType.heritage}}
+  <div class="form-group">
+    <label>{{localize "WOIN.Item.Size"}}</label>
+    {{formInput fields.size value=source.size localize=true}}
+    {{formInput fields.sizeNote value=source.sizeNote placeholder=(localize "WOIN.Item.SizeNote")}}
+  </div>
+  <div class="form-group">
+    <label data-tooltip="WOIN.Item.CreatureTypeHint">{{localize "WOIN.Actor.CreatureType"}}</label>
+    {{formInput fields.creatureType value=source.creatureType}}
+  </div>
+  <fieldset>
+    <legend>{{localize "WOIN.Actor.Age"}}</legend>
+    <div class="form-group">
+      <label data-tooltip="WOIN.Item.AgeYoungHint">{{localize "WOIN.Item.AgeYoung"}}</label>
+      {{formInput fields.age.fields.young value=source.age.young}}
+      <label data-tooltip="WOIN.Item.AgeOldHint">{{localize "WOIN.Item.AgeOld"}}</label>
+      {{formInput fields.age.fields.old value=source.age.old}}
+    </div>
+  </fieldset>
+  {{/if}}
+
+  {{#if isGranting}}
+  <fieldset class="attribute-grants">
+    <legend>{{localize "WOIN.Item.AttributeGrants"}}</legend>
+    <p class="hint">{{localize (concat "WOIN.Item.AttributeGrantsHint." item.type)}}</p>
+    <div class="attribute-grant-grid">
+      {{#each attributeGrants as |a|}}
+      <div class="attribute-grant">
+        <span class="abbr">{{localize a.label}}</span>
+        <input type="number" name="system.attributes.fixed.{{a.key}}" value="{{a.fixed}}">
+        {{#if a.chosen}}<span class="chosen" data-tooltip="WOIN.Item.Chosen">+{{a.chosen}}</span>{{/if}}
+      </div>
+      {{/each}}
+    </div>
+    <div class="form-group">
+      <label>{{localize "WOIN.Item.AttributeNote"}}</label>
+      {{formInput fields.attributes.fields.note value=source.attributes.note}}
+    </div>
+    <h4>
+      {{localize "WOIN.Item.AttributeChoices"}}
+      <a data-action="addChoiceGroup" data-tooltip="WOIN.Item.AddChoiceGroup"><i class="fa-solid fa-plus"></i></a>
+    </h4>
+    {{#each choiceGroups as |g|}}
+    <div class="choice-group" data-index="{{g.index}}">
+      <div class="form-group">
+        <label>{{localize "WOIN.Item.ChoiceCount"}}</label>
+        <input type="number" name="system.attributes.choices.{{g.index}}.count" value="{{g.count}}" min="0">
+        <label>{{localize "WOIN.Item.ChoiceAmount"}}</label>
+        <input type="number" name="system.attributes.choices.{{g.index}}.amount" value="{{g.amount}}">
+        <label data-tooltip="WOIN.Item.DistinctHint">{{localize "WOIN.Item.Distinct"}}</label>
+        <input type="checkbox" name="system.attributes.choices.{{g.index}}.distinct" {{checked g.distinct}}>
+        <a data-action="removeChoiceGroup" data-tooltip="WOIN.Sheet.Delete"><i class="fa-solid fa-trash"></i></a>
+      </div>
+      <div class="choice-options">
+        {{#each g.options as |o|}}
+        <label class="checkbox"><input type="checkbox" name="system.attributes.choices.{{g.index}}.optionFlags.{{o.key}}" {{checked o.checked}}>{{localize o.label}}</label>
+        {{/each}}
+      </div>
+    </div>
+    {{else}}
+    <p class="hint">{{localize "WOIN.Item.NoChoiceGroups"}}</p>
+    {{/each}}
+  </fieldset>
+
+  <fieldset class="skill-grants">
+    <legend>{{localize "WOIN.Item.SkillGrants"}}</legend>
+    <div class="form-group stacked">
+      <label data-tooltip="WOIN.Item.SkillOptionsHint">{{localize "WOIN.Item.SkillOptions"}}</label>
+      <textarea name="system.skills.optionsText" rows="2">{{skillOptionsText}}</textarea>
+    </div>
+    <div class="form-group">
+      <label>{{localize (concat "WOIN.Item.SkillCount." item.type)}}</label>
+      {{formInput fields.skills.fields.count value=source.skills.count}}
+      <label>{{localize "WOIN.Item.SkillAny"}}</label>
+      {{formInput fields.skills.fields.any value=source.skills.any}}
+    </div>
+    {{#if embedded}}{{#if system.skills.ledger.length}}
+    <p class="hint">{{localize "WOIN.Item.SkillLedger"}}: {{#each system.skills.ledger}}{{this.name}} ({{this.grade}}){{#unless @last}}, {{/unless}}{{/each}}</p>
+    {{/if}}{{/if}}
+  </fieldset>
+
+  <fieldset class="exploit-grants">
+    <legend>{{localize "WOIN.Item.ExploitGrants"}}</legend>
+    <div class="form-group stacked">
+      <label>{{localize "WOIN.Item.GrantedExploits"}}</label>
+      {{> "systems/woin/templates/item/parts/linked-exploits.hbs" target="system.exploits.granted" links=linkedGranted}}
+    </div>
+    <div class="form-group stacked">
+      <label>{{localize "WOIN.Item.ExploitOptions"}}</label>
+      {{> "systems/woin/templates/item/parts/linked-exploits.hbs" target="system.exploits.options" links=linkedOptions}}
+    </div>
+    <div class="form-group">
+      <label>{{localize (concat "WOIN.Item.ExploitCount." item.type)}}</label>
+      {{formInput fields.exploits.fields.count value=source.exploits.count}}
+      <label data-tooltip="WOIN.Item.UniversalHint">{{localize "WOIN.Item.AllowUniversal"}}</label>
+      {{formInput fields.exploits.fields.universal value=source.exploits.universal}}
+    </div>
+  </fieldset>
+  {{/if}}
+
+</fieldset>
+</section>

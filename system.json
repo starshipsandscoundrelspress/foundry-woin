@@ -1,0 +1,195 @@
+{
+  "id": "woin",
+  "title": "Foundry-WOIN",
+  "description": "A d6 dice-pool roleplaying system for fantasy, modern, and future settings, built on Open Game Content (see LICENSE-OGL.txt).",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Starships & Scoundrels Press",
+      "url": "https://starshipsandscoundrelspress.com/",
+      "email": "theo@starshipsandscoundrelspress.com",
+      "discord": "theok"
+    }
+  ],
+  "esmodules": [
+    "woin.mjs"
+  ],
+  "styles": [
+    "styles/woin.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "character": {
+        "htmlFields": [
+          "biography"
+        ]
+      },
+      "npc": {
+        "htmlFields": [
+          "biography"
+        ]
+      }
+    },
+    "Item": {
+      "skill": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "exploit": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "heritage": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "career": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "weapon": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "equipment": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "spell": {
+        "htmlFields": [
+          "description"
+        ]
+      }
+    }
+  },
+  "grid": {
+    "type": 1,
+    "distance": 1,
+    "units": "sq"
+  },
+  "primaryTokenAttribute": "health",
+  "secondaryTokenAttribute": "luck",
+  "license": "LICENSE-OGL.txt",
+  "url": "https://github.com/starshipsandscoundrelspress/foundry-woin",
+  "manifest": "https://github.com/starshipsandscoundrelspress/foundry-woin/releases/latest/download/system.json",
+  "download": "https://github.com/starshipsandscoundrelspress/foundry-woin/releases/download/v0.1.0/woin.zip",
+  "packs": [
+    {
+      "name": "skills",
+      "label": "Skills",
+      "path": "packs/skills",
+      "type": "Item",
+      "system": "woin",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "exploits",
+      "label": "Exploits",
+      "path": "packs/exploits",
+      "type": "Item",
+      "system": "woin",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "heritages",
+      "label": "Heritages",
+      "path": "packs/heritages",
+      "type": "Item",
+      "system": "woin",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "careers",
+      "label": "Careers & Origins",
+      "path": "packs/careers",
+      "type": "Item",
+      "system": "woin",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "items",
+      "label": "Equipment",
+      "path": "packs/items",
+      "type": "Item",
+      "system": "woin",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "npcs",
+      "label": "Monsters & NPCs",
+      "path": "packs/npcs",
+      "type": "Actor",
+      "system": "woin",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "critical-hits",
+      "label": "Critical Hit Tables",
+      "path": "packs/critical-hits",
+      "type": "RollTable",
+      "system": "woin",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Character Options",
+      "sorting": "m",
+      "color": "#3b1f12",
+      "packs": [
+        "heritages",
+        "careers",
+        "skills",
+        "exploits"
+      ]
+    },
+    {
+      "name": "Equipment, Creatures & Tables",
+      "sorting": "m",
+      "color": "#1f2f3b",
+      "packs": [
+        "items",
+        "npcs",
+        "critical-hits"
+      ]
+    }
+  ]
+}

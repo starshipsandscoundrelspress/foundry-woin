@@ -1,0 +1,66 @@
+<section class="tab {{tab.cssClass}}" data-group="primary" data-tab="magic">
+  <div class="magic-summary">
+    <div class="derived-stat">
+      <span class="label">{{localize "WOIN.Power.mp"}}</span>
+      <span class="value">{{system.power.mp.value}} / {{system.power.mp.max}}</span>
+    </div>
+    <div class="derived-stat" data-tooltip="WOIN.Spell.MaxSpellHint">
+      <span class="label">{{localize "WOIN.Spell.MaxSpell"}}</span>
+      <span class="value">{{system.power.mp.spellLimit}} MP</span>
+    </div>
+    <div class="derived-stat">
+      <span class="label">{{localize "WOIN.Secret.Title"}}</span>
+      <span class="value">{{secrets.count}}</span>
+    </div>
+  </div>
+
+  <h4 class="section-header">
+    {{localize "WOIN.Spell.Spells"}}
+    <span class="expand-controls">
+      <a data-action="expandAll" data-tooltip="WOIN.Sheet.ExpandAllHint"><i class="fa-solid fa-angles-down"></i> {{localize "WOIN.Sheet.ExpandAll"}}</a>
+      <a data-action="collapseAll" data-tooltip="WOIN.Sheet.CollapseAllHint"><i class="fa-solid fa-angles-up"></i> {{localize "WOIN.Sheet.CollapseAll"}}</a>
+    </span>
+    {{#if editable}}
+    <a class="create-spell" data-action="createSpell"><i class="fa-solid fa-wand-sparkles"></i> {{localize "WOIN.Spell.Create"}}</a>
+    {{/if}}
+  </h4>
+  <ol class="item-list spell-list">
+    <li class="item-header">
+      <span class="img"></span>
+      <span class="name">{{localize "Name"}}</span>
+      <span class="formula">{{localize "WOIN.Spell.Formula"}}</span>
+      <span class="cost">MP</span>
+      <span class="dc">{{localize "WOIN.Spell.Check"}}</span>
+      <span class="controls"></span>
+    </li>
+    {{#each spells as |sp|}}
+    <li class="item spell {{#if sp.tooLarge}}too-large{{/if}} {{#unless sp.affordable}}unaffordable{{/unless}}" data-item-id="{{sp.id}}">
+      <img src="{{sp.img}}" alt="">
+      <a class="name" data-action="toggleItem" data-tooltip="WOIN.Spell.ClickHint">
+        <i class="fa-solid {{#if sp.expanded}}fa-caret-down{{else}}fa-caret-right{{/if}}"></i> {{sp.name}}
+      </a>
+      <span class="formula">{{sp.formula}}</span>
+      <span class="cost" {{#if sp.tooLarge}}data-tooltip="WOIN.Spell.TooLarge"{{/if}}>{{sp.cost}}</span>
+      {{#if sp.unwilling}}
+      <span class="dc defense" data-tooltip="{{localize "WOIN.Spell.DefenseCheckHint" defense=(localize sp.defense)}}">{{localize sp.defenseShort}}</span>
+      {{else}}
+      <span class="dc" data-tooltip="{{localize "WOIN.Spell.DifficultyCheckHint" difficulty=sp.difficulty}}">{{sp.difficulty}}</span>
+      {{/if}}
+      <span class="controls">
+        <a class="rollable" data-action="castSpell" data-tooltip="WOIN.Spell.CastHint"><i class="fa-solid fa-wand-magic-sparkles"></i></a>
+        <a data-action="editSpell" data-tooltip="WOIN.Spell.Edit"><i class="fa-solid fa-pen"></i></a>
+        {{#if @root.editMode}}<a data-action="deleteItem" data-tooltip="WOIN.Sheet.Delete"><i class="fa-solid fa-trash"></i></a>{{/if}}
+      </span>
+      {{#if sp.expanded}}
+      <div class="item-description">
+        {{#if sp.details}}<p class="spell-details">{{sp.details}}</p>{{/if}}
+        {{#if sp.description}}{{{sp.description}}}{{else}}<p class="hint">{{localize "WOIN.Sheet.NoDescription"}}</p>{{/if}}
+      </div>
+      {{/if}}
+    </li>
+    {{else}}
+    <li class="empty">{{localize "WOIN.Spell.None"}}</li>
+    {{/each}}
+  </ol>
+  <p class="hint">{{localize "WOIN.Spell.TabHint"}}</p>
+</section>

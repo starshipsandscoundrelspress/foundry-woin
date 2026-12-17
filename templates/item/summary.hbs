@@ -1,0 +1,7 @@
+<section class="item-glance {{#if editMode}}hidden{{/if}}">
+  {{#if summary.length}}
+  <dl class="item-summary">
+    {{#each summary as |s|}}<dt>{{localize s.label}}</dt><dd>{{s.value}}</dd>{{/each}}
+  </dl>
+  {{/if}}
+</section>

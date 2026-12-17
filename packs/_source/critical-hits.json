@@ -1,0 +1,1166 @@
+{
+ "folders": [],
+ "documents": [
+  {
+   "_id": "HFIyOlFPrcpnt9dL",
+   "name": "Critical Hit: Acid",
+   "img": "icons/svg/d20-highlight.svg",
+   "description": "<p>Condition inflicted by a critical hit with acid damage.</p>",
+   "results": [
+    {
+     "_id": "NBFrDYxUOTFu6wLd",
+     "type": "text",
+     "name": "Pained",
+     "img": "icons/svg/bones.svg",
+     "description": "",
+     "weight": 3,
+     "range": [
+      1,
+      3
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "pained"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "rnNhFrG6VEs0jsD2",
+     "type": "text",
+     "name": "Burning",
+     "img": "icons/svg/fire.svg",
+     "description": "",
+     "weight": 3,
+     "range": [
+      4,
+      6
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "burning"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "formula": "1d6",
+   "replacement": true,
+   "displayRoll": true,
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "woin": {
+     "damageType": "acid"
+    }
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "cBcgNCCaly5r0Di8",
+   "name": "Critical Hit: Ballistic",
+   "img": "icons/svg/d20-highlight.svg",
+   "description": "<p>Condition inflicted by a critical hit with ballistic damage.</p>",
+   "results": [
+    {
+     "_id": "7TjtnR693KufkV63",
+     "type": "text",
+     "name": "Bleeding",
+     "img": "icons/svg/blood.svg",
+     "description": "",
+     "weight": 4,
+     "range": [
+      1,
+      4
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "bleeding"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "1Jv6sfy9ARm03X8E",
+     "type": "text",
+     "name": "Slowed",
+     "img": "icons/svg/frozen.svg",
+     "description": "",
+     "weight": 2,
+     "range": [
+      5,
+      6
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "slowed"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "formula": "1d6",
+   "replacement": true,
+   "displayRoll": true,
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "woin": {
+     "damageType": "ballistic"
+    }
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "EYjhTUpns77YzsjO",
+   "name": "Critical Hit: Blunt",
+   "img": "icons/svg/d20-highlight.svg",
+   "description": "<p>Condition inflicted by a critical hit with blunt damage.</p>",
+   "results": [
+    {
+     "_id": "9oPXZFVcx79uW1ir",
+     "type": "text",
+     "name": "Dazed",
+     "img": "icons/svg/daze.svg",
+     "description": "",
+     "weight": 2,
+     "range": [
+      1,
+      2
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "dazed"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "TnGkLtkNCKlsV3qx",
+     "type": "text",
+     "name": "Deaf",
+     "img": "icons/svg/deaf.svg",
+     "description": "",
+     "weight": 1,
+     "range": [
+      3,
+      3
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "deaf"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "dvMKJaClYxdz1a7Y",
+     "type": "text",
+     "name": "Downed",
+     "img": "icons/svg/falling.svg",
+     "description": "",
+     "weight": 2,
+     "range": [
+      4,
+      5
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "downed"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "qmQZM4qoSMwA0EJf",
+     "type": "text",
+     "name": "Drunk (Staggered)",
+     "img": "icons/svg/tankard.svg",
+     "description": "",
+     "weight": 1,
+     "range": [
+      6,
+      6
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "staggered"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "formula": "1d6",
+   "replacement": true,
+   "displayRoll": true,
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "woin": {
+     "damageType": "blunt"
+    }
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "skuygtmjNuAPqHj9",
+   "name": "Critical Hit: Cold",
+   "img": "icons/svg/d20-highlight.svg",
+   "description": "<p>Condition inflicted by a critical hit with cold damage.</p>",
+   "results": [
+    {
+     "_id": "Q1PAJ958l7sZKTDB",
+     "type": "text",
+     "name": "Slowed",
+     "img": "icons/svg/frozen.svg",
+     "description": "",
+     "weight": 3,
+     "range": [
+      1,
+      3
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "slowed"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "RWumB92OTkBtZTgB",
+     "type": "text",
+     "name": "Restrained",
+     "img": "icons/svg/net.svg",
+     "description": "",
+     "weight": 3,
+     "range": [
+      4,
+      6
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "restrained"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "formula": "1d6",
+   "replacement": true,
+   "displayRoll": true,
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "woin": {
+     "damageType": "cold"
+    }
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "YdjrPPMGoiew6Fmg",
+   "name": "Critical Hit: Electricity",
+   "img": "icons/svg/d20-highlight.svg",
+   "description": "<p>Condition inflicted by a critical hit with electricity damage.</p>",
+   "results": [
+    {
+     "_id": "dRTextUgu59aucZJ",
+     "type": "text",
+     "name": "Dazed",
+     "img": "icons/svg/daze.svg",
+     "description": "",
+     "weight": 3,
+     "range": [
+      1,
+      3
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "dazed"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "LP8BFUGGgaKZE0KG",
+     "type": "text",
+     "name": "Pained",
+     "img": "icons/svg/bones.svg",
+     "description": "",
+     "weight": 3,
+     "range": [
+      4,
+      6
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "pained"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "formula": "1d6",
+   "replacement": true,
+   "displayRoll": true,
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "woin": {
+     "damageType": "electricity"
+    }
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "omPcN0LU8m3MvqrN",
+   "name": "Critical Hit: Heat/Fire",
+   "img": "icons/svg/d20-highlight.svg",
+   "description": "<p>Condition inflicted by a critical hit with heat/fire damage.</p>",
+   "results": [
+    {
+     "_id": "KjLJvGkHYZCBPlCa",
+     "type": "text",
+     "name": "Burning",
+     "img": "icons/svg/fire.svg",
+     "description": "",
+     "weight": 6,
+     "range": [
+      1,
+      6
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "burning"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "formula": "1d6",
+   "replacement": true,
+   "displayRoll": true,
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "woin": {
+     "damageType": "heat"
+    }
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "0Zqbnap1NzyVoSR4",
+   "name": "Critical Hit: Piercing",
+   "img": "icons/svg/d20-highlight.svg",
+   "description": "<p>Condition inflicted by a critical hit with piercing damage.</p>",
+   "results": [
+    {
+     "_id": "DqJLwoWUGxWn1Yqr",
+     "type": "text",
+     "name": "Bleeding",
+     "img": "icons/svg/blood.svg",
+     "description": "",
+     "weight": 3,
+     "range": [
+      1,
+      3
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "bleeding"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "sH0fMOmVFdheyr46",
+     "type": "text",
+     "name": "Pained",
+     "img": "icons/svg/bones.svg",
+     "description": "",
+     "weight": 3,
+     "range": [
+      4,
+      6
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "pained"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "formula": "1d6",
+   "replacement": true,
+   "displayRoll": true,
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "woin": {
+     "damageType": "piercing"
+    }
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "68VnmuoQDMQp35Rr",
+   "name": "Critical Hit: Poison",
+   "img": "icons/svg/d20-highlight.svg",
+   "description": "<p>Condition inflicted by a critical hit with poison damage.</p>",
+   "results": [
+    {
+     "_id": "TiclUulSELpeBQ0u",
+     "type": "text",
+     "name": "Poisoned + Sleeping",
+     "img": "icons/svg/sleep.svg",
+     "description": "",
+     "weight": 1,
+     "range": [
+      1,
+      1
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "poisoned",
+        "sleeping"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "dn91qcUYzVZcXpRg",
+     "type": "text",
+     "name": "Poisoned + Fatigued",
+     "img": "icons/svg/down.svg",
+     "description": "",
+     "weight": 2,
+     "range": [
+      2,
+      3
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "poisoned",
+        "fatigued"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "7eZ6085NuBPupDZz",
+     "type": "text",
+     "name": "Poisoned + Sick",
+     "img": "icons/svg/biohazard.svg",
+     "description": "",
+     "weight": 3,
+     "range": [
+      4,
+      6
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "poisoned",
+        "sick"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "formula": "1d6",
+   "replacement": true,
+   "displayRoll": true,
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "woin": {
+     "damageType": "poison"
+    }
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "PBZIbGghywYNbqZD",
+   "name": "Critical Hit: Psychic",
+   "img": "icons/svg/d20-highlight.svg",
+   "description": "<p>Condition inflicted by a critical hit with psychic damage.</p>",
+   "results": [
+    {
+     "_id": "bTMmUoHhrYP25VHu",
+     "type": "text",
+     "name": "Dazed",
+     "img": "icons/svg/daze.svg",
+     "description": "",
+     "weight": 3,
+     "range": [
+      1,
+      3
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "dazed"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "IOxCqjSzf0wBBGFn",
+     "type": "text",
+     "name": "Confused",
+     "img": "icons/svg/daze.svg",
+     "description": "",
+     "weight": 3,
+     "range": [
+      4,
+      6
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "confused"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "formula": "1d6",
+   "replacement": true,
+   "displayRoll": true,
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "woin": {
+     "damageType": "psychic"
+    }
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "vX713fpjC235I4ZZ",
+   "name": "Critical Hit: Slashing",
+   "img": "icons/svg/d20-highlight.svg",
+   "description": "<p>Condition inflicted by a critical hit with slashing damage.</p>",
+   "results": [
+    {
+     "_id": "1xUb2X2k6GXDAHMH",
+     "type": "text",
+     "name": "Bleeding",
+     "img": "icons/svg/blood.svg",
+     "description": "",
+     "weight": 2,
+     "range": [
+      1,
+      2
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "bleeding"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "wPa3upyTeJfIlWE7",
+     "type": "text",
+     "name": "Blind",
+     "img": "icons/svg/blind.svg",
+     "description": "",
+     "weight": 2,
+     "range": [
+      3,
+      4
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "blind"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "0Xc1oKPs7WzeTCIF",
+     "type": "text",
+     "name": "Slowed",
+     "img": "icons/svg/frozen.svg",
+     "description": "",
+     "weight": 2,
+     "range": [
+      5,
+      6
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "slowed"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "formula": "1d6",
+   "replacement": true,
+   "displayRoll": true,
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "woin": {
+     "damageType": "slashing"
+    }
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  },
+  {
+   "_id": "8fIsvzNVxfdSWkgr",
+   "name": "Critical Hit: Sonic",
+   "img": "icons/svg/d20-highlight.svg",
+   "description": "<p>Condition inflicted by a critical hit with sonic damage.</p>",
+   "results": [
+    {
+     "_id": "a8IM4t5AGImXT4AD",
+     "type": "text",
+     "name": "Deaf",
+     "img": "icons/svg/deaf.svg",
+     "description": "",
+     "weight": 3,
+     "range": [
+      1,
+      3
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "deaf"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "MRol2bmZqli5KHwH",
+     "type": "text",
+     "name": "Dazed",
+     "img": "icons/svg/daze.svg",
+     "description": "",
+     "weight": 2,
+     "range": [
+      4,
+      5
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "dazed"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    },
+    {
+     "_id": "QUoAICJlKAjl70wY",
+     "type": "text",
+     "name": "Sick",
+     "img": "icons/svg/biohazard.svg",
+     "description": "",
+     "weight": 1,
+     "range": [
+      6,
+      6
+     ],
+     "drawn": false,
+     "flags": {
+      "woin": {
+       "conditions": [
+        "sick"
+       ]
+      }
+     },
+     "_stats": {
+      "coreVersion": "13.351",
+      "systemId": "woin",
+      "systemVersion": "0.3.0",
+      "createdTime": null,
+      "modifiedTime": null,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     }
+    }
+   ],
+   "formula": "1d6",
+   "replacement": true,
+   "displayRoll": true,
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "woin": {
+     "damageType": "sonic"
+    }
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "woin",
+    "systemVersion": "0.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   }
+  }
+ ]
+}

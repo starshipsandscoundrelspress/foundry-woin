@@ -1,0 +1,7 @@
+<section class="tab item-description {{tab.cssClass}}" data-group="primary" data-tab="description">
+  {{#if editMode}}
+  {{formInput fields.description value=source.description enriched=enrichedDescription toggled=true}}
+  {{else}}
+  <div class="description-text">{{{enrichedDescription}}}</div>
+  {{/if}}
+</section>

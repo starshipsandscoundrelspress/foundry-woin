@@ -1,0 +1,7 @@
+<div class="woin chat-card age-card">
+  <header><h4 class="card-title">{{#if title}}{{title}}{{else}}{{localize "WOIN.Age.Roll"}}{{/if}}</h4></header>
+  <ul>
+    {{#each lines as |l|}}<li><span>{{l.label}}</span> <span class="formula">{{l.formula}}</span> <strong>{{l.total}}</strong></li>{{/each}}
+  </ul>
+  <p class="total">{{#if totalLabel}}{{totalLabel}}{{else}}{{localize "WOIN.Actor.Age"}}{{/if}}: <strong>{{total}}</strong></p>
+</div>

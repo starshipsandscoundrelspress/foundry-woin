@@ -1,0 +1,35 @@
+{{#if (gt profiles.length 1)}}
+<div class="form-group stacked">
+  <label>{{localize "WOIN.Damage.Profile"}}</label>
+  <div class="damage-profiles">
+    {{#each profiles as |p|}}
+    <label class="checkbox">
+      <input type="radio" name="profile" value="{{p.index}}" {{checked p.checked}}>
+      <strong>{{p.label}}</strong> {{p.formula}} {{#if p.type}}{{localize p.type}}{{/if}}
+    </label>
+    {{/each}}
+  </div>
+</div>
+{{/if}}
+{{#if traits.length}}
+<div class="form-group stacked">
+  <label>{{localize "WOIN.Damage.Situational"}}</label>
+  {{#each traits as |t|}}
+  <label class="checkbox" {{#if t.hint}}data-tooltip="{{t.hint}}"{{/if}}>
+    <input type="checkbox" name="trait-{{t.key}}">
+    {{localize t.label}} {{#if t.dice}}(+{{t.dice}}d6){{/if}}{{#if t.double}}(×2){{/if}}
+  </label>
+  {{/each}}
+</div>
+{{/if}}
+{{#if modifiers.length}}
+<div class="form-group stacked">
+  <label data-tooltip="WOIN.Damage.ModifiersHint">{{localize "WOIN.Damage.Modifiers"}}</label>
+  {{#each modifiers as |m|}}
+  <label class="checkbox">
+    <input type="checkbox" name="modifier-{{m.index}}" {{checked m.always}}>
+    {{m.label}} ({{m.text}})
+  </label>
+  {{/each}}
+</div>
+{{/if}}

@@ -1,0 +1,21 @@
+<div class="form-group">
+  <label>{{localize "WOIN.Countdown.Label"}}</label>
+  <input type="text" name="label" value="{{countdown.label}}" autofocus>
+</div>
+<div class="form-group">
+  <label>{{localize "WOIN.Countdown.Dice"}}</label>
+  <input type="number" name="dice" value="{{countdown.dice}}" min="0">
+</div>
+<div class="form-group">
+  <label>{{localize "WOIN.Countdown.SpeedLabel"}}</label>
+  <select name="speed">{{selectOptions speeds selected=countdown.speed localize=true}}</select>
+</div>
+<div class="form-group">
+  <label>{{localize "WOIN.Countdown.RollOnTurn"}}</label>
+  <input type="checkbox" name="rollOnTurn" {{checked countdown.rollOnTurn}}>
+</div>
+<div class="form-group stacked">
+  <label>{{localize "WOIN.Countdown.Stages"}}</label>
+  <textarea name="stages" rows="3" placeholder="2: Blind">{{stagesText}}</textarea>
+  <p class="hint">{{localize "WOIN.Countdown.StagesHint"}}</p>
+</div>

@@ -1,0 +1,32 @@
+<header class="woin-sheet-header">
+  <img class="profile" src="{{item.img}}" alt="{{item.name}}" {{#if editMode}}data-action="editImage" data-edit="img"{{/if}}>
+  <div class="header-fields">
+    <div class="name-row">
+      {{#if editMode}}
+      <input class="item-name" type="text" name="name" value="{{item.name}}" placeholder="{{localize "Name"}}">
+      {{else}}
+      <h1 class="item-name">{{item.name}}</h1>
+      {{/if}}
+      {{#if editable}}
+      <a class="edit-toggle {{#if editMode}}active{{/if}}" data-action="toggleEditMode"
+         data-tooltip="{{#if editMode}}WOIN.Sheet.Lock{{else}}WOIN.Sheet.Unlock{{/if}}">
+        <i class="fa-solid {{#if editMode}}fa-lock-open{{else}}fa-lock{{/if}}"></i>
+      </a>
+      {{/if}}
+    </div>
+    <div class="header-stats">
+      <span class="item-type">{{localize (concat "TYPES.Item." item.type)}}</span>
+      {{#if isPhysical}}
+      <label class="al" data-tooltip="WOIN.Item.ALHint">{{localize "WOIN.Item.AL"}}
+        {{#if editMode}}{{formInput fields.al value=source.al placeholder="—"}}{{else}}<span>{{#if source.al}}{{source.al}}{{else}}—{{/if}}</span>{{/if}}
+      </label>
+      {{else}}
+      {{#if editMode}}
+      {{formInput fields.source.fields.setting value=source.source.setting localize=true}}
+      {{else}}
+      <span class="tag">{{localize settingLabel}}</span>
+      {{/if}}
+      {{/if}}
+    </div>
+  </div>
+</header>

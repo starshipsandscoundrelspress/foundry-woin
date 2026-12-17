@@ -1,0 +1,27 @@
+{{!-- One countdown. `sheet` uses the actor sheet's "countdown" action; otherwise the tracker's actions. --}}
+<li class="countdown {{#if c.stabilized}}stabilized{{/if}} {{#if c.expired}}expired{{/if}} kind-{{c.kind}}"
+    data-countdown-id="{{c.id}}" {{#if c.owner}}data-owner="{{c.owner}}"{{/if}}>
+  <div class="countdown-head">
+    <strong class="label">{{c.label}}</strong>
+    <span class="dice" data-tooltip="{{localize c.speedLabel}}">
+      {{#if c.expired}}{{localize "WOIN.Countdown.Expired"}}{{else}}{{c.dice}}d6{{/if}}
+    </span>
+    {{#if c.stabilized}}<span class="tag">{{localize "WOIN.Countdown.Stabilized"}}</span>{{/if}}
+    <span class="controls">
+      {{#unless c.expired}}{{#unless c.stabilized}}
+      <a {{#if sheet}}data-action="countdown" data-op="roll"{{else}}data-action="roll"{{/if}} data-tooltip="WOIN.Countdown.Roll"><i class="fa-solid fa-dice"></i></a>
+      {{/unless}}{{/unless}}
+      <a {{#if sheet}}data-action="countdown" data-op="subtract"{{else}}data-action="subtract"{{/if}} data-tooltip="WOIN.Countdown.Subtract"><i class="fa-solid fa-minus"></i></a>
+      <a {{#if sheet}}data-action="countdown" data-op="add"{{else}}data-action="add"{{/if}} data-tooltip="WOIN.Countdown.Replenish"><i class="fa-solid fa-plus"></i></a>
+      <a {{#if sheet}}data-action="countdown" data-op="stabilize"{{else}}data-action="stabilize"{{/if}} data-tooltip="WOIN.Countdown.StabilizeHint"><i class="fa-solid fa-hand"></i></a>
+      {{#unless (eq c.kind "dying")}}
+      <a {{#if sheet}}data-action="countdown" data-op="edit"{{else}}data-action="edit"{{/if}} data-tooltip="WOIN.Sheet.Edit"><i class="fa-solid fa-pen"></i></a>
+      {{/unless}}
+      <a {{#if sheet}}data-action="countdown" data-op="remove"{{else}}data-action="remove"{{/if}} data-tooltip="WOIN.Sheet.Delete"><i class="fa-solid fa-trash"></i></a>
+    </span>
+  </div>
+  {{#if c.firstAid}}<p class="hint">{{localize "WOIN.Countdown.FirstAid" dc=c.firstAid}}</p>{{/if}}
+  {{#if c.stages.length}}
+  <p class="stages">{{#each c.stages as |s|}}<span class="tag {{#if (gte c.dice s.at)}}{{else}}reached{{/if}}">{{s.at}}: {{s.label}}</span>{{/each}}</p>
+  {{/if}}
+</li>

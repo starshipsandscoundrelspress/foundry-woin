@@ -1,0 +1,8 @@
+<div class="woin chat-card condition-card">
+  <header><h4 class="card-title"><img src="{{img}}" alt="" width="20" height="20"> {{localize "WOIN.Condition.ShakeOffNamed" name=name}}</h4></header>
+  <div class="dice-pool-result">
+    <span class="pool-size">1d6 ≥ {{target}}</span>
+    <span class="total">{{total}}</span>
+  </div>
+  <p><strong>{{#if success}}{{localize "WOIN.Condition.ShakeSuccess"}}{{else}}{{localize "WOIN.Condition.ShakeFail"}}{{/if}}</strong></p>
+</div>

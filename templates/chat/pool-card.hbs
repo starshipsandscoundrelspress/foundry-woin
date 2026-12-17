@@ -1,0 +1,85 @@
+<div class="woin chat-card pool-card">
+  <header>
+    <h4 class="card-title">{{label}}</h4>
+    {{#if attack}}<span class="tag">{{localize attack.modeLabel}}</span>{{/if}}
+  </header>
+  <ul class="pool-breakdown">
+    <li>{{localize attribute.label}} {{attribute.dice}}d6</li>
+    {{#if skill}}<li class="{{#if skill.untrained}}untrained{{/if}}">{{skill.name}} {{skill.dice}}d6{{#if skill.untrained}} ({{localize "WOIN.Sheet.Untrained"}}){{/if}}</li>{{/if}}
+    {{#if pool.wasCapped}}<li class="capped">{{localize "WOIN.Roll.Capped" base=pool.base max=maxPool}}</li>{{/if}}
+    {{#each bonuses as |b|}}<li class="bonus bonus-{{b.kind}}">{{b.label}} {{b.diceLabel}}</li>{{/each}}
+    {{#if situational}}<li>{{localize "WOIN.Roll.Situational"}} {{#if (gt situational 0)}}+{{/if}}{{situational}}d6</li>{{/if}}
+    {{#if luck}}<li class="luck">{{localize "WOIN.Roll.Luck"}} +{{luck}}d6</li>{{/if}}
+    {{#if attack.exchanged}}<li class="exchange">{{localize "WOIN.Roll.Exchanged" dice=attack.exchanged}}</li>{{/if}}
+  </ul>
+  <div class="dice-pool-result">
+    <span class="pool-size">{{pool.total}}d6</span>
+    <ol class="dice">{{#each dice}}<li class="die d6 {{#if (eq this 6)}}max{{/if}}{{#if (eq this 1)}}min{{/if}}">{{this}}</li>{{/each}}</ol>
+    <span class="total">{{total}}</span>
+  </div>
+  {{#if check}}
+  <p class="target {{#if check.success}}hit{{else}}miss{{/if}}">
+    {{localize "WOIN.Roll.Difficulty" difficulty=check.difficulty}}:
+    <strong>{{#if check.success}}{{localize "WOIN.Roll.Success"}}{{else}}{{localize "WOIN.Roll.Failure"}}{{/if}}</strong>
+  </p>
+  {{/if}}
+  {{#if conditions.length}}
+  <div class="critical spell-conditions">
+    {{#each conditions as |c|}}
+    <button type="button" data-action="woin-apply-condition" data-conditions="{{c.keys}}"><i class="fa-solid fa-bolt"></i> {{c.label}}</button>
+    {{/each}}
+  </div>
+  {{/if}}
+  {{#if details.length}}
+  <ul class="card-details">{{#each details}}<li>{{this}}</li>{{/each}}</ul>
+  {{/if}}
+  {{#if attack}}
+    {{#if attack.traitsLabel}}<p class="traits"><strong>{{localize "WOIN.Item.Special"}}:</strong> {{attack.traitsLabel}}</p>{{/if}}
+    {{#if attack.target}}
+    <p class="target {{#if attack.target.hit}}hit{{else}}miss{{/if}}">
+      {{attack.target.name}} — {{localize attack.target.defenseLabel}} {{attack.target.defense}}:
+      <strong>{{#if attack.target.hit}}{{localize "WOIN.Roll.Hit"}}{{else}}{{localize "WOIN.Roll.Miss"}}{{/if}}</strong>
+    </p>
+    {{/if}}
+    {{#if attack.automaticHit}}<p class="automatic-hit">{{localize "WOIN.Critical.AutomaticHit"}}</p>{{/if}}
+    {{#if attack.critical.immune}}
+    <p class="hint">{{localize "WOIN.Critical.Immune"}}</p>
+    {{else if attack.critical}}
+    <div class="critical">
+      <h5><i class="fa-solid fa-star"></i> {{localize "WOIN.Critical.Title"}}{{#if attack.criticalIfHit}} <span class="hint">({{localize "WOIN.Critical.IfHit"}})</span>{{/if}}</h5>
+      {{#with attack.critical as |c|}}
+      {{#if c.result}}
+      <p>{{localize "WOIN.Critical.Rolled" roll=c.result.roll type=(localize c.result.typeLabel) condition=c.result.label}}</p>
+      <button type="button" data-action="woin-apply-condition" data-conditions="{{c.result.keys}}">
+        <i class="fa-solid fa-bolt"></i> {{localize "WOIN.Critical.Apply" condition=c.result.label}}
+      </button>
+      {{else if c.rollTypes.length}}
+      <p class="hint">{{localize "WOIN.Critical.ChooseTable"}}</p>
+      <div class="critical-rolls">
+        {{#each c.rollTypes as |t|}}
+        <button type="button" data-action="woin-critical-roll" data-type="{{t.type}}"><i class="fa-solid fa-dice"></i> {{localize t.label}}</button>
+        {{/each}}
+      </div>
+      {{else}}
+      <p class="hint">{{localize (concat "WOIN.Critical.Hint." c.mode)}}</p>
+      <div class="critical-choice">
+        <select>
+          {{#each c.groups as |g|}}
+          <optgroup label="{{localize g.label}}">{{#each g.choices}}<option value="{{this.keys}}">{{this.label}}</option>{{/each}}</optgroup>
+          {{/each}}
+          <optgroup label="{{localize "WOIN.Critical.OtherConditions"}}">{{#each c.others}}<option value="{{this.keys}}">{{this.label}}</option>{{/each}}</optgroup>
+        </select>
+        <button type="button" data-action="woin-apply-condition"><i class="fa-solid fa-bolt"></i> {{localize "WOIN.Critical.ApplyChosen"}}</button>
+      </div>
+      {{/if}}
+      {{/with}}
+    </div>
+    {{/if}}
+    {{#if attack.exchangeClamped}}<p class="hint">{{localize "WOIN.Roll.ExchangeClamped"}}</p>{{/if}}
+    <button type="button" data-action="woin-damage">
+      <i class="fa-solid fa-burst"></i>
+      {{localize "WOIN.Roll.Damage"}}: {{attack.damageLabel}}{{#if attack.exchanged}} + {{attack.exchanged}}d6{{/if}}{{#if attack.staticBonus}} + {{attack.staticBonus}}{{/if}}
+    </button>
+    {{#if attack.staticBonus}}<p class="hint">{{localize "WOIN.Roll.StaticBonus" value=attack.staticBonus source=attack.staticSource}}</p>{{/if}}
+  {{/if}}
+</div>

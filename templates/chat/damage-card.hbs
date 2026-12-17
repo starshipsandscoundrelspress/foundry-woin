@@ -1,0 +1,17 @@
+<div class="woin chat-card damage-card">
+  <header><h4 class="card-title">{{localize "WOIN.Roll.Damage"}}{{#if weapon}}: {{weapon}}{{/if}}</h4>{{#if profileLabel}}<span class="tag">{{profileLabel}}</span>{{/if}}</header>
+  {{#if traits.length}}<p class="hint">{{#each traits}}{{localize this}}{{#unless @last}}, {{/unless}}{{/each}}{{#if doubled}} (×2){{/if}}</p>{{/if}}
+  <div class="dice-roll">
+    <div class="dice-formula">{{formula}}</div>
+    {{{tooltip}}}
+    <h4 class="dice-total">{{total}} {{#if damageType}}{{localize damageType}}{{/if}}</h4>
+  </div>
+  <div class="apply-damage">
+    <button type="button" data-action="woin-apply-damage" data-total="{{total}}" data-sixes="{{sixes}}" data-types="{{damageTypes}}" data-tooltip="WOIN.Damage.ApplyHint">
+      <i class="fa-solid fa-heart-crack"></i> {{localize "WOIN.Damage.Apply"}}
+    </button>
+    <button type="button" data-action="woin-apply-damage" data-total="{{total}}" data-sixes="{{sixes}}" data-types="{{damageTypes}}" data-ignore-soak="true">
+      {{localize "WOIN.Damage.ApplyIgnoreSoak"}}
+    </button>
+  </div>
+</div>

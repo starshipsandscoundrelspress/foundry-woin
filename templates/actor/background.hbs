@@ -1,0 +1,120 @@
+<section class="tab {{tab.cssClass}}" data-group="primary" data-tab="background">
+  <div class="heritage">
+    <h3>{{localize "TYPES.Item.heritage"}}</h3>
+    {{#if heritage}}
+    <div class="item" data-item-id="{{heritage.id}}">
+      <img src="{{heritage.img}}" alt="">
+      <a class="name" data-action="editItem">{{heritage.name}}</a>
+      {{#if editMode}}
+      <span class="controls">
+        <a data-action="deleteItem" data-tooltip="WOIN.Sheet.Delete"><i class="fa-solid fa-trash"></i></a>
+      </span>
+      {{/if}}
+    </div>
+    {{else}}
+    {{#if editable}}
+    <a class="add-from-compendium" data-action="addFromCompendium" data-type="heritage">
+      <i class="fa-solid fa-plus"></i> {{localize "WOIN.Sheet.AddHeritage"}}
+    </a>
+    {{else}}<p class="hint">{{localize "WOIN.Sheet.NoHeritage"}}</p>{{/if}}
+    {{/if}}
+    <div class="heritage-traits">
+      <div class="form-group">
+        <label>{{localize "WOIN.Actor.Size"}}</label>
+        {{#if editMode}}
+        <select name="system.size" data-tooltip="WOIN.Actor.SizeHint">
+          {{selectOptions sizes selected=source.size localize=true blank=(localize "WOIN.Actor.SizeFromHeritage")}}
+        </select>
+        {{else}}<span class="derived">{{localize sizeLabel}}</span>{{/if}}
+      </div>
+      <div class="form-group creature-type">
+        <label data-tooltip="WOIN.Actor.CreatureTypeHint">{{localize "WOIN.Actor.CreatureType"}}</label>
+        {{#if editMode}}
+        <input type="text" name="system.creatureType" value="{{source.creatureType}}" placeholder="{{creatureTypes}}">
+        {{else}}<span class="derived">{{#if creatureTypes}}{{creatureTypes}}{{else}}—{{/if}}</span>{{/if}}
+      </div>
+      <div class="form-group sentience">
+        <label data-tooltip="WOIN.Sentience.Hint">{{localize "WOIN.Sentience.Label"}}</label>
+        {{#if editMode}}
+        <select name="system.sentience">{{selectOptions sentience selected=source.sentience localize=true}}</select>
+        {{else}}<span class="derived">{{localize sentienceLabel}}</span>{{/if}}
+      </div>
+    </div>
+  </div>
+
+  <div class="careers">
+    <h3>
+      {{localize "WOIN.Sheet.Careers"}}
+      {{#if editable}}
+      <a class="item-control" data-action="addFromCompendium" data-type="career" data-tooltip="WOIN.Sheet.AddCareer"><i class="fa-solid fa-plus"></i></a>
+      {{/if}}
+      {{#if editable}}
+      <a class="item-control" data-action="rollAge" data-tooltip="WOIN.Age.RollHint"><i class="fa-solid fa-hourglass-start"></i></a>
+      {{/if}}
+    </h3>
+    <ol class="item-list career-list">
+      <li class="item-header">
+        <span class="name">{{localize "TYPES.Item.career"}}</span>
+        <span class="grade">{{localize "WOIN.Sheet.Grade"}}</span>
+        <span class="years">{{localize "WOIN.Age.Years"}}</span>
+        <span class="controls"></span>
+      </li>
+      {{#each careers as |c|}}
+      <li class="item career" data-item-id="{{c.id}}">
+        <a class="name" data-action="editItem">{{c.name}}</a>
+        {{#if c.origin}}<span class="tag">{{localize "WOIN.Item.Origin"}}</span>{{/if}}
+        {{#if @root.editMode}}
+        <input class="grade" type="number" min="0" value="{{c.grade}}" data-item-field="system.grade">
+        {{else}}
+        <span class="grade">{{c.grade}}</span>
+        {{/if}}
+        <span class="years {{#if c.unrolled}}unrolled{{/if}}" {{#if c.years}}data-tooltip="{{c.years}}"{{/if}}>
+          {{#if @root.editable}}
+          <input type="number" min="0" value="{{c.totalYears}}" data-career-years
+                 data-tooltip="{{#if c.manual}}WOIN.Age.YearsEntered{{else}}WOIN.Age.YearsEnterHint{{/if}}">
+          <a data-action="rollCareerYears" data-tooltip="{{localize "WOIN.Age.RollYears" formula=c.time}}"><i class="fa-solid fa-dice"></i></a>
+          {{else}}{{c.totalYears}}{{/if}}
+        </span>
+        <span class="controls">
+          {{#if @root.editMode}}
+          <a data-action="deleteItem" data-tooltip="WOIN.Sheet.Delete"><i class="fa-solid fa-trash"></i></a>
+          {{/if}}
+        </span>
+      </li>
+      {{else}}
+      <li class="empty">
+        {{#if editable}}
+        <a class="add-from-compendium" data-action="addFromCompendium" data-type="career">
+          <i class="fa-solid fa-plus"></i> {{localize "WOIN.Sheet.AddCareerFirst"}}
+        </a>
+        {{else}}{{localize "WOIN.Sheet.DropCareer"}}{{/if}}
+      </li>
+      {{/each}}
+    </ol>
+    <div class="age-status">
+      <span class="age-total">{{localize "WOIN.Actor.Age"}}: <strong>{{system.age.value}}</strong>
+        ({{localize ageCategoryLabel}})</span>
+      <span class="age-breakdown" data-tooltip="WOIN.Age.BreakdownHint">
+        {{localize "WOIN.Sheet.Careers"}} {{system.age.careers}}
+        {{#if editMode}}
+        + <label>{{localize "WOIN.Age.Extra"}} <input type="number" min="0" name="system.age.extra" value="{{source.age.extra}}"></label>
+        {{else if system.age.extra}}
+        + {{localize "WOIN.Age.Extra"}} {{system.age.extra}}
+        {{/if}}
+      </span>
+      {{#if needsAgeExploit}}{{#if editable}}
+      <a class="warning" data-action="addAgeExploit"><i class="fa-solid fa-hourglass-half"></i>
+        {{localize "WOIN.Age.AddExploit" category=(localize ageCategoryLabel)}}</a>
+      {{/if}}{{/if}}
+    </div>
+  </div>
+
+  <div class="biography">
+    <h3>{{localize "WOIN.Actor.Biography"}}</h3>
+    {{#if editMode}}
+    {{formInput fields.biography value=source.biography enriched=enrichedBiography toggled=true}}
+    {{else}}
+    <div class="biography-text">{{{enrichedBiography}}}</div>
+    {{/if}}
+  </div>
+</section>

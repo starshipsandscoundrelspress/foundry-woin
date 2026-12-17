@@ -1,0 +1,9 @@
+<div class="woin chat-card critical-card">
+  <div class="critical">
+    <h5><i class="fa-solid fa-star"></i> {{localize "WOIN.Critical.Title"}}</h5>
+    <p>{{localize "WOIN.Critical.Rolled" roll=result.roll type=(localize result.typeLabel) condition=result.label}}</p>
+    <button type="button" data-action="woin-apply-condition" data-conditions="{{result.keys}}">
+      <i class="fa-solid fa-bolt"></i> {{localize "WOIN.Critical.Apply" condition=result.label}}
+    </button>
+  </div>
+</div>

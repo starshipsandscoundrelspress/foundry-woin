@@ -1,0 +1,128 @@
+<section class="tab {{tab.cssClass}}" data-group="primary" data-tab="main">
+  <div class="derived-stats">
+    {{#each checks as |c|}}
+    {{#if (and @root.editMode c.override)}}
+    <div class="derived-stat check-override" data-tooltip="WOIN.Actor.CheckOverrideHint">
+      <span class="label">{{localize c.label}}</span>
+      <input type="number" min="0" name="system.checks.{{c.key}}.override" value="{{c.override.value}}" placeholder="{{c.dice}}">
+    </div>
+    {{else}}
+    <a class="derived-stat rollable" data-action="rollCheck" data-check="{{c.key}}"
+       data-tooltip="{{localize c.attributeLabel}} + {{c.skill}}{{#unless c.trained}} ({{localize "WOIN.Sheet.Untrained"}}){{/unless}}">
+      <span class="label">{{localize c.label}}</span>
+      <span class="value">{{c.dice}}d6</span>
+    </a>
+    {{/if}}
+    {{/each}}
+    <div class="derived-stat" data-tooltip="WOIN.Stat.jumpHorizontal">
+      <span class="label">{{localize "WOIN.Stat.jumpHorizontalShort"}}</span>
+      <span class="value">{{system.jump.horizontal}} {{localize "WOIN.Units.ft"}}</span>
+    </div>
+    <div class="derived-stat" data-tooltip="WOIN.Stat.jumpVertical">
+      <span class="label">{{localize "WOIN.Stat.jumpVerticalShort"}}</span>
+      <span class="value">{{system.jump.vertical}} {{localize "WOIN.Units.ft"}}</span>
+    </div>
+    <div class="derived-stat {{#if system.carry.encumbered}}encumbered{{/if}}">
+      <span class="label">{{localize "WOIN.Stat.carry"}}</span>
+      <span class="value">{{system.carry.value}} / {{system.carry.max}}</span>
+    </div>
+    <div class="derived-stat">
+      <span class="label">{{localize "WOIN.Stat.lift"}}</span>
+      <span class="value">{{system.carry.lift}}</span>
+    </div>
+  </div>
+
+  <h3>{{localize "WOIN.Sheet.Attributes"}}</h3>
+  <ol class="attribute-list {{#if editMode}}editing{{/if}} {{#if attributesWide}}wide{{/if}}">
+    {{#each attributes as |attr|}}
+    <li class="attribute {{#if attr.special}}special{{/if}}">
+      <a class="attribute-roll rollable" data-action="rollAttribute" data-attribute="{{attr.key}}"
+         data-tooltip="{{localize attr.label}}">{{localize attr.abbr}}</a>
+      <div class="attribute-values">
+        <span class="dice">{{attr.dice}}d6</span>
+        {{#if @root.editMode}}
+        <input type="number" data-attribute-score="{{attr.key}}" value="{{attr.value}}" min="{{attr.min}}"
+               data-tooltip="{{#if attr.tooltip}}{{attr.tooltip}}{{else}}WOIN.Sheet.ScoreHint{{/if}}">
+        {{else}}
+        <span class="value" {{#if attr.tooltip}}data-tooltip="{{attr.tooltip}}"{{/if}}>{{attr.value}}</span>
+        {{/if}}
+      </div>
+    </li>
+    {{/each}}
+  </ol>
+
+  {{!-- Skills and Secrets each scroll on their own. Without Secrets, Skills takes the whole width in more columns. --}}
+  <div class="main-sections {{#unless system.display.secrets}}skills-only{{/unless}}">
+    <section class="main-section skills">
+      <h3>
+        {{localize "WOIN.Sheet.Skills"}}
+        {{#if editMode}}
+        <a class="item-control" data-action="createOrImport" data-type="skill" data-tooltip="WOIN.Sheet.AddSkill">
+          <i class="fa-solid fa-plus"></i>
+        </a>
+        {{/if}}
+      </h3>
+      <div class="section-scroll">
+        {{#if skills.length}}
+        <div class="skill-columns">
+          {{#each skillColumns as |column|}}
+          <ol class="item-list skill-list">
+            <li class="item-header">
+              <span class="name">{{localize "WOIN.Sheet.Skill"}}</span>
+              <span class="rank">{{localize "WOIN.Sheet.Rank"}}</span>
+              <span class="pool">{{localize "WOIN.Sheet.Pool"}}</span>
+              {{#if @root.editMode}}<span class="controls"></span>{{/if}}
+            </li>
+            {{#each column as |skill|}}
+            <li class="item skill" data-item-id="{{skill.id}}">
+              <a class="name rollable" data-action="rollSkill"
+                 data-tooltip="{{skill.name}}{{#if skill.categories}}<br>{{skill.categories}}{{/if}}">{{skill.name}}</a>
+              {{#if @root.editMode}}
+              <input class="rank" type="number" min="0" value="{{skill.rank}}" data-item-field="system.rank">
+              {{else}}
+              <span class="rank">{{skill.rank}}</span>
+              {{/if}}
+              <span class="pool {{#if skill.capped}}capped{{/if}}"
+                    {{#if skill.capped}}data-tooltip="WOIN.Sheet.PoolCapped"{{/if}}>{{skill.pool}}d6</span>
+              {{#if @root.editMode}}
+              <span class="controls">
+                <a data-action="editItem" data-tooltip="WOIN.Sheet.Edit"><i class="fa-solid fa-pen"></i></a>
+                <a data-action="deleteItem" data-tooltip="WOIN.Sheet.Delete"><i class="fa-solid fa-trash"></i></a>
+              </span>
+              {{/if}}
+            </li>
+            {{/each}}
+          </ol>
+          {{/each}}
+        </div>
+        {{else}}
+        <ol class="item-list skill-list"><li class="empty">{{localize "WOIN.Sheet.NoSkills"}}</li></ol>
+        {{/if}}
+      </div>
+    </section>
+
+    {{#if system.display.secrets}}
+    <section class="main-section secrets">
+      <h3>
+        {{localize "WOIN.Secret.Title"}}
+        {{#if editable}}
+        <a class="item-control" data-action="addSecret" data-tooltip="WOIN.Secret.Add"><i class="fa-solid fa-plus"></i></a>
+        {{/if}}
+      </h3>
+      <div class="section-scroll">
+        <ol class="secret-list">
+          {{#each secrets.list as |x|}}
+          <li class="secret" {{#unless x.builtIn}}data-index="{{x.index}}"{{/unless}}
+              {{#if x.builtIn}}data-tooltip="WOIN.Secret.SelfHint"{{else if x.grantedByName}}data-tooltip="{{localize "WOIN.Secret.GrantedBy" exploit=x.grantedByName}}"{{/if}}>
+            <span class="name">{{x.name}}</span>
+            {{#if x.grantedByName}}<i class="fa-solid fa-link granted"></i>{{/if}}
+            <span class="tag">{{localize x.categoryLabel}}</span>
+            {{#if @root.editMode}}{{#unless x.builtIn}}<a data-action="removeSecret" data-tooltip="WOIN.Sheet.Delete"><i class="fa-solid fa-trash"></i></a>{{/unless}}{{/if}}
+          </li>
+          {{/each}}
+        </ol>
+      </div>
+    </section>
+    {{/if}}
+  </div>
+</section>

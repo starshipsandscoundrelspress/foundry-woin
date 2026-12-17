@@ -1,0 +1,14 @@
+<div class="woin chat-card dying-card">
+  <header><h4 class="card-title"><i class="fa-solid fa-skull"></i> {{localize "WOIN.Countdown.Dying"}}</h4></header>
+  {{#if dead}}
+  <p><strong>{{localize "WOIN.Countdown.DiedName" name=name}}</strong></p>
+  {{else if damaged}}
+  <p>{{localize "WOIN.Countdown.DamagedWhileDying" name=name dice=dice}}</p>
+  {{else if resumed}}
+  <p>{{localize "WOIN.Countdown.Resumed" name=name dice=dice}}</p>
+  {{else if conscious}}
+  <p>{{localize "WOIN.Countdown.BleedingOut" name=name dice=dice}}</p>
+  {{else}}
+  <p>{{localize "WOIN.Countdown.Formed" name=name dice=dice}}</p>
+  {{/if}}
+</div>
